@@ -1,0 +1,166 @@
+[
+  {
+    "id": "N001",
+    "concept": "neuron-structure",
+    "pattern": "terminology",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 16,
+    "prompt": "What is another name for a neuron’s cell body?",
+    "format": "short",
+    "answer": [
+      "soma"
+    ],
+    "explanation": "The soma contains the nucleus.",
+    "status": "draft"
+  },
+  {
+    "id": "N002",
+    "concept": "neuron-structure",
+    "pattern": "visual",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 16,
+    "prompt": "Name the highlighted branches near the soma.",
+    "format": "image",
+    "answer": "dendrites",
+    "explanation": "These branches receive signals from other cells.",
+    "status": "draft",
+    "asset": "neuron",
+    "region": "dendrites"
+  },
+  {
+    "id": "N003",
+    "concept": "myelin",
+    "pattern": "clue",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 17,
+    "prompt": "What insulating material surrounds many axons?",
+    "format": "short",
+    "answer": [
+      "myelin",
+      "myelin sheath"
+    ],
+    "explanation": "Myelin helps impulses travel rapidly.",
+    "status": "draft"
+  },
+  {
+    "id": "N004",
+    "concept": "glial-cells",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 17,
+    "prompt": "Which CNS cells perform the myelinating role that Schwann cells perform in peripheral nerves?",
+    "format": "short",
+    "answer": [
+      "oligodendrocytes",
+      "oligodendrocyte"
+    ],
+    "explanation": "Oligodendrocytes form CNS myelin.",
+    "status": "draft"
+  },
+  {
+    "id": "N005",
+    "concept": "glial-cells",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 8,
+    "prompt": "Which cells make myelin in peripheral nerves?",
+    "format": "choice",
+    "answer": "Schwann cells",
+    "explanation": "Schwann cells wrap peripheral axons.",
+    "status": "draft",
+    "options": [
+      "Astrocytes",
+      "Schwann cells",
+      "Microglia"
+    ]
+  },
+  {
+    "id": "N006",
+    "concept": "myelin",
+    "pattern": "cause-effect",
+    "difficulty": 3,
+    "source": "NS",
+    "page": 8,
+    "prompt": "What can happen when an axon loses myelin?",
+    "format": "choice",
+    "answer": "Conduction slows or fails",
+    "explanation": "Loss of insulation lets current leak.",
+    "status": "draft",
+    "options": [
+      "Conduction always accelerates",
+      "Conduction slows or fails",
+      "The axon becomes a dendrite"
+    ]
+  },
+  {
+    "id": "N007",
+    "concept": "neuron-structure",
+    "pattern": "sequence",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 16,
+    "prompt": "Order the structures along a typical signal path starting at a dendrite.",
+    "format": "order",
+    "answer": [
+      "Dendrite",
+      "Soma",
+      "Axon",
+      "Axon terminal"
+    ],
+    "explanation": "Inputs arrive on dendrites and output travels down the axon.",
+    "status": "draft"
+  },
+  {
+    "id": "N008",
+    "concept": "glial-cells",
+    "pattern": "exception",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 17,
+    "prompt": "Which is not a glial cell?",
+    "format": "choice",
+    "answer": "Motor neuron",
+    "explanation": "Motor neurons transmit signals to effectors.",
+    "status": "draft",
+    "options": [
+      "Microglia",
+      "Motor neuron",
+      "Astrocyte"
+    ]
+  },
+  {
+    "id": "N009",
+    "concept": "myelin",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 8,
+    "prompt": "A myelin sheath covers the entire axon without gaps. True or false?",
+    "format": "boolean",
+    "answer": false,
+    "explanation": "Gaps between segments are called nodes of Ranvier.",
+    "status": "draft"
+  },
+  {
+    "id": "N010",
+    "concept": "neuron-structure",
+    "pattern": "reverse",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 16,
+    "prompt": "Match each structure to its typical role.",
+    "format": "match",
+    "answer": {
+      "Dendrite": "Receive input",
+      "Axon": "Conduct impulses",
+      "Soma": "House the nucleus"
+    },
+    "explanation": "Different regions specialize in input, conduction and cell maintenance.",
+    "status": "draft"
+  }
+]

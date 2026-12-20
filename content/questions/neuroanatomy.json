@@ -1,0 +1,159 @@
+[
+  {
+    "id": "A001",
+    "concept": "hemispheres",
+    "pattern": "numerical",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 12,
+    "prompt": "How many cerebral hemispheres are there?",
+    "format": "short",
+    "answer": [
+      "2",
+      "two"
+    ],
+    "explanation": "The cerebrum has a left and a right hemisphere.",
+    "status": "draft"
+  },
+  {
+    "id": "A002",
+    "concept": "nervous-system",
+    "pattern": "abbreviation",
+    "difficulty": 1,
+    "source": "NS",
+    "page": 4,
+    "prompt": "What does CNS stand for?",
+    "format": "short",
+    "answer": [
+      "central nervous system"
+    ],
+    "explanation": "The CNS includes the brain and spinal cord.",
+    "status": "draft"
+  },
+  {
+    "id": "A003",
+    "concept": "hemispheres",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 12,
+    "prompt": "Which large fiber bundle links the cerebral hemispheres?",
+    "format": "short",
+    "answer": [
+      "corpus callosum"
+    ],
+    "explanation": "Its axons carry information between the hemispheres.",
+    "status": "draft"
+  },
+  {
+    "id": "A004",
+    "concept": "lobes",
+    "pattern": "visual",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 14,
+    "prompt": "Name the highlighted lobe at the back of the brain.",
+    "format": "image",
+    "answer": "occipital lobe",
+    "explanation": "This lobe contains primary visual cortex.",
+    "status": "draft",
+    "asset": "brain-lateral",
+    "region": "occipital-lobe"
+  },
+  {
+    "id": "A005",
+    "concept": "amygdala",
+    "pattern": "etymology",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 36,
+    "prompt": "Which brain structure takes its name from the Greek word for almond?",
+    "format": "short",
+    "answer": [
+      "amygdala"
+    ],
+    "explanation": "Its name describes its almond-like shape.",
+    "status": "draft"
+  },
+  {
+    "id": "A006",
+    "concept": "cerebellum",
+    "pattern": "clue",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 13,
+    "prompt": "I sit behind the brainstem and help coordinate movement. What am I?",
+    "format": "short",
+    "answer": [
+      "cerebellum"
+    ],
+    "explanation": "The cerebellum helps fine-tune movements.",
+    "status": "draft"
+  },
+  {
+    "id": "A007",
+    "concept": "lobes",
+    "pattern": "reverse",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 13,
+    "prompt": "Which sense is most closely associated with the occipital lobe?",
+    "format": "choice",
+    "answer": "Vision",
+    "explanation": "The occipital cortex processes visual signals.",
+    "status": "draft",
+    "options": [
+      "Hearing",
+      "Vision",
+      "Smell"
+    ]
+  },
+  {
+    "id": "A008",
+    "concept": "nervous-system",
+    "pattern": "exception",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 4,
+    "prompt": "Which structure is outside the CNS?",
+    "format": "choice",
+    "answer": "Spinal nerve",
+    "explanation": "Spinal nerves belong to the peripheral nervous system.",
+    "status": "draft",
+    "options": [
+      "Spinal cord",
+      "Cerebellum",
+      "Spinal nerve"
+    ]
+  },
+  {
+    "id": "A009",
+    "concept": "hemispheres",
+    "pattern": "direct",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 12,
+    "prompt": "The corpus callosum separates the two hemispheres. True or false?",
+    "format": "boolean",
+    "answer": false,
+    "explanation": "It connects the hemispheres.",
+    "status": "draft"
+  },
+  {
+    "id": "A010",
+    "concept": "lobes",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 13,
+    "prompt": "Match each lobe to a primary cortical function.",
+    "format": "match",
+    "answer": {
+      "Occipital": "Vision",
+      "Temporal": "Hearing",
+      "Frontal": "Voluntary motor control"
+    },
+    "explanation": "These lobes contain primary visual, auditory and motor cortices respectively.",
+    "status": "draft"
+  }
+]

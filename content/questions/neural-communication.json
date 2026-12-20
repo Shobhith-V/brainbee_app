@@ -1,0 +1,165 @@
+[
+  {
+    "id": "S001",
+    "concept": "synapse",
+    "pattern": "etymology",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 7,
+    "prompt": "Which junction takes its name from Greek roots meaning to clasp together?",
+    "format": "short",
+    "answer": [
+      "synapse"
+    ],
+    "explanation": "A synapse is a site of communication between cells.",
+    "status": "draft"
+  },
+  {
+    "id": "S002",
+    "concept": "action-potential",
+    "pattern": "terminology",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 8,
+    "prompt": "What is the electrical impulse that propagates along an axon called?",
+    "format": "short",
+    "answer": [
+      "action potential",
+      "an action potential"
+    ],
+    "explanation": "The impulse is regenerated as it travels.",
+    "status": "draft"
+  },
+  {
+    "id": "S003",
+    "concept": "synapse",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 17,
+    "prompt": "Which ion enters an axon terminal to trigger neurotransmitter release?",
+    "format": "short",
+    "answer": [
+      "calcium",
+      "calcium ions",
+      "Ca2+",
+      "Ca²⁺"
+    ],
+    "explanation": "Calcium entry triggers vesicle fusion.",
+    "status": "draft"
+  },
+  {
+    "id": "S004",
+    "concept": "synapse",
+    "pattern": "visual",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 17,
+    "prompt": "Name the highlighted gap between the two cell membranes.",
+    "format": "image",
+    "answer": "synaptic cleft",
+    "explanation": "Transmitter molecules diffuse across this gap.",
+    "status": "draft",
+    "asset": "synapse",
+    "region": "cleft"
+  },
+  {
+    "id": "S005",
+    "concept": "synapse",
+    "pattern": "sequence",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 17,
+    "prompt": "Order these events at a typical chemical synapse.",
+    "format": "order",
+    "answer": [
+      "Calcium enters",
+      "Vesicles fuse",
+      "Transmitter enters the cleft",
+      "Transmitter binds postsynaptic receptors"
+    ],
+    "explanation": "Calcium triggers release before the transmitter can bind across the cleft.",
+    "status": "draft"
+  },
+  {
+    "id": "S006",
+    "concept": "reuptake",
+    "pattern": "cause-effect",
+    "difficulty": 4,
+    "source": "BF",
+    "page": 18,
+    "prompt": "If a reuptake transporter is blocked and other processes stay unchanged, how does clearance from the cleft change?",
+    "format": "choice",
+    "answer": "It slows",
+    "explanation": "One removal pathway has been reduced.",
+    "status": "draft",
+    "options": [
+      "It accelerates",
+      "It slows",
+      "It is unchanged"
+    ]
+  },
+  {
+    "id": "S007",
+    "concept": "action-potential",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 8,
+    "prompt": "Which ions normally enter during the rapid rising phase of a typical neuronal action potential?",
+    "format": "choice",
+    "answer": "Sodium",
+    "explanation": "Voltage-gated sodium channels open during the upstroke.",
+    "status": "draft",
+    "options": [
+      "Potassium",
+      "Chloride",
+      "Sodium"
+    ]
+  },
+  {
+    "id": "S008",
+    "concept": "transmitters",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 18,
+    "prompt": "Glutamate is a major excitatory neurotransmitter in the brain. True or false?",
+    "format": "boolean",
+    "answer": true,
+    "explanation": "Glutamate commonly increases the likelihood of postsynaptic firing.",
+    "status": "draft"
+  },
+  {
+    "id": "S009",
+    "concept": "reuptake",
+    "pattern": "terminology",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 18,
+    "prompt": "What process takes released transmitter back into the presynaptic neuron?",
+    "format": "short",
+    "answer": [
+      "reuptake",
+      "re-uptake"
+    ],
+    "explanation": "Transporters return transmitter molecules to the cell.",
+    "status": "draft"
+  },
+  {
+    "id": "S010",
+    "concept": "synapse",
+    "pattern": "reverse",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 17,
+    "prompt": "What do synaptic vesicles store for release?",
+    "format": "short",
+    "answer": [
+      "neurotransmitters",
+      "neurotransmitter"
+    ],
+    "explanation": "These chemical messengers are released when vesicles fuse with the membrane.",
+    "status": "draft"
+  }
+]
