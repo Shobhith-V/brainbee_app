@@ -32,7 +32,7 @@ await click('Bookmarks')
 assert.match(text(),/1 to review/)
 await click('Dashboard')
 await click('View all')
-assert.equal(all('.tile').length,9)
+assert.equal(all('.tile').length,12)
 assert(all('.tile img').every(i=>i.src.startsWith('data:image/svg+xml')))
 await click('Sleep and Rhythms')
 assert.match(text(),/30 matching questions/)
@@ -65,7 +65,7 @@ await click('Progress')
 assert.match(text(),/Topic mastery/)
 console.log('Portable app checks passed')
 
-const lessons=JSON.parse(readFileSync('content/lessons/neuroanatomy.json','utf8'))
+const lessons=['neuroanatomy','taste-smell','development','imaging'].flatMap(k=>JSON.parse(readFileSync('content/lessons/'+k+'.json','utf8')))
 const profile=()=>JSON.parse(stored.get('neurobee-v1'))
 async function press(selector,i=0){
   const button=all(selector)[i]
@@ -74,7 +74,7 @@ async function press(selector,i=0){
   await wait()
 }
 await click('Learn')
-assert.equal(all('.lessonCard').length,10)
+assert.equal(all('.lessonCard').length,19)
 const baseXP=profile().xp
 for(let i=0;i<lessons.length;i++){
   const lesson=lessons[i]
@@ -122,15 +122,15 @@ for(let i=0;i<lessons.length;i++){
   }
   await click('All lessons')
 }
-assert.equal(profile().learning.completed.length,10)
-assert.equal(Object.keys(profile().learning.cards).length,30)
+assert.equal(profile().learning.completed.length,19)
+assert.equal(Object.keys(profile().learning.cards).length,57)
 await press('.lessonCard')
 await click('Check')
 for(const q of lessons[0].checks){
   await press('.study .option',all('.study .option').findIndex(e=>e.textContent===q.answer))
   await press('.study .primary')
 }
-assert.equal(profile().xp,baseXP+500)
+assert.equal(profile().xp,baseXP+950)
 await click('All lessons')
 await click('Review all cues')
 await click('Reveal answer')

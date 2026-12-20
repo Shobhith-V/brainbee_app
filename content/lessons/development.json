@@ -1,0 +1,255 @@
+[
+  {
+    "id": "neural-tube",
+    "title": "From layers to a nervous system",
+    "goal": "Trace how early tissue acquires a neural identity and forms a tube.",
+    "refs": [
+      "BF14",
+      "BF46",
+      "BF47",
+      "BF48",
+      "NS24",
+      "NS25"
+    ],
+    "practice": [
+      "D001",
+      "D002",
+      "D003",
+      "D004",
+      "D005",
+      "D006",
+      "D007",
+      "D008",
+      "D009",
+      "D010"
+    ],
+    "intro": "Early embryonic cells arrange into three layers. Signals from nearby tissues help some cells in the outer layer become neural tissue. The resulting neural plate folds and closes to make the neural tube.",
+    "example": "Roll a sheet of paper into a tube. Now imagine three expansions at one end. These represent the forebrain, midbrain and hindbrain. The rest of the tube develops into the spinal cord.",
+    "focus": {
+      "term": "Location carries information",
+      "detail": "The amount of a signaling molecule can vary with distance from its source. Cells at different positions receive different combinations of instructions."
+    },
+    "explore": [
+      {
+        "term": "Germ layers",
+        "detail": "Ectoderm lies outside, mesoderm in the middle and endoderm inside. Much of the nervous system is derived from ectoderm."
+      },
+      {
+        "term": "Neural induction",
+        "detail": "Neighboring tissue signals help cells acquire a neural fate. This differs from proliferation, which increases cell number through division. Mesoderm is one source of signals that direct ectoderm toward a neural fate."
+      },
+      {
+        "term": "Gradients",
+        "detail": "Sonic hedgehog is a signaling protein involved in patterning the developing spinal cord. Differences in concentration help specify different cell identities."
+      }
+    ],
+    "cues": [
+      {
+        "hook": "Exit, middle, enter",
+        "link": "Picture an exit outside, a middle hall and an entrance inside. Use Ecto, Meso, Endo.",
+        "prompt": "Which layer gives rise to neural tissue?",
+        "answer": "Ectoderm, the outer layer."
+      },
+      {
+        "hook": "Plate to pipe",
+        "link": "Curl a flat paper plate until its edges meet.",
+        "prompt": "What hollow structure forms as the neural plate folds and closes?",
+        "answer": "The neural tube."
+      },
+      {
+        "hook": "A fading perfume",
+        "link": "Imagine a scent becoming weaker farther from a bottle. Concentration gives a clue about position.",
+        "prompt": "What is a spatial change in signal concentration called?",
+        "answer": "A concentration gradient."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Which change best illustrates induction?",
+        "answer": "A cell acquires neural identity",
+        "other": [
+          "An axon gains insulation",
+          "A mature connection weakens"
+        ],
+        "why": "Induction helps specify cell fate."
+      },
+      {
+        "prompt": "Which end of the tube forms the three primary brain divisions?",
+        "answer": "Head end",
+        "other": [
+          "Tail end",
+          "Both ends independently"
+        ],
+        "why": "The head end expands and the remainder forms spinal cord."
+      }
+    ]
+  },
+  {
+    "id": "neural-migration",
+    "title": "Getting cells and axons into place",
+    "goal": "Distinguish a migrating cell body from an extending axon.",
+    "refs": [
+      "BF47",
+      "BF48",
+      "BF49",
+      "NS25",
+      "NS26"
+    ],
+    "practice": [
+      "D011",
+      "D012",
+      "D013",
+      "D014",
+      "D015",
+      "D016",
+      "D017",
+      "D018",
+      "D019",
+      "D020"
+    ],
+    "intro": "Making neurons is only the beginning. Many are born near the inner surface of the developing nervous system and move toward their destinations. In developing cortex, radial glia can provide a scaffold.",
+    "example": "Picture a construction site. New residents climb scaffolding to their floors. Later, wiring extends from each apartment toward distant destinations. Cell migration and axon guidance solve different problems.",
+    "focus": {
+      "term": "Inside out",
+      "detail": "During formation of much of the cerebral cortex, later-born neurons travel past earlier arrivals to occupy more superficial layers. Other migration routes also exist."
+    },
+    "explore": [
+      {
+        "term": "Birthplace",
+        "detail": "Proliferating precursors in the ventricular zone generate new cells. Neurogenesis means production of new neurons."
+      },
+      {
+        "term": "Radial migration",
+        "detail": "A migrating neuron can move along a radial glial process toward the cortical surface. The position of the soma changes."
+      },
+      {
+        "term": "Axon guidance",
+        "detail": "The growth cone explores at the axon tip. Receptors detect cues on nearby surfaces or released into tissue. Netrins, semaphorins and ephrins are guidance families. Responses depend on receptors and context. For example, a repulsive cue can prevent a growing axon from entering the wrong route."
+      }
+    ],
+    "cues": [
+      {
+        "hook": "Radial railway",
+        "link": "Picture a rail running outward and a whole cell riding it.",
+        "prompt": "What provides a scaffold for radial migration?",
+        "answer": "Radial glia."
+      },
+      {
+        "hook": "Old inside, young outside",
+        "link": "Build a stack by placing each new book above the earlier ones.",
+        "prompt": "Which cortical neurons generally settle closer to the surface in inside-out migration?",
+        "answer": "Later-born neurons."
+      },
+      {
+        "hook": "A cone with a compass",
+        "link": "Imagine a cone at a wire tip reading road signs.",
+        "prompt": "Which structure detects directional cues for an extending axon?",
+        "answer": "The growth cone."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "An axon turns away from a signal while its soma stays in place. What changed?",
+        "answer": "Axon guidance",
+        "other": [
+          "Cell birth",
+          "Germ layer formation"
+        ],
+        "why": "The growing projection changed direction."
+      },
+      {
+        "prompt": "An early cortical neuron settles before a later wave passes it. Where will it usually lie?",
+        "answer": "Deeper than the later wave",
+        "other": [
+          "Outside the later wave",
+          "Inside a peripheral nerve"
+        ],
+        "why": "Inside-out layering places many early arrivals deeper."
+      }
+    ]
+  },
+  {
+    "id": "circuit-refinement",
+    "title": "Refining circuits",
+    "goal": "Compare cell survival, pruning, myelination and experience-dependent change.",
+    "refs": [
+      "BF50",
+      "BF52",
+      "BF53",
+      "BF54",
+      "NS26"
+    ],
+    "practice": [
+      "D021",
+      "D022",
+      "D023",
+      "D024",
+      "D025",
+      "D026",
+      "D027",
+      "D028",
+      "D029",
+      "D030"
+    ],
+    "intro": "When axons reach their targets, cells establish synapses. Developing networks then change as some connections strengthen and others are removed. Glia help both the formation of synapses and the insulation of axons.",
+    "example": "Imagine a city removing an unused road while keeping both neighborhoods. That resembles pruning. Removing an entire building is closer to losing a cell. Insulating a cable changes how it carries a signal.",
+    "focus": {
+      "term": "Timing matters",
+      "detail": "During critical periods, particular experiences have an especially strong influence on a developing circuit. Different systems follow different schedules. Learning continues beyond childhood."
+    },
+    "explore": [
+      {
+        "term": "Survival",
+        "detail": "Target tissues supply limited trophic factors. Some developing neurons that receive too little survival support activate apoptosis, a regulated cell death program."
+      },
+      {
+        "term": "Pruning",
+        "detail": "Synaptic pruning removes some connections. Experience influences which connections persist. The neurons on each side can remain alive. Glial cells called astrocytes can help neurons form synapses."
+      },
+      {
+        "term": "Myelin",
+        "detail": "Oligodendrocytes form CNS myelin. Insulation speeds signaling. Myelination continues in association areas during adolescence as networks supporting planning and working memory develop."
+      }
+    ],
+    "cues": [
+      {
+        "hook": "Prune the branch",
+        "link": "Picture trimming a branch while the tree stays alive.",
+        "prompt": "Which process can remove a connection without killing the neuron?",
+        "answer": "Synaptic pruning."
+      },
+      {
+        "hook": "A trophy for survival",
+        "link": "A trophy cues trophic factors, signals supporting survival.",
+        "prompt": "What cell program can follow insufficient survival signals?",
+        "answer": "Apoptosis."
+      },
+      {
+        "hook": "Windows and wire wrapping",
+        "link": "A window cues timing. Wrapping a wire cues insulation.",
+        "prompt": "Which process increases axonal insulation?",
+        "answer": "Myelination. A critical period describes timing of sensitivity to experience."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "A neuron survives but loses several connections. Which process fits?",
+        "answer": "Pruning",
+        "other": [
+          "Apoptosis of that neuron",
+          "Neural induction"
+        ],
+        "why": "The change affects connections rather than survival of the cell."
+      },
+      {
+        "prompt": "Which finding is compatible with continued adolescent development?",
+        "answer": "Increasing myelination in association areas",
+        "other": [
+          "Every circuit stops changing at birth",
+          "All neurons undergo apoptosis"
+        ],
+        "why": "White matter continues to mature during adolescence."
+      }
+    ]
+  }
+]

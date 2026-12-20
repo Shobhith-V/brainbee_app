@@ -1,3 +1,6 @@
+import tastesmell from '../content/questions/taste-smell.json'
+import development from '../content/questions/development.json'
+import imaging from '../content/questions/imaging.json'
 import type {Learning} from "./learning"
 import catalog from '../content/catalog.json'
 import neuroanatomy from '../content/questions/neuroanatomy.json'
@@ -26,6 +29,10 @@ const questions:Record<keyof typeof catalog.topics,Question[]> = {
   'movement': movement as Question[],
   'memory': memory as Question[],
   'sleep': sleep as Question[],
+  'taste-smell': tastesmell as Question[],
+  'development': development as Question[],
+  'imaging': imaging as Question[],
+
 }
 
 export const topics = (Object.keys(questions) as (keyof typeof questions)[]).map(key=>{
@@ -47,10 +54,14 @@ export function dateKey(offset=0) {
   d.setDate(d.getDate()+offset)
   return [d.getFullYear(),d.getMonth()+1,d.getDate()].join('-')
 }
-export function daily() {
-  let seed=dateKey().split("").reduce((n,c)=>n*31+c.charCodeAt(0)>>>0,0)
+export function daily(date=new Date()) {
+  const day=Date.UTC(date.getFullYear(),date.getMonth(),date.getDate())/86400000
+  let seed=Math.imul(day,2654435761)>>>0
   const random=()=>((seed=Math.imul(seed,1664525)+1013904223>>>0)/2**32)
-  const selected=shuffle(topics,random).slice(0,10).map(t=>shuffle(t.items,random)[0])
+  // Shift the ten-topic window by the omitted count so every topic appears within two days.
+  const offset=day*Math.max(1,topics.length-10)%topics.length
+  const rotation=topics.slice(offset).concat(topics.slice(0,offset))
+  const selected=rotation.slice(0,10).map(t=>shuffle(t.items,random)[0])
   const rest=shuffle(bank.filter(q=>!selected.includes(q)),random)
   return shuffle([...selected,...rest.slice(0,10-selected.length)],random)
 }

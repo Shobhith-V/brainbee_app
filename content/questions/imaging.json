@@ -1,0 +1,485 @@
+[
+  {
+    "id": "I001",
+    "concept": "brain-structure",
+    "pattern": "abbreviation",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 108,
+    "prompt": "Expand MRI.",
+    "format": "short",
+    "answer": [
+      "magnetic resonance imaging"
+    ],
+    "explanation": "The name refers to magnetic resonance.",
+    "status": "draft"
+  },
+  {
+    "id": "I002",
+    "concept": "brain-structure",
+    "pattern": "terminology",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 108,
+    "prompt": "What field examines the microscopic organization of tissue?",
+    "format": "short",
+    "answer": [
+      "histology"
+    ],
+    "explanation": "Microscopic examination reveals tissue architecture.",
+    "status": "draft"
+  },
+  {
+    "id": "I003",
+    "concept": "brain-structure",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 108,
+    "prompt": "What kind of microscopy resolved individual cell membranes at synapses using a beam of electrons?",
+    "format": "short",
+    "answer": [
+      "electron microscopy",
+      "electron microscope",
+      "EM"
+    ],
+    "explanation": "Electron microscopy resolves very fine structural detail.",
+    "status": "draft"
+  },
+  {
+    "id": "I004",
+    "concept": "brain-structure",
+    "pattern": "comparison",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 108,
+    "prompt": "Which tool is better suited to seeing a single synaptic cleft than a whole-brain MRI scan?",
+    "format": "choice",
+    "answer": "Electron microscope",
+    "explanation": "A cleft is much smaller than the structures resolved by conventional brain MRI.",
+    "status": "draft",
+    "options": [
+      "MEG scanner",
+      "Scalp EEG",
+      "Electron microscope"
+    ]
+  },
+  {
+    "id": "I005",
+    "concept": "brain-structure",
+    "pattern": "abbreviation",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 44,
+    "prompt": "What does DTI stand for?",
+    "format": "short",
+    "answer": [
+      "diffusion tensor imaging"
+    ],
+    "explanation": "It models directional water diffusion.",
+    "status": "draft"
+  },
+  {
+    "id": "I006",
+    "concept": "brain-structure",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 54,
+    "prompt": "Which brain tissue is commonly studied by DTI to estimate fiber organization?",
+    "format": "short",
+    "answer": [
+      "white matter"
+    ],
+    "explanation": "White matter contains many bundles of axons.",
+    "status": "draft"
+  },
+  {
+    "id": "I007",
+    "concept": "brain-structure",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "NS",
+    "page": 44,
+    "prompt": "An MRI tract map is a direct photograph of each individual axon. True or false?",
+    "format": "boolean",
+    "answer": false,
+    "explanation": "Tract maps are models based on diffusion data.",
+    "status": "draft"
+  },
+  {
+    "id": "I008",
+    "concept": "brain-structure",
+    "pattern": "cause-effect",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 108,
+    "prompt": "What historical question did detailed images of separate neuronal membranes help settle?",
+    "format": "choice",
+    "answer": "Whether neurons are distinct cells",
+    "explanation": "A visible separation supports the idea of individual cells.",
+    "status": "draft",
+    "options": [
+      "Whether neurons are distinct cells",
+      "Which sound has higher pitch",
+      "Whether a person is dreaming"
+    ]
+  },
+  {
+    "id": "I009",
+    "concept": "brain-structure",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 108,
+    "prompt": "Match the anatomical question to a method.",
+    "format": "match",
+    "answer": {
+      "Overall brain shape": "Structural MRI",
+      "Ultrastructure of a synapse": "Electron microscopy",
+      "Route of a labeled neuronal projection": "Anatomical tracing"
+    },
+    "explanation": "Scale and the structure of interest determine the method.",
+    "status": "draft"
+  },
+  {
+    "id": "I010",
+    "concept": "brain-structure",
+    "pattern": "cause-effect",
+    "difficulty": 4,
+    "source": "NS",
+    "page": 44,
+    "prompt": "Two fiber bundles cross inside one imaging volume. Why might a single preferred diffusion direction be misleading?",
+    "format": "choice",
+    "answer": "It may conceal multiple fiber orientations",
+    "explanation": "One dominant direction can oversimplify complex tissue.",
+    "status": "draft",
+    "options": [
+      "It may conceal multiple fiber orientations",
+      "Water always stops at a crossing",
+      "It records every action potential"
+    ]
+  },
+  {
+    "id": "I011",
+    "concept": "functional-imaging",
+    "pattern": "abbreviation",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 112,
+    "prompt": "What does the lowercase f in fMRI mean?",
+    "format": "short",
+    "answer": [
+      "functional"
+    ],
+    "explanation": "Functional imaging examines changes associated with activity.",
+    "status": "draft"
+  },
+  {
+    "id": "I012",
+    "concept": "functional-imaging",
+    "pattern": "abbreviation",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 44,
+    "prompt": "Expand BOLD in the context of functional MRI.",
+    "format": "short",
+    "answer": [
+      "blood oxygen level dependent",
+      "blood oxygenation level dependent",
+      "blood-oxygen-level-dependent",
+      "blood-oxygenation-level-dependent",
+      "blood oxygen level-dependent",
+      "blood oxygenation level-dependent",
+      "blood oxygenation-level-dependent"
+    ],
+    "explanation": "The contrast depends on blood oxygenation.",
+    "status": "draft"
+  },
+  {
+    "id": "I013",
+    "concept": "functional-imaging",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 44,
+    "prompt": "Which oxygen-carrying blood protein provides the magnetic contrast underlying BOLD?",
+    "format": "short",
+    "answer": [
+      "hemoglobin",
+      "haemoglobin"
+    ],
+    "explanation": "Its magnetic properties vary with oxygenation.",
+    "status": "draft"
+  },
+  {
+    "id": "I014",
+    "concept": "functional-imaging",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 113,
+    "prompt": "BOLD fMRI directly counts action potentials from individual neurons. True or false?",
+    "format": "boolean",
+    "answer": false,
+    "explanation": "Its signal reflects changes in blood oxygenation.",
+    "status": "draft"
+  },
+  {
+    "id": "I015",
+    "concept": "functional-imaging",
+    "pattern": "abbreviation",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 43,
+    "prompt": "Expand PET as a brain imaging technique.",
+    "format": "short",
+    "answer": [
+      "positron emission tomography"
+    ],
+    "explanation": "PET maps the distribution of a radioactive tracer.",
+    "status": "draft"
+  },
+  {
+    "id": "I016",
+    "concept": "functional-imaging",
+    "pattern": "comparison",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 113,
+    "prompt": "Which of these methods ordinarily requires a radioactive tracer?",
+    "format": "choice",
+    "answer": "PET",
+    "explanation": "PET relies on a positron-emitting label.",
+    "status": "draft",
+    "options": [
+      "Scalp EEG",
+      "BOLD fMRI",
+      "PET"
+    ]
+  },
+  {
+    "id": "I017",
+    "concept": "functional-imaging",
+    "pattern": "cause-effect",
+    "difficulty": 3,
+    "source": "NS",
+    "page": 43,
+    "prompt": "A PET study uses a labeled glucose analog. Which process is it designed to estimate?",
+    "format": "choice",
+    "answer": "Glucose use",
+    "explanation": "Glucose uptake provides information about metabolism.",
+    "status": "draft",
+    "options": [
+      "Skull thickness",
+      "Glucose use",
+      "The direction of every axon"
+    ]
+  },
+  {
+    "id": "I018",
+    "concept": "functional-imaging",
+    "pattern": "cause-effect",
+    "difficulty": 4,
+    "source": "NS",
+    "page": 45,
+    "prompt": "Why compare reading words with viewing similar-looking symbols rather than only a blank screen?",
+    "format": "choice",
+    "answer": "To better control for visual processing",
+    "explanation": "Matching visual features reduces one alternative explanation.",
+    "status": "draft",
+    "options": [
+      "To better control for visual processing",
+      "To remove all brain activity",
+      "To stop blood flow during reading"
+    ]
+  },
+  {
+    "id": "I019",
+    "concept": "functional-imaging",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "NS",
+    "page": 45,
+    "prompt": "An uncolored region on a task contrast map must have been completely inactive. True or false?",
+    "format": "boolean",
+    "answer": false,
+    "explanation": "Similar responses during both conditions can yield little contrast.",
+    "status": "draft"
+  },
+  {
+    "id": "I020",
+    "concept": "functional-imaging",
+    "pattern": "comparison",
+    "difficulty": 4,
+    "source": "BF",
+    "page": 113,
+    "prompt": "Match each technique to its characteristic signal.",
+    "format": "match",
+    "answer": {
+      "BOLD fMRI": "Blood oxygenation contrast",
+      "PET": "Radioactive tracer distribution",
+      "MEG": "Magnetic fields from neural currents"
+    },
+    "explanation": "These methods rely on distinct physical signals.",
+    "status": "draft"
+  },
+  {
+    "id": "I021",
+    "concept": "research-methods",
+    "pattern": "abbreviation",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 14,
+    "prompt": "Which three-letter abbreviation describes a scalp recording of electrical brain activity?",
+    "format": "short",
+    "answer": [
+      "EEG"
+    ],
+    "explanation": "An electroencephalogram records voltage differences.",
+    "status": "draft"
+  },
+  {
+    "id": "I022",
+    "concept": "research-methods",
+    "pattern": "abbreviation",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 113,
+    "prompt": "What does MEG stand for?",
+    "format": "short",
+    "answer": [
+      "magnetoencephalography",
+      "magnetoencephalogram"
+    ],
+    "explanation": "Magnetoencephalography detects fields generated by neural currents.",
+    "status": "draft"
+  },
+  {
+    "id": "I023",
+    "concept": "research-methods",
+    "pattern": "terminology",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 113,
+    "prompt": "What kind of resolution describes the ability to distinguish two closely timed responses?",
+    "format": "short",
+    "answer": [
+      "temporal resolution"
+    ],
+    "explanation": "Temporal resolution concerns timing.",
+    "status": "draft"
+  },
+  {
+    "id": "I024",
+    "concept": "research-methods",
+    "pattern": "terminology",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 113,
+    "prompt": "What kind of resolution distinguishes nearby sources of activity in space?",
+    "format": "short",
+    "answer": [
+      "spatial resolution"
+    ],
+    "explanation": "Spatial detail helps separate locations.",
+    "status": "draft"
+  },
+  {
+    "id": "I025",
+    "concept": "research-methods",
+    "pattern": "cause-effect",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 113,
+    "prompt": "Why combine MEG with functional MRI in one study?",
+    "format": "choice",
+    "answer": "To combine rapid timing with localization",
+    "explanation": "The two methods offer complementary information.",
+    "status": "draft",
+    "options": [
+      "To combine rapid timing with localization",
+      "To replace the need for any comparisons",
+      "To make both methods radioactive"
+    ]
+  },
+  {
+    "id": "I026",
+    "concept": "research-methods",
+    "pattern": "clue",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 109,
+    "prompt": "Which research technique uses light-sensitive proteins to change selected neurons’ activity?",
+    "format": "short",
+    "answer": [
+      "optogenetics"
+    ],
+    "explanation": "Light can modulate cells expressing the relevant proteins.",
+    "status": "draft"
+  },
+  {
+    "id": "I027",
+    "concept": "research-methods",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 109,
+    "prompt": "Optogenetic methods can only excite neurons, never suppress them. True or false?",
+    "format": "boolean",
+    "answer": false,
+    "explanation": "Different light-sensitive proteins can activate or inhibit cells.",
+    "status": "draft"
+  },
+  {
+    "id": "I028",
+    "concept": "research-methods",
+    "pattern": "comparison",
+    "difficulty": 4,
+    "source": "BF",
+    "page": 109,
+    "prompt": "Which provides stronger evidence that a circuit contributes causally to a behavior?",
+    "format": "choice",
+    "answer": "A controlled intervention changes the behavior",
+    "explanation": "A controlled intervention can test what changes when activity is altered.",
+    "status": "draft",
+    "options": [
+      "A controlled intervention changes the behavior",
+      "Its shape appears on MRI",
+      "The region happens to be active"
+    ]
+  },
+  {
+    "id": "I029",
+    "concept": "research-methods",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 113,
+    "prompt": "Which neuroscience field uses mathematical models to explain and predict neural activity?",
+    "format": "short",
+    "answer": [
+      "computational neuroscience"
+    ],
+    "explanation": "Model predictions are compared with measurements.",
+    "status": "draft"
+  },
+  {
+    "id": "I030",
+    "concept": "research-methods",
+    "pattern": "cause-effect",
+    "difficulty": 4,
+    "source": "BF",
+    "page": 113,
+    "prompt": "A model explains the recordings it was built from but fails on independent recordings. What is the best response?",
+    "format": "choice",
+    "answer": "Reassess its assumptions and predictive limits",
+    "explanation": "Generalization to independent observations tests the model.",
+    "status": "draft",
+    "options": [
+      "Declare it universally correct",
+      "Reassess its assumptions and predictive limits",
+      "Discard the independent recordings automatically"
+    ]
+  }
+]

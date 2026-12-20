@@ -1,0 +1,502 @@
+[
+  {
+    "id": "G001",
+    "concept": "taste-buds",
+    "pattern": "terminology",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 25,
+    "prompt": "What scientific term means the sense of taste?",
+    "format": "short",
+    "answer": [
+      "gustation"
+    ],
+    "explanation": "Gustatory cells respond to chemicals in food.",
+    "status": "draft"
+  },
+  {
+    "id": "G002",
+    "concept": "taste-buds",
+    "pattern": "numerical",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 25,
+    "prompt": "How many classic taste qualities are listed in Brain Facts?",
+    "format": "short",
+    "answer": [
+      "five",
+      "5"
+    ],
+    "explanation": "Sweet, sour, salty, bitter and umami form the classic list.",
+    "status": "draft"
+  },
+  {
+    "id": "G003",
+    "concept": "taste-buds",
+    "pattern": "clue",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 25,
+    "prompt": "Which taste quality describes the savory character of broth?",
+    "format": "short",
+    "answer": [
+      "umami"
+    ],
+    "explanation": "Umami is the savory taste.",
+    "status": "draft"
+  },
+  {
+    "id": "G004",
+    "concept": "taste-buds",
+    "pattern": "exception",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 25,
+    "prompt": "Which is an aroma description outside the five classic tastes?",
+    "format": "choice",
+    "answer": "Floral",
+    "explanation": "Floral notes depend heavily on smell.",
+    "status": "draft",
+    "options": [
+      "Salty",
+      "Floral",
+      "Sour",
+      "Bitter"
+    ]
+  },
+  {
+    "id": "G005",
+    "concept": "taste-buds",
+    "pattern": "numerical",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 25,
+    "prompt": "Which range best estimates the sensory cells in a single taste bud in Brain Facts?",
+    "format": "choice",
+    "answer": "50–100",
+    "explanation": "A single bud contains dozens of cells.",
+    "status": "draft",
+    "options": [
+      "50–100",
+      "5,000–10,000",
+      "1–2"
+    ]
+  },
+  {
+    "id": "G006",
+    "concept": "taste-buds",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 25,
+    "prompt": "Taste buds occur exclusively on the tongue. True or false?",
+    "format": "boolean",
+    "answer": false,
+    "explanation": "They also occur along the roof and back of the mouth.",
+    "status": "draft"
+  },
+  {
+    "id": "G007",
+    "concept": "taste-buds",
+    "pattern": "cause-effect",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 25,
+    "prompt": "A student detects sweetness near the side of the tongue. Which claim does this contradict?",
+    "format": "choice",
+    "answer": "Sweetness is exclusive to the tip",
+    "explanation": "The familiar map of exclusive tongue zones is inaccurate.",
+    "status": "draft",
+    "options": [
+      "Taste involves chemicals",
+      "Sweetness is exclusive to the tip",
+      "Taste buds contain cells"
+    ]
+  },
+  {
+    "id": "G008",
+    "concept": "taste-buds",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 25,
+    "prompt": "What clusters house the mouth’s gustatory receptor cells?",
+    "format": "short",
+    "answer": [
+      "taste buds",
+      "taste bud"
+    ],
+    "explanation": "A bud contains multiple sensory cells.",
+    "status": "draft"
+  },
+  {
+    "id": "G009",
+    "concept": "taste-buds",
+    "pattern": "cause-effect",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 25,
+    "prompt": "Why is regular turnover useful for taste receptor cells?",
+    "format": "choice",
+    "answer": "They are exposed to potential damage",
+    "explanation": "Their exposed location makes replacement useful.",
+    "status": "draft",
+    "options": [
+      "They control tongue movement",
+      "They are exposed to potential damage",
+      "They are protected inside the skull"
+    ]
+  },
+  {
+    "id": "G010",
+    "concept": "taste-buds",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 25,
+    "prompt": "Match each sensory term with its meaning.",
+    "format": "match",
+    "answer": {
+      "Gustation": "Sense of taste",
+      "Umami": "Savory quality",
+      "Taste bud": "Receptor cell cluster"
+    },
+    "explanation": "The terms name a sense, a quality and a structure.",
+    "status": "draft"
+  },
+  {
+    "id": "G011",
+    "concept": "olfaction",
+    "pattern": "terminology",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 25,
+    "prompt": "What is the scientific name for smell?",
+    "format": "short",
+    "answer": [
+      "olfaction"
+    ],
+    "explanation": "Olfaction detects airborne chemicals.",
+    "status": "draft"
+  },
+  {
+    "id": "G012",
+    "concept": "olfaction",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 25,
+    "prompt": "Where is the odor-sensitive patch of tissue located?",
+    "format": "choice",
+    "answer": "High in the nasal cavity",
+    "explanation": "Air currents deliver molecules to this tissue.",
+    "status": "draft",
+    "options": [
+      "Inside the tongue",
+      "On the eardrum",
+      "High in the nasal cavity"
+    ]
+  },
+  {
+    "id": "G013",
+    "concept": "olfaction",
+    "pattern": "terminology",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 25,
+    "prompt": "What hair-like projections of olfactory sensory neurons bear odor receptors?",
+    "format": "short",
+    "answer": [
+      "cilia",
+      "olfactory cilia"
+    ],
+    "explanation": "Cilia expose receptors to odorants.",
+    "status": "draft"
+  },
+  {
+    "id": "G014",
+    "concept": "olfaction",
+    "pattern": "numerical",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 25,
+    "prompt": "How many olfactory bulbs are normally present in humans?",
+    "format": "short",
+    "answer": [
+      "2",
+      "two"
+    ],
+    "explanation": "The olfactory bulbs are paired.",
+    "status": "draft"
+  },
+  {
+    "id": "G015",
+    "concept": "olfaction",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 25,
+    "prompt": "Which major brain division contains the olfactory bulbs?",
+    "format": "short",
+    "answer": [
+      "forebrain",
+      "prosencephalon"
+    ],
+    "explanation": "The bulbs are forebrain structures.",
+    "status": "draft"
+  },
+  {
+    "id": "G016",
+    "concept": "olfaction",
+    "pattern": "sequence",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 25,
+    "prompt": "Order the early stages in odor detection.",
+    "format": "order",
+    "answer": [
+      "Odorant binds a receptor",
+      "Olfactory receptor neuron signals",
+      "Olfactory bulb processes input",
+      "Primary olfactory cortex receives output"
+    ],
+    "explanation": "Receptor axons project into the bulb before cortical processing.",
+    "status": "draft"
+  },
+  {
+    "id": "G017",
+    "concept": "olfaction",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 25,
+    "prompt": "Every odor molecule activates exactly one dedicated receptor neuron. True or false?",
+    "format": "boolean",
+    "answer": false,
+    "explanation": "Odors evoke patterns across populations.",
+    "status": "draft"
+  },
+  {
+    "id": "G018",
+    "concept": "olfaction",
+    "pattern": "cause-effect",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 25,
+    "prompt": "Two odorants activate groups A and B versus A and C. What can distinguish them?",
+    "format": "choice",
+    "answer": "The different combinations of active cells",
+    "explanation": "The pattern differs even if the number of active groups is equal.",
+    "status": "draft",
+    "options": [
+      "The number of nostrils",
+      "The different combinations of active cells",
+      "The existence of group A alone"
+    ]
+  },
+  {
+    "id": "G019",
+    "concept": "olfaction",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 25,
+    "prompt": "Which lobe includes anterior regions associated with primary olfactory processing?",
+    "format": "short",
+    "answer": [
+      "temporal",
+      "temporal lobe"
+    ],
+    "explanation": "Primary olfactory areas include anterior temporal regions.",
+    "status": "draft"
+  },
+  {
+    "id": "G020",
+    "concept": "olfaction",
+    "pattern": "cause-effect",
+    "difficulty": 4,
+    "source": "BF",
+    "page": 25,
+    "prompt": "If receptor axons are interrupted as they cross the skull, which target loses their direct input?",
+    "format": "choice",
+    "answer": "Olfactory bulb",
+    "explanation": "The bulb is the immediate destination of the disrupted axons.",
+    "status": "draft",
+    "options": [
+      "Olfactory bulb",
+      "Medulla",
+      "Gustatory cortex"
+    ]
+  },
+  {
+    "id": "G021",
+    "concept": "flavor",
+    "pattern": "numerical",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 25,
+    "prompt": "How many cranial nerves carry gustatory input in the textbook account?",
+    "format": "short",
+    "answer": [
+      "three",
+      "3"
+    ],
+    "explanation": "Facial, glossopharyngeal and vagus fibers contribute.",
+    "status": "draft"
+  },
+  {
+    "id": "G022",
+    "concept": "flavor",
+    "pattern": "exception",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 25,
+    "prompt": "Which nerve is outside the group carrying taste from the mouth and throat?",
+    "format": "choice",
+    "answer": "Optic",
+    "explanation": "The optic nerve carries retinal signals.",
+    "status": "draft",
+    "options": [
+      "Facial",
+      "Optic",
+      "Vagus",
+      "Glossopharyngeal"
+    ]
+  },
+  {
+    "id": "G023",
+    "concept": "flavor",
+    "pattern": "clue",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 25,
+    "prompt": "Complete the taste nerve trio alongside the facial and vagus nerves.",
+    "format": "short",
+    "answer": [
+      "glossopharyngeal",
+      "glossopharyngeal nerve",
+      "CN IX"
+    ],
+    "explanation": "Glossopharyngeal fibers also convey taste.",
+    "status": "draft"
+  },
+  {
+    "id": "G024",
+    "concept": "flavor",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 25,
+    "prompt": "Where in the CNS do gustatory fibers first relay information from the mouth?",
+    "format": "short",
+    "answer": [
+      "brainstem",
+      "brain stem",
+      "medulla",
+      "medulla oblongata"
+    ],
+    "explanation": "Taste fibers project into brainstem nuclei.",
+    "status": "draft"
+  },
+  {
+    "id": "G025",
+    "concept": "flavor",
+    "pattern": "sequence",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 25,
+    "prompt": "Order the central taste route beginning with a cranial nerve.",
+    "format": "order",
+    "answer": [
+      "Cranial nerve",
+      "Brainstem",
+      "Thalamus",
+      "Gustatory cortex"
+    ],
+    "explanation": "The central relay sequence differs from the initial smell pathway.",
+    "status": "draft"
+  },
+  {
+    "id": "G026",
+    "concept": "flavor",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 25,
+    "prompt": "Which buried cortical region participates in taste processing alongside frontal areas?",
+    "format": "short",
+    "answer": [
+      "insula",
+      "insular cortex",
+      "insular lobe"
+    ],
+    "explanation": "The insula is part of the gustatory network.",
+    "status": "draft"
+  },
+  {
+    "id": "G027",
+    "concept": "flavor",
+    "pattern": "comparison",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 25,
+    "prompt": "Which chemical sense reaches primary cortex before an obligatory thalamic relay?",
+    "format": "choice",
+    "answer": "Smell",
+    "explanation": "Bulb output reaches primary olfactory cortex directly.",
+    "status": "draft",
+    "options": [
+      "Neither",
+      "Taste",
+      "Smell"
+    ]
+  },
+  {
+    "id": "G028",
+    "concept": "flavor",
+    "pattern": "cause-effect",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 25,
+    "prompt": "Why can a congested nose make fruit flavors difficult to distinguish even when sweetness remains?",
+    "format": "choice",
+    "answer": "Less odor information combines with taste",
+    "explanation": "Smell contributes to the identity of food.",
+    "status": "draft",
+    "options": [
+      "Taste fibers normally pass through the nose",
+      "The tongue loses all taste buds immediately",
+      "Less odor information combines with taste"
+    ]
+  },
+  {
+    "id": "G029",
+    "concept": "flavor",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 26,
+    "prompt": "Reduced sensitivity to both smell and taste can alter flavor perception with age. True or false?",
+    "format": "boolean",
+    "answer": true,
+    "explanation": "Both chemical senses contribute to flavor.",
+    "status": "draft"
+  },
+  {
+    "id": "G030",
+    "concept": "flavor",
+    "pattern": "comparison",
+    "difficulty": 4,
+    "source": "BF",
+    "page": 25,
+    "prompt": "Match each signal with its characteristic destination.",
+    "format": "match",
+    "answer": {
+      "Olfactory receptor axons": "Olfactory bulb",
+      "Taste cranial nerve fibers": "Brainstem taste nuclei",
+      "Thalamic taste output": "Gustatory cortex"
+    },
+    "explanation": "The routes differ before contributing to flavor.",
+    "status": "draft"
+  }
+]

@@ -1,0 +1,500 @@
+[
+  {
+    "id": "D001",
+    "concept": "neural-tube",
+    "pattern": "numerical",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 46,
+    "prompt": "How many primary embryonic germ layers are described in Brain Facts?",
+    "format": "short",
+    "answer": [
+      "three",
+      "3"
+    ],
+    "explanation": "The layers are ectoderm, mesoderm and endoderm.",
+    "status": "draft"
+  },
+  {
+    "id": "D002",
+    "concept": "neural-tube",
+    "pattern": "sequence",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 46,
+    "prompt": "Arrange the early germ layers from outermost to innermost.",
+    "format": "order",
+    "answer": [
+      "Ectoderm",
+      "Mesoderm",
+      "Endoderm"
+    ],
+    "explanation": "The prefix meso indicates the middle.",
+    "status": "draft"
+  },
+  {
+    "id": "D003",
+    "concept": "neural-tube",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 46,
+    "prompt": "Which germ layer gives rise to the neural plate?",
+    "format": "short",
+    "answer": [
+      "ectoderm",
+      "neural ectoderm",
+      "neuroectoderm"
+    ],
+    "explanation": "Part of the outer layer becomes neural tissue.",
+    "status": "draft"
+  },
+  {
+    "id": "D004",
+    "concept": "neural-tube",
+    "pattern": "terminology",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 46,
+    "prompt": "What process directs some ectodermal cells toward a neural fate?",
+    "format": "short",
+    "answer": [
+      "neural induction",
+      "induction"
+    ],
+    "explanation": "Nearby signals help specify neural identity.",
+    "status": "draft"
+  },
+  {
+    "id": "D005",
+    "concept": "neural-tube",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 46,
+    "prompt": "Which middle germ layer supplies early signals involved in neural induction in the textbook model?",
+    "format": "short",
+    "answer": [
+      "mesoderm"
+    ],
+    "explanation": "Signals from underlying tissue influence the ectoderm.",
+    "status": "draft"
+  },
+  {
+    "id": "D006",
+    "concept": "neural-tube",
+    "pattern": "clue",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 48,
+    "prompt": "Which hollow embryonic structure gives rise to the brain and spinal cord?",
+    "format": "short",
+    "answer": [
+      "neural tube"
+    ],
+    "explanation": "The edges of the neural plate meet to form this structure.",
+    "status": "draft"
+  },
+  {
+    "id": "D007",
+    "concept": "neural-tube",
+    "pattern": "exception",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 14,
+    "prompt": "Which is not one of the three primary brain divisions of the early neural tube?",
+    "format": "choice",
+    "answer": "Cerebellum",
+    "explanation": "The cerebellum develops within the hindbrain.",
+    "status": "draft",
+    "options": [
+      "Forebrain",
+      "Cerebellum",
+      "Hindbrain",
+      "Midbrain"
+    ]
+  },
+  {
+    "id": "D008",
+    "concept": "neural-tube",
+    "pattern": "terminology",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 47,
+    "prompt": "What is a gradual change in the concentration of a signal across tissue called?",
+    "format": "short",
+    "answer": [
+      "gradient",
+      "concentration gradient",
+      "chemical gradient",
+      "morphogen gradient"
+    ],
+    "explanation": "Cells can use the local concentration as positional information.",
+    "status": "draft"
+  },
+  {
+    "id": "D009",
+    "concept": "neural-tube",
+    "pattern": "clue",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 47,
+    "prompt": "Which developmental signaling protein shares its name with a speedy hedgehog?",
+    "format": "short",
+    "answer": [
+      "Sonic hedgehog",
+      "SHH",
+      "sonic hedgehog protein"
+    ],
+    "explanation": "It helps pattern the developing nervous system.",
+    "status": "draft"
+  },
+  {
+    "id": "D010",
+    "concept": "neural-tube",
+    "pattern": "cause-effect",
+    "difficulty": 4,
+    "source": "BF",
+    "page": 47,
+    "prompt": "Two otherwise similar cells respond differently near and far from a signal source. What could account for this?",
+    "format": "choice",
+    "answer": "Different concentrations of the same cue",
+    "explanation": "Distinct exposure levels can trigger different responses.",
+    "status": "draft",
+    "options": [
+      "Different concentrations of the same cue",
+      "An identical concentration at every point",
+      "The absence of any positional signal"
+    ]
+  },
+  {
+    "id": "D011",
+    "concept": "neural-migration",
+    "pattern": "terminology",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 47,
+    "prompt": "What is the production of new neurons called?",
+    "format": "short",
+    "answer": [
+      "neurogenesis"
+    ],
+    "explanation": "Genesis refers to formation.",
+    "status": "draft"
+  },
+  {
+    "id": "D012",
+    "concept": "neural-migration",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 48,
+    "prompt": "Which zone near the developing brain’s fluid spaces is a major birthplace of cortical neurons?",
+    "format": "short",
+    "answer": [
+      "ventricular zone",
+      "ventricular"
+    ],
+    "explanation": "Precursors divide near the inner surface.",
+    "status": "draft"
+  },
+  {
+    "id": "D013",
+    "concept": "neural-migration",
+    "pattern": "terminology",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 48,
+    "prompt": "What term describes a newly formed neuron moving its cell body toward its destination?",
+    "format": "short",
+    "answer": [
+      "migration",
+      "neuronal migration",
+      "neural migration"
+    ],
+    "explanation": "Migration relocates the cell body.",
+    "status": "draft"
+  },
+  {
+    "id": "D014",
+    "concept": "neural-migration",
+    "pattern": "clue",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 48,
+    "prompt": "Which elongated glial cells guide many young neurons toward the cortical surface?",
+    "format": "short",
+    "answer": [
+      "radial glia",
+      "radial glial cells",
+      "radial glial cell"
+    ],
+    "explanation": "Their processes act as scaffolding.",
+    "status": "draft"
+  },
+  {
+    "id": "D015",
+    "concept": "neural-migration",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 48,
+    "prompt": "In typical inside-out cortical development, which group occupies the more superficial layers?",
+    "format": "choice",
+    "answer": "Later arrivals",
+    "explanation": "Many later neurons pass earlier neurons during migration.",
+    "status": "draft",
+    "options": [
+      "Later arrivals",
+      "Only glial cells",
+      "Earlier arrivals"
+    ]
+  },
+  {
+    "id": "D016",
+    "concept": "neural-migration",
+    "pattern": "direct",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 49,
+    "prompt": "Name the exploratory enlargement at the tip of a growing axon.",
+    "format": "short",
+    "answer": [
+      "growth cone",
+      "axonal growth cone"
+    ],
+    "explanation": "It responds to molecular signals along the route.",
+    "status": "draft"
+  },
+  {
+    "id": "D017",
+    "concept": "neural-migration",
+    "pattern": "exception",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 49,
+    "prompt": "Which is a neurotransmitter rather than one of the axon guidance families listed in Brain Facts?",
+    "format": "choice",
+    "answer": "Acetylcholine",
+    "explanation": "The other three are classic guidance families.",
+    "status": "draft",
+    "options": [
+      "Acetylcholine",
+      "Ephrin",
+      "Semaphorin",
+      "Netrin"
+    ]
+  },
+  {
+    "id": "D018",
+    "concept": "neural-migration",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 49,
+    "prompt": "All axon guidance signals attract the growing tip. True or false?",
+    "format": "boolean",
+    "answer": false,
+    "explanation": "Repulsion also helps steer axons into appropriate pathways.",
+    "status": "draft"
+  },
+  {
+    "id": "D019",
+    "concept": "neural-migration",
+    "pattern": "cause-effect",
+    "difficulty": 4,
+    "source": "BF",
+    "page": 49,
+    "prompt": "A growth cone lacks the receptor for a nearby guidance cue. What ability is most directly affected?",
+    "format": "choice",
+    "answer": "Detecting that cue",
+    "explanation": "Receptors allow a growth cone to respond to particular signals.",
+    "status": "draft",
+    "options": [
+      "Generating all nearby neurons",
+      "Making every cellular protein",
+      "Detecting that cue"
+    ]
+  },
+  {
+    "id": "D020",
+    "concept": "neural-migration",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 48,
+    "prompt": "Match the developmental task to the structure involved.",
+    "format": "match",
+    "answer": {
+      "Production of many cortical neurons": "Ventricular zone",
+      "Migration scaffold": "Radial glia",
+      "Exploring axon tip": "Growth cone"
+    },
+    "explanation": "A birthplace, a migration route and a guidance structure serve different roles.",
+    "status": "draft"
+  },
+  {
+    "id": "D021",
+    "concept": "circuit-refinement",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 50,
+    "prompt": "Which glial cells can promote formation of new synapses in addition to supporting neurons chemically?",
+    "format": "short",
+    "answer": [
+      "astrocytes",
+      "astrocyte"
+    ],
+    "explanation": "Astrocytes can release signals that promote synapse formation.",
+    "status": "draft"
+  },
+  {
+    "id": "D022",
+    "concept": "circuit-refinement",
+    "pattern": "terminology",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 50,
+    "prompt": "Which survival-promoting signals are supplied in limited amounts by developing target tissues?",
+    "format": "short",
+    "answer": [
+      "trophic factors",
+      "neurotrophic factors",
+      "trophic factor"
+    ],
+    "explanation": "Receiving enough of these signals supports neuronal survival.",
+    "status": "draft"
+  },
+  {
+    "id": "D023",
+    "concept": "circuit-refinement",
+    "pattern": "cause-effect",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 50,
+    "prompt": "Which outcome can follow a shortage of survival signals in a developing neuron?",
+    "format": "choice",
+    "answer": "Apoptosis",
+    "explanation": "A cell death program may be activated.",
+    "status": "draft",
+    "options": [
+      "Guaranteed myelination",
+      "Apoptosis",
+      "Immediate conversion into a glial cell"
+    ]
+  },
+  {
+    "id": "D024",
+    "concept": "circuit-refinement",
+    "pattern": "terminology",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 53,
+    "prompt": "What developmental process selectively removes some synaptic connections?",
+    "format": "short",
+    "answer": [
+      "synaptic pruning",
+      "pruning",
+      "synapse elimination"
+    ],
+    "explanation": "Circuits are refined as connections change.",
+    "status": "draft"
+  },
+  {
+    "id": "D025",
+    "concept": "circuit-refinement",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 53,
+    "prompt": "Pruning a synapse always kills both neurons that formed it. True or false?",
+    "format": "boolean",
+    "answer": false,
+    "explanation": "A synapse can disappear while both cells remain.",
+    "status": "draft"
+  },
+  {
+    "id": "D026",
+    "concept": "circuit-refinement",
+    "pattern": "terminology",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 53,
+    "prompt": "What term describes a developmental window of especially strong sensitivity to particular inputs?",
+    "format": "short",
+    "answer": [
+      "critical period",
+      "sensitive period",
+      "critical window"
+    ],
+    "explanation": "Timing can influence how experience shapes a circuit.",
+    "status": "draft"
+  },
+  {
+    "id": "D027",
+    "concept": "circuit-refinement",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 54,
+    "prompt": "Myelination in the human brain ends at birth. True or false?",
+    "format": "boolean",
+    "answer": false,
+    "explanation": "It continues as childhood and adolescent networks mature.",
+    "status": "draft"
+  },
+  {
+    "id": "D028",
+    "concept": "circuit-refinement",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 54,
+    "prompt": "Which change is associated with more efficient communication among developing cortical regions?",
+    "format": "choice",
+    "answer": "Increased myelination",
+    "explanation": "Myelin helps action potentials travel efficiently.",
+    "status": "draft",
+    "options": [
+      "Increased myelination",
+      "Permanent closure of every synapse",
+      "Loss of all axons"
+    ]
+  },
+  {
+    "id": "D029",
+    "concept": "circuit-refinement",
+    "pattern": "cause-effect",
+    "difficulty": 4,
+    "source": "BF",
+    "page": 53,
+    "prompt": "The same sensory input changes a circuit more at one age than another. What does this suggest?",
+    "format": "choice",
+    "answer": "A period of heightened sensitivity",
+    "explanation": "Effects of experience can depend on developmental timing.",
+    "status": "draft",
+    "options": [
+      "A period of heightened sensitivity",
+      "All learning ends after infancy",
+      "Sensory experience never matters"
+    ]
+  },
+  {
+    "id": "D030",
+    "concept": "circuit-refinement",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 50,
+    "prompt": "Match the change to its main target.",
+    "format": "match",
+    "answer": {
+      "Apoptosis": "Whole cell",
+      "Synaptic pruning": "Connection",
+      "Myelination": "Axon insulation"
+    },
+    "explanation": "The three processes operate on different parts of a circuit.",
+    "status": "draft"
+  }
+]

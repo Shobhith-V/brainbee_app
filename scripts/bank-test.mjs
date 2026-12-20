@@ -8,11 +8,11 @@ const {outputText}=ts.transpileModule(source,{compilerOptions:{module:ts.ModuleK
 const api={}
 new Function('exports','require',outputText)(api,require)
 const {bank,daily,correct,solution}=api
-assert.equal(bank.length,270)
-assert.equal(api.topics.length,9)
+assert.equal(bank.length,360)
+assert.equal(api.topics.length,12)
 for(const topic of api.topics){
   assert.equal(topic.items.length,30,topic.name)
-  assert(daily().some(q=>topic.items.includes(q)))
+  assert([...daily(new Date(2026,11,31)),...daily(new Date(2027,0,1))].some(q=>topic.items.includes(q)))
   assert(readFileSync('public/art/'+topic.art+'.svg','utf8').includes('<svg'))
 }
 assert.equal(new Set(daily()).size,10)
@@ -26,4 +26,4 @@ for(const q of bank){
   if(q.options)for(const option of q.options)assert.equal(correct(q,[option]),option===a)
   if(q.asset)assert.deepEqual(readFileSync('content/images/'+q.asset+'.svg'),readFileSync('public/'+q.asset+'.svg'))
 }
-console.log('All 270 scoring checks, diagrams and daily selection passed')
+console.log('All 360 scoring checks, diagrams and daily selection passed')

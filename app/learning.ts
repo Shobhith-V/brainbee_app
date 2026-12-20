@@ -1,5 +1,15 @@
-import lessons from '../content/lessons/neuroanatomy.json'
-export {lessons}
+import catalog from '../content/catalog.json'
+import neuroanatomy from '../content/lessons/neuroanatomy.json'
+import tastesmell from '../content/lessons/taste-smell.json'
+import development from '../content/lessons/development.json'
+import imaging from '../content/lessons/imaging.json'
+
+const paths = {neuroanatomy,'taste-smell':tastesmell,development,imaging}
+export const courses=Object.entries(paths).map(([key,units])=>{
+  const {title,art}=catalog.topics[key as keyof typeof paths]
+  return {title,art,units:units.map(unit=>({...unit,course:title,art}))}
+})
+export const lessons=courses.flatMap(course=>course.units)
 export type Lesson=typeof lessons[number]
 export type Recall={due:string;level:number}
 export type Learning={

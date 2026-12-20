@@ -1,0 +1,253 @@
+[
+  {
+    "id": "brain-structure",
+    "title": "Seeing brain structure",
+    "goal": "Choose an appropriate scale for studying tissue, anatomy and connections.",
+    "refs": [
+      "BF54",
+      "BF107",
+      "BF108",
+      "NS44"
+    ],
+    "practice": [
+      "I001",
+      "I002",
+      "I003",
+      "I004",
+      "I005",
+      "I006",
+      "I007",
+      "I008",
+      "I009",
+      "I010"
+    ],
+    "intro": "A whole-brain scan can reveal the shape of a region. To examine the membranes at a synapse, a scientist needs a very different instrument. Start by asking how small the feature is and whether the brain must be studied in a living person.",
+    "example": "Imagine a city map, a map of rail lines and a close photograph of a door hinge. They show different things even when they describe the same city.",
+    "focus": {
+      "term": "Estimates and evidence",
+      "detail": "Diffusion imaging measures water movement. Models use that signal to estimate fiber orientations. A line on a tract map does not prove a direct synapse between two cells."
+    },
+    "explore": [
+      {
+        "term": "Microscopy",
+        "detail": "Histology studies tissues. Electron microscopy uses electrons to resolve very small structures, revealing distinct membranes and the gaps between neurons at chemical synapses. Anatomical tracers serve a different purpose. Following a label along an axon can reveal where it projects."
+      },
+      {
+        "term": "Structural MRI",
+        "detail": "Magnetic resonance imaging uses magnetic fields and radio waves to produce detailed images of internal anatomy. Conventional structural MRI can distinguish gray and white matter without a radioactive tracer."
+      },
+      {
+        "term": "Diffusion tensor imaging",
+        "detail": "DTI is an MRI approach that describes the directional diffusion of water. It is useful for studying the organization of white matter pathways."
+      }
+    ],
+    "cues": [
+      {
+        "hook": "Map, tracks, tiny gaps",
+        "link": "Imagine zooming from a city map to railway tracks to the gap between two rails.",
+        "prompt": "Which tools suit gross anatomy, white matter organization and synaptic detail?",
+        "answer": "Structural MRI, DTI and electron microscopy, respectively."
+      },
+      {
+        "hook": "D for direction",
+        "link": "Draw an arrow along a bundle of fibers and imagine water moving more readily along it.",
+        "prompt": "What physical process does diffusion MRI measure?",
+        "answer": "Water diffusion. Fiber paths are inferred."
+      },
+      {
+        "hook": "Tissue history",
+        "link": "Link histology to a tissue sample under a microscope.",
+        "prompt": "What is the study of microscopic tissue organization called?",
+        "answer": "Histology."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "A scientist wants a detailed whole-brain image from a living volunteer. What fits?",
+        "answer": "Structural MRI",
+        "other": [
+          "Electron microscopy of a section",
+          "A tissue stain alone"
+        ],
+        "why": "MRI can image internal anatomy in a living person."
+      },
+      {
+        "prompt": "Which observation is closest to what DTI actually measures?",
+        "answer": "Directional water diffusion",
+        "other": [
+          "Messages passing through each synapse",
+          "Conscious thought"
+        ],
+        "why": "Fiber orientation is estimated from diffusion patterns."
+      }
+    ]
+  },
+  {
+    "id": "functional-imaging",
+    "title": "Reading functional brain scans",
+    "goal": "Explain what fMRI and PET detect and interpret a task comparison.",
+    "refs": [
+      "BF112",
+      "BF113",
+      "NS43",
+      "NS44",
+      "NS45"
+    ],
+    "practice": [
+      "I011",
+      "I012",
+      "I013",
+      "I014",
+      "I015",
+      "I016",
+      "I017",
+      "I018",
+      "I019",
+      "I020"
+    ],
+    "intro": "Active neural tissue uses energy. Its blood supply and oxygenation change as activity changes. Functional MRI can use these changes to estimate which regions are more engaged during a task.",
+    "example": "Suppose a volunteer reads words and then looks at a blank screen. Differences include vision as well as reading. Comparing words with visually similar symbols can better isolate processes associated with reading.",
+    "focus": {
+      "term": "Read the legend",
+      "detail": "Colored patches often represent a statistical difference between conditions. They are not a photograph of thoughts, temperature or every active neuron. A difference alone cannot show a region is necessary for a task."
+    },
+    "explore": [
+      {
+        "term": "BOLD signal",
+        "detail": "Oxygenated and deoxygenated hemoglobin have different magnetic properties. Blood-oxygen-level-dependent contrast reflects changes in blood oxygenation, an indirect marker of neural activity. The vascular response is slower than an electrical spike, so this approach has limited timing precision."
+      },
+      {
+        "term": "PET",
+        "detail": "Positron emission tomography detects signals from a radioactive tracer. A labeled glucose analog can reveal patterns of energy use. Other tracers target other molecules."
+      },
+      {
+        "term": "Comparison",
+        "detail": "A control condition should share irrelevant features with the task of interest. Researchers compare signals and consider alternative explanations before drawing conclusions."
+      }
+    ],
+    "cues": [
+      {
+        "hook": "BOLD blood",
+        "link": "The B in BOLD points you to the blood supply. Imagine a delivery truck arriving after a request.",
+        "prompt": "Does BOLD count action potentials directly?",
+        "answer": "No. It reflects blood oxygenation changes linked to activity."
+      },
+      {
+        "hook": "PET follows a package",
+        "link": "Picture a labeled parcel moving through tissue. The label makes its distribution detectable.",
+        "prompt": "Which scan needs a radioactive tracer?",
+        "answer": "PET. Standard BOLD fMRI does not."
+      },
+      {
+        "hook": "Change one thing",
+        "link": "Imagine comparing two nearly identical pictures. Circle the difference before interpreting the result.",
+        "prompt": "Why use a matched control task?",
+        "answer": "It helps separate the process of interest from shared sensory or motor demands."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "A color map shows a larger BOLD response for words than symbols. What is supported?",
+        "answer": "A difference between those conditions",
+        "other": [
+          "Only that region can read",
+          "The colored cells are hotter"
+        ],
+        "why": "The map shows a contrast, not a direct measurement of temperature or necessity."
+      },
+      {
+        "prompt": "Which method would track a specially labeled molecule in a living brain?",
+        "answer": "PET",
+        "other": [
+          "A conventional scalp EEG",
+          "Structural MRI alone"
+        ],
+        "why": "The choice of tracer determines what PET can reveal."
+      }
+    ]
+  },
+  {
+    "id": "research-methods",
+    "title": "Time, location and evidence",
+    "goal": "Distinguish recording, intervention and model-based inference.",
+    "refs": [
+      "BF14",
+      "BF108",
+      "BF109",
+      "BF113",
+      "NS45"
+    ],
+    "practice": [
+      "I021",
+      "I022",
+      "I023",
+      "I024",
+      "I025",
+      "I026",
+      "I027",
+      "I028",
+      "I029",
+      "I030"
+    ],
+    "intro": "Some questions ask when a response begins. Others ask where it occurs or whether changing a circuit changes behavior. Each question calls for different kinds of evidence.",
+    "example": "Imagine tracking responses to a drumbeat. A fast recording can separate early and late responses. A functional scan helps localize activity. Combining results can give a richer account of timing and location.",
+    "focus": {
+      "term": "Prediction matters",
+      "detail": "Computational neuroscientists build models of circuits and compare predictions with data. A useful model should explain observations and survive tests on new data."
+    },
+    "explore": [
+      {
+        "term": "EEG and MEG",
+        "detail": "Electroencephalography records voltage differences at the scalp. Magnetoencephalography detects magnetic fields produced by neural currents. Both can follow rapidly changing activity. EEG is short for electroencephalography. An individual recording is called an electroencephalogram."
+      },
+      {
+        "term": "Two resolutions",
+        "detail": "Temporal resolution describes how finely changes in time can be distinguished. Spatial resolution describes the ability to separate nearby locations. MEG provides fast timing while fMRI can provide complementary localization."
+      },
+      {
+        "term": "Optogenetics",
+        "detail": "In research models, light-sensitive proteins allow selected cells to be activated or inhibited using light. A controlled intervention can test a causal hypothesis beyond observing a correlation."
+      }
+    ],
+    "cues": [
+      {
+        "hook": "Electric E, magnetic M",
+        "link": "Think E for electrical potentials and M for magnetic fields.",
+        "prompt": "Which technique measures fields from neural currents?",
+        "answer": "MEG. EEG measures differences in electrical potential."
+      },
+      {
+        "hook": "Stopwatch or street map",
+        "link": "A stopwatch asks when. A map asks where.",
+        "prompt": "Which resolution distinguishes events close together in time?",
+        "answer": "Temporal resolution. Spatial resolution distinguishes locations."
+      },
+      {
+        "hook": "Watch, change, predict",
+        "link": "Picture an observer, a switch and a forecast.",
+        "prompt": "Which is an intervention, recording a signal or changing a circuit’s activity?",
+        "answer": "Changing activity is an intervention. Recording alone is observation."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Which technique would best separate two neural responses milliseconds apart among these choices?",
+        "answer": "MEG",
+        "other": [
+          "Structural MRI",
+          "A stained tissue section"
+        ],
+        "why": "Rapid magnetic changes can reveal fine timing."
+      },
+      {
+        "prompt": "A model fits yesterday’s data. What is a useful next step?",
+        "answer": "Test predictions on new data",
+        "other": [
+          "Assume it is the only possible explanation",
+          "Ignore contradictory measurements"
+        ],
+        "why": "New observations can expose weaknesses in a model."
+      }
+    ]
+  }
+]

@@ -3,7 +3,7 @@ import {ArrowLeft,ArrowRight,BookOpen,CheckCircle2,ChevronRight,Lightbulb,Rotate
 import {bank,dateKey,Question,shuffle,useStats} from './bank'
 import {asset} from './assets'
 import {Atlas,Stem} from './atlas'
-import {cues,emptyLearning,Lesson,lessons,rate,scheduled} from './learning'
+import {courses,cues,emptyLearning,Lesson,lessons,rate,scheduled} from './learning'
 
 const stages=['Read','Explore','Remember','Check','Practice']
 const names:Record<string,string>={REVIEW:'Brain Bee Review · pp. 1–2',GUIDE:'Study Guide 1 · p. 1',RU:'Rutgers samples · p. 1',TBB:'Toronto samples · p. 1'}
@@ -90,7 +90,7 @@ export default function Learn({start,view,setView}:{start:(name:string,items:Que
   const progress=s.learning||emptyLearning
   const [search,setSearch]=useState('')
   const [review,setReview]=useState<Card[]>([])
-  const matches=cues.filter(c=>[c.hook,c.link,c.prompt,c.answer,lessons.find(l=>l.id===c.lesson)?.title].join(' ').toLowerCase().includes(search.trim().toLowerCase()))
+  const matches=cues.filter(c=>[c.hook,c.link,c.prompt,c.answer,lessons.find(l=>l.id===c.lesson)?.course,lessons.find(l=>l.id===c.lesson)?.title].join(' ').toLowerCase().includes(search.trim().toLowerCase()))
   const due=cues.filter(c=>progress.cards[c.id]?.due<=scheduled())
   const index=lessons.findIndex(l=>l.id===view)
   const lesson=lessons[index]
@@ -119,8 +119,8 @@ export default function Learn({start,view,setView}:{start:(name:string,items:Que
   </section>
   if(!lesson)return <div className="course">
     <section className="panel intro">
-      <img src={asset('/art/brain.svg')} alt=""/>
-      <b className="eyebrow">Neuroanatomy · {lessons.length} lessons</b>
+      <img src={asset('/art/'+(resume?.art||'brain')+'.svg')} alt=""/>
+      <b className="eyebrow">{resume?.course||"Neuroscience"} · {lessons.length} total lessons</b>
       <h2>{resume?.title||'All lessons complete'}</h2>
       <p>{resume?.goal||'Keep the connections fresh with a mixed review.'}</p>
       <div className="row"><progress value={progress.completed.length} max={lessons.length}/><b>{progress.completed.length}/{lessons.length}</b></div>
@@ -141,14 +141,18 @@ export default function Learn({start,view,setView}:{start:(name:string,items:Que
         <button className="back" onClick={()=>open(c.lesson,0)}>Read lesson <ChevronRight size={16}/></button>
       </details>)}</div>
     </details>
-    <div className="heading"><h2>Neuroanatomy lessons</h2><span>Start anywhere</span></div>
-    <div className="lessonGrid">{lessons.map((l,i)=>{
+    <div className="stops mt-5">{courses.map((course,i)=><button key={course.title} onClick={()=>document.getElementById('course-'+i)?.scrollIntoView({block:'start'})}>{course.title}</button>)}</div>
+    {courses.map((course,number)=><section key={course.title} id={'course-'+number}>
+    <div className="heading"><h2>{course.title}</h2><span>{course.units.filter(l=>progress.completed.includes(l.id)).length}/{course.units.length} complete</span></div>
+    <div className="lessonGrid">{course.units.map(l=>{
+      const i=lessons.indexOf(l)
       const done=progress.completed.includes(l.id)
       return <button key={l.id} className="lessonCard" onClick={()=>open(l.id,done?0:undefined)}>
         <b>{done?<CheckCircle2/>:String(i+1).padStart(2,'0')}</b>
         <div><h3>{l.title}</h3><p>{l.goal}</p><small>{done?'Completed · Review':progress.steps[l.id]!==undefined?'Resume · '+stages[progress.steps[l.id]]:'3 memory tricks · 2 checks'}</small></div>
         <ChevronRight size={18}/></button>
     })}</div>
+    </section>)}
   </div>
   const step=progress.steps[view]??0
   const complete=progress.completed.includes(view)
@@ -156,7 +160,7 @@ export default function Learn({start,view,setView}:{start:(name:string,items:Que
   return <div className="study">
     <div className="row mb-5"><button className="back" onClick={()=>open('')}><ArrowLeft/>All lessons</button><b className="ml-auto">Lesson {index+1} of {lessons.length}</b></div>
     <section className="panel">
-      <div className="eyebrow"><BookOpen size={17}/> Neuroanatomy <span><Star size={15}/>{complete?'Completed':'50 XP'}</span></div>
+      <div className="eyebrow"><BookOpen size={17}/> {lesson.course} <span><Star size={15}/>{complete?'Completed':'50 XP'}</span></div>
       <h2>{lesson.title}</h2>
       <div className="steps">{stages.map((name,i)=><button key={name} aria-current={step===i?'step':undefined} disabled={i>step&&!complete} onClick={()=>open(view,i)}>{name}</button>)}</div>
       {step===0&&<>

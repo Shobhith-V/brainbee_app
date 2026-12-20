@@ -94,6 +94,36 @@
       ],
       "target": 30,
       "art": "sleep"
+    },
+    "taste-smell": {
+      "title": "Taste and Smell",
+      "art": "senses",
+      "target": 30,
+      "concepts": [
+        "taste-buds",
+        "olfaction",
+        "flavor"
+      ]
+    },
+    "development": {
+      "title": "Brain Development",
+      "art": "growth",
+      "target": 30,
+      "concepts": [
+        "neural-tube",
+        "neural-migration",
+        "circuit-refinement"
+      ]
+    },
+    "imaging": {
+      "title": "Imaging and Research",
+      "art": "scan",
+      "target": 30,
+      "concepts": [
+        "brain-structure",
+        "functional-imaging",
+        "research-methods"
+      ]
     }
   },
   "formats": {

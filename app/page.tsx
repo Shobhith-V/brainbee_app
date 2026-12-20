@@ -103,10 +103,10 @@ export default function App(){
         <img src={asset("/art/bee.svg")} alt=""/>
         <i>✦</i><i>✦</i><i>✦</i><i>✦</i>
         <div className="relative"><span className="badge"><Star fill="currentColor" size={15}/>{completed?'Completed today':'Up to 100 XP'}</span>
-        <h2>Daily Challenge</h2><p>10 questions <em>•</em> All topics <em>•</em> <Clock3 size={16}/> 5 min</p>
+        <h2>Daily Challenge</h2><p>10 questions <em>•</em> Mixed topics <em>•</em> <Clock3 size={16}/> 5 min</p>
         <button className="primary" onClick={()=>start('Daily challenge')}>{completed?'Practice again':'Start challenge'}<ArrowRight/></button></div>
       </section>}
-      {isHome&&<button className="learnBanner" onClick={()=>go('Learn')}><GraduationCap/><span>Learn neuroanatomy</span><small>{s.learning?.completed.length||0} of {lessons.length} lessons complete</small><ChevronRight/></button>}
+      {isHome&&<button className="learnBanner" onClick={()=>go('Learn')}><GraduationCap/><span>Learn neuroscience</span><small>{s.learning?.completed.length||0} of {lessons.length} lessons complete</small><ChevronRight/></button>}
       {(isHome||page==='Topics')&&<>
         {isHome&&<div className="heading"><h2>Explore topics</h2><button onClick={()=>go('Topics')}>View all {topics.length} <ArrowRight/></button></div>}
         {!isHome&&<p className="mb-5 text-slate-600">{topics.length} topics · {bank.length} questions</p>}
@@ -125,10 +125,10 @@ export default function App(){
         <p>{page==='Practice'?'Choose any combination below. You’ll get feedback after each answer.':'Recall the answer, then flip the card to check it.'}</p>{chooser}
         <Start count={count} onClick={()=>start(page,filtered,count)}/></section>}
       {page==='Games'&&<div className="games">{games.map(([name,desc,Icon],i)=><button className={'panel tone'+i%3} key={name} onClick={()=>start(name,gamePools[i],i===5?10:undefined)}><Icon/><h3>{name}</h3><p>{desc}</p><b>Play <ArrowRight/></b></button>)}</div>}
-      {page==='Mock exam'&&<section className="panel"><Trophy/><h2>Brain Bee mock exam</h2><p>10 minutes · 10 short-answer and true/false questions · All topics</p><p>Practice without hints. Check your answers and textbook references after submitting. This is an independent practice exam.</p><button className="primary" onClick={()=>start(page,exam,10)}>Begin exam <ArrowRight/></button></section>}
+      {page==='Mock exam'&&<section className="panel"><Trophy/><h2>Brain Bee mock exam</h2><p>10 minutes · 10 short-answer and true/false questions · Mixed topics</p><p>Practice without hints. Check your answers and textbook references after submitting. This is an independent practice exam.</p><button className="primary" onClick={()=>start(page,exam,10)}>Begin exam <ArrowRight/></button></section>}
       {page==='Progress'&&<section className="panel"><h2>Level {levelIndex+1} · {titles[levelIndex]}</h2>
         <p>{s.xp} XP earned · {s.hits} correct in {s.attempts} attempts · {streak} day streak</p>
-        <button className="back" onClick={()=>go('Learn')}>Neuroanatomy · {s.learning?.completed.length||0}/{lessons.length} lessons complete <ArrowRight size={16}/></button>
+        <button className="back" onClick={()=>go('Learn')}>Learning · {s.learning?.completed.length||0}/{lessons.length} lessons complete <ArrowRight size={16}/></button>
         <h3>Topic mastery</h3><p>Percentage of each topic’s questions answered correctly on your latest attempt.</p>
         <ResponsiveContainer width="100%" height={topics.length*48+45}>
           <BarChart layout="vertical" data={topics.map(t=>({name:t.name,value:mastery(t.items)}))} margin={{right:36}}>

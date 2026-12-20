@@ -1,13 +1,18 @@
 import assert from 'node:assert/strict'
 import {readFileSync} from 'node:fs'
 const load=file=>JSON.parse(readFileSync('content/'+file+'.json','utf8'))
-const lessons=load('lessons/neuroanatomy')
+const paths=['neuroanatomy','taste-smell','development','imaging']
+const lessons=paths.flatMap(k=>load('lessons/'+k))
+for(const key of paths){
+  const linked=load('lessons/'+key).filter(l=>l.id!=='challenge').flatMap(l=>l.practice)
+  assert.deepEqual(new Set(linked),new Set(load('questions/'+key).map(q=>q.id)),key)
+}
 const anatomy=load('questions/neuroanatomy')
 const {sources}=load('catalog')
-const all=new Set(anatomy.map(q=>q.id))
+const all=new Set(paths.flatMap(k=>load('questions/'+k).map(q=>q.id)))
 const taught=new Set()
 const prompts=new Set()
-assert.equal(lessons.length,10)
+assert.equal(lessons.length,19)
 assert.equal(new Set(lessons.map(l=>l.id)).size,lessons.length)
 function unique(text){
   assert(text.trim()&&!prompts.has(text),text)
@@ -39,5 +44,5 @@ for(const l of lessons){
   }
 }
 assert.deepEqual(taught,all)
-assert.deepEqual(new Set(lessons.find(l=>l.id==='challenge').practice),all)
-console.log('Ten lessons, 30 cues, 20 checks and all anatomy question links passed')
+assert.deepEqual(new Set(lessons.find(l=>l.id==='challenge').practice),new Set(anatomy.map(q=>q.id)))
+console.log('19 lessons, 57 cues, 38 checks and all four courses’ question links passed')

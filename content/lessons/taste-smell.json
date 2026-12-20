@@ -1,0 +1,246 @@
+[
+  {
+    "id": "taste-buds",
+    "title": "Inside a taste bud",
+    "goal": "Separate taste qualities from flavors and common tongue-map myths.",
+    "refs": [
+      "BF24",
+      "BF25",
+      "BF26"
+    ],
+    "practice": [
+      "G001",
+      "G002",
+      "G003",
+      "G004",
+      "G005",
+      "G006",
+      "G007",
+      "G008",
+      "G009",
+      "G010"
+    ],
+    "intro": "Chewing releases molecules that stimulate taste receptor cells. These cells gather in taste buds on the tongue and in other parts of the mouth. Gustation is the scientific name for taste.",
+    "example": "Think of a tomato. It can taste sweet, sour and savory all at once. Move it from the front of the tongue to the side and those qualities do not switch off at an imaginary border.",
+    "focus": {
+      "term": "A bud is a cluster",
+      "detail": "Brain Facts estimates 50–100 sensory cells in a taste bud. A bud is neither a single cell nor a single taste quality."
+    },
+    "explore": [
+      {
+        "term": "Five qualities",
+        "detail": "Sweet, sour, salty, bitter and umami are the five classic qualities. Umami describes the savory quality of foods such as broth."
+      },
+      {
+        "term": "Location",
+        "detail": "Taste buds occur on the tongue and also toward the roof and back of the mouth. Regions can differ in sensitivity without having exclusive jobs."
+      },
+      {
+        "term": "Renewal",
+        "detail": "Exposure to food and the environment can damage receptor cells. Taste receptor cells are regularly replaced."
+      }
+    ],
+    "cues": [
+      {
+        "hook": "Three S friends bring broth",
+        "link": "Sweet, sour and salty sit at one table. Bitter brings the B and savory broth brings umami.",
+        "prompt": "List the five classic qualities.",
+        "answer": "Sweet, sour, salty, bitter and umami."
+      },
+      {
+        "hook": "A bouquet in a bud",
+        "link": "Imagine a single flower bud holding dozens of tiny sensors.",
+        "prompt": "Is a taste bud a single receptor cell?",
+        "answer": "No. It contains a cluster of sensory cells."
+      },
+      {
+        "hook": "Erase the borders",
+        "link": "Picture wiping colored zones off a tongue diagram.",
+        "prompt": "Is sweetness detected only at the tip?",
+        "answer": "No. Taste qualities are detected across multiple regions."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "A diagram places bitterness only at the back of the tongue. What should change?",
+        "answer": "Remove exclusive zones",
+        "other": [
+          "Move bitterness to the tip only",
+          "Remove bitterness entirely"
+        ],
+        "why": "Multiple regions can detect bitterness."
+      },
+      {
+        "prompt": "Which pair names taste qualities rather than food aromas?",
+        "answer": "Sour and salty",
+        "other": [
+          "Rose and vanilla",
+          "Coffee and mint"
+        ],
+        "why": "Taste qualities are building blocks of more complex food experiences."
+      }
+    ]
+  },
+  {
+    "id": "olfaction",
+    "title": "From a sniff to a pattern",
+    "goal": "Trace an odor signal and explain how combinations encode smells.",
+    "refs": [
+      "BF25",
+      "BF26"
+    ],
+    "practice": [
+      "G011",
+      "G012",
+      "G013",
+      "G014",
+      "G015",
+      "G016",
+      "G017",
+      "G018",
+      "G019",
+      "G020"
+    ],
+    "intro": "Olfaction is the sense of smell. Air currents bring odor molecules to a patch of sensory tissue high in the nasal cavity. Molecules bind receptors on tiny projections of olfactory neurons, starting a signal that travels toward the brain.",
+    "example": "Imagine a piano. A small set of keys can play many chords. Different mixtures of active receptor neurons can similarly distinguish many odors.",
+    "focus": {
+      "term": "A special route",
+      "detail": "Signals reach primary olfactory cortex without an obligatory first thalamic relay. Other stages of odor processing can still involve the thalamus."
+    },
+    "explore": [
+      {
+        "term": "Cilia",
+        "detail": "These fine projections on receptor neurons provide surfaces for detecting odor molecules. One receptor type can respond to more than one odorant."
+      },
+      {
+        "term": "Olfactory bulbs",
+        "detail": "Sensory axons pass through small openings in the skull to paired forebrain structures called olfactory bulbs. The bulbs process patterns of input. In humans there is normally one bulb on each side."
+      },
+      {
+        "term": "Olfactory cortex",
+        "detail": "Bulb output reaches primary olfactory areas, including regions near the front of the temporal lobe. Further processing combines smell with other information."
+      }
+    ],
+    "cues": [
+      {
+        "hook": "Nose, bulb, cortex",
+        "link": "Trace a line upward from the nose to a bulb, then back to cortex.",
+        "prompt": "What receives receptor axons before cortex?",
+        "answer": "The olfactory bulb."
+      },
+      {
+        "hook": "A scent chord",
+        "link": "Imagine two smells playing overlapping chords with one different note.",
+        "prompt": "How can overlapping receptor responses encode different odors?",
+        "answer": "Different combinations form distinguishable activity patterns."
+      },
+      {
+        "hook": "Smell skips a stop",
+        "link": "Picture the smell train reaching primary cortex without a thalamic ticket check.",
+        "prompt": "Which usual sensory relay is bypassed on this initial route?",
+        "answer": "The thalamus. This exception applies to the initial route."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Two smells activate some of the same cells. Must they smell identical?",
+        "answer": "No, the full patterns can differ",
+        "other": [
+          "Yes, one shared cell decides",
+          "Yes, the bulbs ignore patterns"
+        ],
+        "why": "The combination of responses carries information."
+      },
+      {
+        "prompt": "Which signal travels through small openings in the skull?",
+        "answer": "Input from olfactory receptor neurons",
+        "other": [
+          "Input from the taste buds",
+          "Motor commands to the tongue"
+        ],
+        "why": "Olfactory receptor axons cross to the bulbs."
+      }
+    ]
+  },
+  {
+    "id": "flavor",
+    "title": "How the brain builds flavor",
+    "goal": "Compare taste and smell pathways and explain why a blocked nose changes food.",
+    "refs": [
+      "BF25",
+      "BF26"
+    ],
+    "practice": [
+      "G021",
+      "G022",
+      "G023",
+      "G024",
+      "G025",
+      "G026",
+      "G027",
+      "G028",
+      "G029",
+      "G030"
+    ],
+    "intro": "Taste cells communicate with fibers of three cranial nerves. Their signals enter the brainstem and pass through the thalamus to gustatory cortex, including the insula and nearby frontal cortex.",
+    "example": "When your nose is blocked, a sweet jelly bean can still be sweet even if you cannot tell strawberry from cherry. The food’s odor contributes to its identity.",
+    "focus": {
+      "term": "Two routes converge",
+      "detail": "Taste and smell both detect chemicals, but their first neural relays differ. Their signals combine in the brain to contribute to flavor, alongside texture and temperature. A reduced sense of smell can make it harder to detect hazards or distinguish familiar foods."
+    },
+    "explore": [
+      {
+        "term": "Cranial nerves",
+        "detail": "The facial, glossopharyngeal and vagus nerves carry taste signals. These are three routes in parallel, not stations that a single impulse visits in sequence."
+      },
+      {
+        "term": "Central taste route",
+        "detail": "The brainstem receives taste input before the thalamus. The insula and neighboring frontal areas help represent taste qualities."
+      },
+      {
+        "term": "Sensory change",
+        "detail": "Olfactory neurons and taste receptor cells can be replaced. Reduced sensitivity with age can make complex flavors harder to distinguish. Smell and taste also warn us of hazards."
+      }
+    ],
+    "cues": [
+      {
+        "hook": "Fresh Grapes Vanish",
+        "link": "F, G and V cue three nerves. Picture them carrying grapes along separate roads.",
+        "prompt": "Name the three cranial nerves carrying taste.",
+        "answer": "Facial, glossopharyngeal and vagus."
+      },
+      {
+        "hook": "Brainstem train into cortex",
+        "link": "Ride from Brainstem to Thalamus to Insula. The initials are B, T, I.",
+        "prompt": "Which relay follows the brainstem in the taste route?",
+        "answer": "Thalamus, before gustatory cortex."
+      },
+      {
+        "hook": "Sweet stays, strawberry fades",
+        "link": "Imagine a jelly bean with its aroma switched off.",
+        "prompt": "Which component might survive a blocked nose?",
+        "answer": "Sweetness from taste receptors, even when the fruity identity fades."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Which pair of routes differs before entering primary sensory cortex?",
+        "answer": "Taste uses a thalamic relay and smell can bypass it",
+        "other": [
+          "Neither uses a relay of any kind",
+          "Both first pass through the olfactory bulb"
+        ],
+        "why": "The distinction concerns the first route to cortex."
+      },
+      {
+        "prompt": "A student distinguishes salt from sugar but cannot identify a familiar aroma. Which sense is most directly implicated?",
+        "answer": "Olfaction",
+        "other": [
+          "Gustation",
+          "Hearing"
+        ],
+        "why": "Distinguishing the basic tastes suggests some taste function remains."
+      }
+    ]
+  }
+]
