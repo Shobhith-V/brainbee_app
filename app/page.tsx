@@ -1,13 +1,15 @@
 'use client'
 import {asset} from './assets'
 import React,{useState,useEffect} from 'react'
-import {LayoutDashboard,BookOpen,Target,Gamepad2,Layers3,Trophy,Bookmark,BarChart3,RotateCcw,ArrowRight,ChevronRight,Clock3,Flame,Zap,Star,Menu,X,Settings,Heart,Timer,Shuffle,Scan,Medal,LockKeyhole} from 'lucide-react'
+import {LayoutDashboard,GraduationCap,BookOpen,Target,Gamepad2,Layers3,Trophy,Bookmark,BarChart3,RotateCcw,ArrowRight,ChevronRight,Clock3,Flame,Zap,Star,Menu,X,Settings,Heart,Timer,Shuffle,Scan,Medal,LockKeyhole} from 'lucide-react'
 import {BarChart,Bar,XAxis,YAxis,ResponsiveContainer,Cell} from 'recharts'
 import {bank,topics,useStats,hydrate,dateKey,daily,levels,shuffle,Question} from './bank'
 import Quiz from './quiz'
+import Learn from './learn'
+import {lessons} from './learning'
 
 const nav=[
-  ['Dashboard',LayoutDashboard],['Topics',BookOpen],['Practice',Target],['Games',Gamepad2],
+  ['Dashboard',LayoutDashboard],['Learn',GraduationCap],['Topics',BookOpen],['Practice',Target],['Games',Gamepad2],
   ['Flashcards',Layers3],['Mock exam',Trophy],['Progress',BarChart3],['Bookmarks',Bookmark],['Mistakes',RotateCcw]
 ] as const
 const games=[
@@ -25,6 +27,7 @@ const labels:Record<string,string>={short:'Short answer',image:'Image identifica
 export default function App(){
   const {data:s,ready,volatile}=useStats()
   const [page,setPage]=useState('Dashboard'),[menu,setMenu]=useState(false)
+  const [view,setView]=useState('')
   const [session,setSession]=useState<Session|null>(null)
   const [topic,setTopic]=useState(-1),[concept,setConcept]=useState(''),[format,setFormat]=useState(''),[level,setLevel]=useState(0)
   const [length,setLength]=useState(10)
@@ -36,8 +39,14 @@ export default function App(){
   let streak=0, yesterday=s.dates.includes(dateKey())?0:1
   while(s.dates.includes(dateKey(-streak-yesterday)))streak++
   const completed=s.daily===dateKey()
+  function updateLesson(id:string){
+    useStats.getState().update(st=>({...st,learning:{
+      cards:st.learning?.cards||{},completed:st.learning?.completed||[],
+      steps:{...st.learning?.steps,[id]:0},recent:id
+    }}))
+  }
   function go(p:string,i=-1) {
-    setPage(p); setTopic(i); setConcept(''); setFormat(''); setLevel(0);setLength(10);setMenu(false);setSession(null);window.scrollTo(0,0)
+    setView('');setPage(p); setTopic(i); setConcept(''); setFormat(''); setLevel(0);setLength(10);setMenu(false);setSession(null);window.scrollTo(0,0)
   }
   function start(name:string,pool=bank,n=pool.length){
     setSession({name,items:name==='Daily challenge'?daily():shuffle(pool).slice(0,n)})
@@ -62,13 +71,16 @@ export default function App(){
     </select></label>
     <p className="self-end">{filtered.length} matching questions</p>
   </div>
-  if(session)return <Quiz session={session} leave={()=>{setSession(null);window.scrollTo(0,0)}} again={()=>start(session.name,session.items)}/>
+  if(session)return <Quiz session={session} learn={id=>{
+    go('Learn');setView(id)
+    updateLesson(id)
+  }} leave={()=>{setSession(null);window.scrollTo(0,0)}} again={()=>start(session.name,session.items)}/>
   return <div className="shell">
     {menu&&<button className="shade" aria-label="Close menu" onClick={()=>setMenu(false)}/>}
     <aside className={menu?'open':''}>
       <button className="brand" onClick={()=>go('Dashboard')}><img src={asset("/art/mark.svg")} alt=""/>Neuro<span>Bee</span></button>
       <nav>{nav.map(([name,Icon],i)=><React.Fragment key={name}>
-        {i===6&&<div className="sub">My learning</div>}
+        {name==='Progress'&&<div className="sub">My learning</div>}
         <button onClick={()=>go(name)} aria-current={name===page?'page':undefined}><Icon/>{name}{name==='Mistakes'&&missed.length>0&&<small>{missed.length}</small>}</button>
       </React.Fragment>)}</nav>
       <div className="bottom">
@@ -85,6 +97,7 @@ export default function App(){
       </header>
       {volatile&&<p role="alert">Storage unavailable. Progress will last for this visit only.</p>}
       {!ready?<p>Loading your practice…</p>:<>
+      {page==='Learn'&&<Learn start={start} view={view} setView={setView}/>}
       {isHome&&<section className="hero">
         <svg className="trail" viewBox="0 0 550 230" fill="none" aria-hidden="true"><path d="M-32 164C106 232 138 82 80 103S163 241 265 102S341 222 591 164" stroke="white" opacity=".55" strokeWidth="2.5" strokeDasharray="6 8" strokeLinecap="round"/></svg>
         <img src={asset("/art/bee.svg")} alt=""/>
@@ -93,6 +106,7 @@ export default function App(){
         <h2>Daily Challenge</h2><p>10 questions <em>•</em> All topics <em>•</em> <Clock3 size={16}/> 5 min</p>
         <button className="primary" onClick={()=>start('Daily challenge')}>{completed?'Practice again':'Start challenge'}<ArrowRight/></button></div>
       </section>}
+      {isHome&&<button className="learnBanner" onClick={()=>go('Learn')}><GraduationCap/><span>Learn neuroanatomy</span><small>{s.learning?.completed.length||0} of {lessons.length} lessons complete</small><ChevronRight/></button>}
       {(isHome||page==='Topics')&&<>
         {isHome&&<div className="heading"><h2>Explore topics</h2><button onClick={()=>go('Topics')}>View all {topics.length} <ArrowRight/></button></div>}
         {!isHome&&<p className="mb-5 text-slate-600">{topics.length} topics · {bank.length} questions</p>}
@@ -114,6 +128,7 @@ export default function App(){
       {page==='Mock exam'&&<section className="panel"><Trophy/><h2>Brain Bee mock exam</h2><p>10 minutes · 10 short-answer and true/false questions · All topics</p><p>Practice without hints. Check your answers and textbook references after submitting. This is an independent practice exam.</p><button className="primary" onClick={()=>start(page,exam,10)}>Begin exam <ArrowRight/></button></section>}
       {page==='Progress'&&<section className="panel"><h2>Level {levelIndex+1} · {titles[levelIndex]}</h2>
         <p>{s.xp} XP earned · {s.hits} correct in {s.attempts} attempts · {streak} day streak</p>
+        <button className="back" onClick={()=>go('Learn')}>Neuroanatomy · {s.learning?.completed.length||0}/{lessons.length} lessons complete <ArrowRight size={16}/></button>
         <h3>Topic mastery</h3><p>Percentage of each topic’s questions answered correctly on your latest attempt.</p>
         <ResponsiveContainer width="100%" height={topics.length*48+45}>
           <BarChart layout="vertical" data={topics.map(t=>({name:t.name,value:mastery(t.items)}))} margin={{right:36}}>

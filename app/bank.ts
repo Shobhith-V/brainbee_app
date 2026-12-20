@@ -1,3 +1,4 @@
+import type {Learning} from "./learning"
 import catalog from '../content/catalog.json'
 import neuroanatomy from '../content/questions/neuroanatomy.json'
 import neuronsglia from '../content/questions/neurons-glia.json'
@@ -67,7 +68,7 @@ export function correct(q:Question, values:string[]) {
   if(q.format==='match'||q.format==='order')return Object.values(a).every((x,i)=>x===values[i])
   return (Array.isArray(a)?a:[String(a)]).some(x=>normalize(x)===normalize(values[0]))
 }
-export type Stats={xp:number; dates:string[]; last:Record<string,boolean>; saved:string[]; attempts:number; hits:number; daily:string; best:number}
+export type Stats={learning?:Learning; xp:number; dates:string[]; last:Record<string,boolean>; saved:string[]; attempts:number; hits:number; daily:string; best:number}
 const initial:Stats={xp:0,dates:[],last:{},saved:[],attempts:0,hits:0,daily:'',best:0}
 let db:IDBDatabase|undefined
 const key='neurobee-v1'

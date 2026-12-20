@@ -1,0 +1,902 @@
+[
+  {
+    "id": "organization",
+    "title": "Meet your nervous system",
+    "goal": "Trace a signal from skin to muscle and sort central from peripheral structures.",
+    "refs": [
+      "BF12",
+      "BF13",
+      "BF29",
+      "BF71",
+      "BF124",
+      "BF128",
+      "NS4",
+      "BF16",
+      "BF17",
+      "GUIDE",
+      "REVIEW"
+    ],
+    "practice": [
+      "A002",
+      "A008",
+      "A028",
+      "A029"
+    ],
+    "intro": "Touch a hot handle. Sensory neurons carry information toward your spinal cord. A local circuit can activate motor neurons to pull your hand away while signals also travel to the brain. The cord both relays information and organizes responses.",
+    "example": "Follow the route below. A single nerve can carry fibers traveling in both directions. Sensory and motor describe direction and function, while central and peripheral describe location.",
+    "explore": [
+      {
+        "term": "Sensory input",
+        "detail": "Receptors detect change. Afferent fibers bring information toward the central nervous system. Peripheral nerves connect the skin, muscles and organs with the CNS."
+      },
+      {
+        "term": "Central processing",
+        "detail": "The brain and spinal cord form the CNS. Interneurons link neurons within it. The cerebrum, the largest part of the brain, integrates information for perception, planning and action."
+      },
+      {
+        "term": "Motor output",
+        "detail": "Efferent pathways carry commands away from the CNS. Somatic motor neurons activate skeletal muscles, including during involuntary withdrawal reflexes."
+      },
+      {
+        "term": "Autonomic control",
+        "detail": "Autonomic pathways regulate organs, glands, smooth muscle and cardiac muscle. Sympathetic activity can speed the heart during exertion. Parasympathetic activity can slow it afterward and supports digestion."
+      }
+    ],
+    "cues": [
+      {
+        "hook": "Arrive and exit",
+        "link": "Picture the spinal cord as a station. Afferent trains arrive and efferent trains exit. Always use the CNS as your reference point.",
+        "prompt": "Which way does an afferent signal travel?",
+        "answer": "Toward the CNS. A motor command leaving the CNS is efferent."
+      },
+      {
+        "hook": "Center and cables",
+        "link": "Draw a brain and cord down the center of a page, then add cables reaching outward. The cables represent peripheral nerves.",
+        "prompt": "Which two structures make up the CNS?",
+        "answer": "Brain and spinal cord. The spinal nerves branching off are peripheral."
+      },
+      {
+        "hook": "Sprint and picnic",
+        "link": "Imagine your heart racing in a sprint, then slowing as you sit down for a picnic. S and P cue two autonomic branches.",
+        "prompt": "Which branch tends to slow the heart after exertion?",
+        "answer": "Parasympathetic. Sympathetic activity tends to speed it up."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Which structure can organize a withdrawal response before a conscious decision?",
+        "answer": "Spinal cord",
+        "other": [
+          "Temporal lobe",
+          "Optic nerve"
+        ],
+        "why": "Spinal interneurons can connect sensory input to motor output locally."
+      },
+      {
+        "prompt": "A command leaves the spinal cord for a skeletal muscle. Which description fits?",
+        "answer": "Somatic and efferent",
+        "other": [
+          "Autonomic and afferent",
+          "Somatic and afferent"
+        ],
+        "why": "Skeletal muscle gives you somatic. Direction away from the CNS gives you efferent."
+      }
+    ],
+    "focus": {
+      "term": "From cell to circuit",
+      "detail": "Neurons have a cell body, dendrites that usually receive input and an axon that carries output. At synapses a cell communicates with its target. Glia help maintain this environment. Myelin insulates many axons, and impulses regenerate at gaps called nodes of Ranvier. A peripheral nerve contains many axons."
+    }
+  },
+  {
+    "id": "hemispheres",
+    "title": "The two hemispheres",
+    "goal": "Distinguish the divide, the bridge and the tissue that connects brain regions.",
+    "refs": [
+      "BF12",
+      "BF13",
+      "BF52",
+      "BF126",
+      "BF129",
+      "NS5",
+      "RU",
+      "REVIEW"
+    ],
+    "practice": [
+      "A001",
+      "A003",
+      "A009",
+      "A017",
+      "A018",
+      "A019",
+      "A020",
+      "A021",
+      "A022"
+    ],
+    "intro": "Look down on the cerebrum. The longitudinal fissure marks the deep separation between its left and right halves. Below the surface, a large band of axons called the corpus callosum connects them. Both halves cooperate even on tasks with a strongly lateralized component.",
+    "example": "When you write your name with your right hand, much of the fine motor command comes from the left hemisphere. Language also tends to be left dominant, but that does not make someone a “left-brained person.”",
+    "explore": [
+      {
+        "term": "Longitudinal fissure",
+        "detail": "A fissure is a deep cleft. This one runs front to back between cerebral hemispheres. It is a space, not a bundle of fibers."
+      },
+      {
+        "term": "Corpus callosum",
+        "detail": "This broad white matter tract carries signals between the two hemispheres. Think of the information that must pass between sides when you coordinate both hands."
+      },
+      {
+        "term": "Cortex and folds",
+        "detail": "The cerebral cortex is the thin outer sheet of gray matter. Ridges are gyri and grooves are sulci. Folding increases surface area in a limited volume. Gray matter also occurs in deeper clusters called nuclei."
+      },
+      {
+        "term": "White matter",
+        "detail": "Large bundles of axons connect regions. Lipid-rich myelin around many axons gives white matter its pale appearance. Gray matter contains many cell bodies, dendrites and synapses."
+      },
+      {
+        "term": "Crossed pathways",
+        "detail": "Each hemisphere controls much of the opposite side’s voluntary limb movement and receives much of its discriminative touch. This pattern does not apply identically to every sense. Each ear sends signals to both sides."
+      }
+    ],
+    "cues": [
+      {
+        "hook": "A canyon and a crossing",
+        "link": "Sketch two land masses. Label the canyon “fissure” and draw a bridge labeled “callosum.” Erase the labels and replace them from memory.",
+        "prompt": "Which structure would you cross to exchange information between cerebral hemispheres?",
+        "answer": "The corpus callosum. The longitudinal fissure separates the halves."
+      },
+      {
+        "hook": "Gray gathers, white wires",
+        "link": "Picture cell bodies gathered in a gray meeting room and insulated white cables linking rooms. Both tissues contain other cell types too.",
+        "prompt": "What gives a major axon tract its pale appearance?",
+        "answer": "Myelin around many of its axons."
+      },
+      {
+        "hook": "Cross your wrists",
+        "link": "Rest your left hand on your right shoulder. Use the crossed arms to cue the major limb pathways.",
+        "prompt": "Which hemisphere usually controls fine movement of your left fingers?",
+        "answer": "The right hemisphere. Speech production is usually left dominant."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Which change increases the amount of cortex that fits into the skull?",
+        "answer": "More folds",
+        "other": [
+          "Fewer gyri and a flatter surface",
+          "A thinner corpus callosum"
+        ],
+        "why": "Folding lets a larger sheet occupy a compact space."
+      },
+      {
+        "prompt": "A pathway joins left and right cortical areas. Which tissue is especially prominent in it?",
+        "answer": "White matter",
+        "other": [
+          "Cerebrospinal fluid",
+          "A layer of cortical cell bodies"
+        ],
+        "why": "Long-distance connections use bundles of axons, many of them myelinated."
+      }
+    ],
+    "focus": {
+      "term": "Don’t turn a tendency into a rule",
+      "detail": "Crossed control and lateralization mean different things. Crossed describes the opposite side of the body. Lateralization describes a function relying more on one hemisphere. Neither means the two halves work independently."
+    }
+  },
+  {
+    "id": "lobes",
+    "title": "The four lobes",
+    "goal": "Locate four visible lobes and connect each to a task.",
+    "refs": [
+      "BF13",
+      "BF14",
+      "BF22",
+      "BF24",
+      "BF26",
+      "BF42",
+      "NS5",
+      "NS22",
+      "GUIDE",
+      "REVIEW"
+    ],
+    "practice": [
+      "A004",
+      "A007",
+      "A010",
+      "A011",
+      "A012",
+      "A013"
+    ],
+    "intro": "Face left and picture a line running down the side of your head from the crown. Near the middle of the hemisphere, the central sulcus separates the frontal and parietal lobes. The primary motor strip lies just in front of that groove and the primary somatosensory strip just behind it.",
+    "example": "Catch a ball. Occipital cortex processes the view, parietal circuits help locate the ball relative to your hand, frontal circuits help plan the reach, and temporal regions help recognize the shout of a teammate. Networks share the work.",
+    "explore": [
+      {
+        "term": "Frontal",
+        "detail": "Above the eyes and toward the front. Includes primary motor cortex and prefrontal regions involved in planning, working memory and decision-making. Parts of the dominant frontal lobe help produce speech."
+      },
+      {
+        "term": "Parietal",
+        "detail": "Behind the frontal lobe near the top. Primary somatosensory cortex maps body sensations. Other parietal areas combine sensory information for spatial attention and action."
+      },
+      {
+        "term": "Temporal",
+        "detail": "Along the side, below the lateral sulcus. Primary auditory cortex processes sound. Temporal networks contribute to language comprehension, recognizing objects and forming memories."
+      },
+      {
+        "term": "Occipital",
+        "detail": "At the back, above the cerebellum. Contains primary visual cortex. Information about features such as edges continues into other lobes for recognition and visually guided actions."
+      }
+    ],
+    "cues": [
+      {
+        "hook": "Forehead, peak, temples, opposite",
+        "link": "Touch your forehead for frontal, the peak of your head for parietal, the temples for temporal, then the opposite end from your forehead for occipital.",
+        "prompt": "Starting at your forehead, name the four stops.",
+        "answer": "Frontal, parietal, temporal, occipital. These are surface landmarks, not exact boundaries."
+      },
+      {
+        "hook": "Future, position, tunes, optics",
+        "link": "Imagine planning a concert, finding your seat, hearing music and seeing the lights. Pair the initials F, P, T and O with the matching lobe.",
+        "prompt": "Which lobe helps locate your seat in space, and which contains primary auditory cortex?",
+        "answer": "Parietal for position and temporal for tunes."
+      },
+      {
+        "hook": "Move in front, feel behind",
+        "link": "Draw the central sulcus as a vertical line on a side view with the nose to the left. Write MOVE on the left and FEEL on the right.",
+        "prompt": "Which strip is immediately behind the central sulcus?",
+        "answer": "Primary somatosensory cortex in the parietal lobe. The primary motor strip is in the frontal lobe."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Your eyes detect the ball, but the question asks where its primary cortical processing begins. Which lobe?",
+        "answer": "Occipital",
+        "other": [
+          "Temporal",
+          "Parietal"
+        ],
+        "why": "The occipital lobe contains primary visual cortex. Other lobes help use and interpret the image."
+      },
+      {
+        "prompt": "An electrode sits just anterior to the central sulcus. Which task best fits the nearby strip?",
+        "answer": "Moving a finger",
+        "other": [
+          "Hearing a bell",
+          "Feeling a fingertip being touched"
+        ],
+        "why": "Anterior means toward the front. This is the primary motor side of the boundary."
+      }
+    ],
+    "focus": {
+      "term": "Language crosses the map",
+      "detail": "In the language-dominant hemisphere, the classic Broca region in frontal cortex contributes to producing speech. Posterior temporal regions, including the classic Wernicke area, contribute to comprehension. Modern accounts involve connected networks, not a single speech or comprehension center."
+    }
+  },
+  {
+    "id": "cerebellum",
+    "title": "The cerebellum and movement",
+    "goal": "Separate movement selection, execution and error correction.",
+    "refs": [
+      "BF13",
+      "BF15",
+      "BF32",
+      "BF33",
+      "NS4",
+      "NS23",
+      "GUIDE",
+      "BF103",
+      "REVIEW"
+    ],
+    "practice": [
+      "A006"
+    ],
+    "intro": "The cerebellum sits at the back of the hindbrain below the occipital lobes. It has two deeply folded hemispheres. Brain Facts describes it as second in volume to the cerebrum, yet containing more than half of the brain’s neurons. Size and neuron count are different measures.",
+    "example": "Imagine swapping a tennis ball for a heavier ball. Your first throw falls short. On later throws you adjust the timing and force. The cerebellum helps use errors between expected and actual outcomes to tune the next attempt.",
+    "explore": [
+      {
+        "term": "Basal ganglia",
+        "detail": "These deep nuclei take part in loops with cortex and thalamus. They help select wanted actions and suppress competing ones. Dopamine from the substantia nigra modulates these circuits."
+      },
+      {
+        "term": "Motor cortex",
+        "detail": "Frontal motor areas help plan and send commands for voluntary action. Descending pathways ultimately recruit motor neurons that activate muscle."
+      },
+      {
+        "term": "Cerebellum",
+        "detail": "It uses information about intended actions and sensory feedback to coordinate timing and accuracy. It contributes to motor learning, balance and some cognitive tasks involving timing."
+      },
+      {
+        "term": "Coordination error",
+        "detail": "A person may have enough strength to reach but overshoot a target or walk with an irregular rhythm. Ataxia refers to impaired coordination. A coordination problem is distinct from paralysis."
+      }
+    ],
+    "cues": [
+      {
+        "hook": "Choose, command, correct",
+        "link": "Think of an orchestra choosing the piece, giving the start cue and correcting the tempo. These are cooperating loops, not three compulsory steps.",
+        "prompt": "Pair the three jobs with basal ganglia, motor cortex and cerebellum.",
+        "answer": "Basal ganglia help choose, motor cortex helps command and cerebellum helps correct."
+      },
+      {
+        "hook": "A little bell keeps time",
+        "link": "Imagine a tiny bell tucked below the back of the cerebrum ringing in rhythm with your steps. The sound of “bell” cues cerebellum.",
+        "prompt": "What sits below the occipital lobes and helps time a movement?",
+        "answer": "The cerebellum, part of the hindbrain."
+      },
+      {
+        "hook": "Small space, many seats",
+        "link": "Picture a folded stadium holding more than half the spectators. Each spectator stands for one neuron.",
+        "prompt": "Which contains more than half the brain’s neurons despite its smaller volume?",
+        "answer": "The cerebellum. The cerebrum is larger by volume."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "A player can lift the ball but repeatedly misses the target by different distances. Which function is most relevant?",
+        "answer": "Calibration of movement",
+        "other": [
+          "Detection of light",
+          "Storage of word meanings"
+        ],
+        "why": "The cerebellum contributes to adjusting movement accuracy based on error."
+      },
+      {
+        "prompt": "Which circuit helps suppress other possible actions when selecting one movement?",
+        "answer": "Basal ganglia loops",
+        "other": [
+          "Optic nerve fibers",
+          "Primary auditory cortex"
+        ],
+        "why": "The basal ganglia modulate competing actions through feedback loops."
+      }
+    ],
+    "focus": {
+      "term": "The name behind the signal",
+      "detail": "The substantia nigra is in the midbrain and works with the basal ganglia. In Parkinson’s disease many of its dopamine-producing neurons degenerate, affecting movement. A movement question can ask for a location, a circuit or a chemical messenger."
+    }
+  },
+  {
+    "id": "brainstem",
+    "title": "The brainstem",
+    "goal": "Rebuild the top-to-bottom sequence and distinguish brainstem from hindbrain.",
+    "refs": [
+      "BF13",
+      "BF14",
+      "BF65",
+      "NS4",
+      "NS5",
+      "TBB",
+      "REVIEW"
+    ],
+    "practice": [
+      "A016",
+      "A023",
+      "A024",
+      "A025",
+      "A026",
+      "A027"
+    ],
+    "intro": "Trace a path from the thalamus toward the spinal cord. Along the way you pass through midbrain, pons and medulla. The brainstem contains pathways between the forebrain and spinal cord, as well as networks involved in arousal, breathing and cardiovascular control.",
+    "example": "The British booklet uses a broader grouping that includes the diencephalon in its brainstem discussion. For NeuroBee questions use the three-part Brain Facts convention. A question about the hindbrain uses a different grouping.",
+    "explore": [
+      {
+        "term": "Midbrain",
+        "detail": "Uppermost of the three, just below the diencephalon. It helps orient eyes and head toward sights and sounds. Its substantia nigra supplies dopamine to movement circuits."
+      },
+      {
+        "term": "Pons",
+        "detail": "The bulge between midbrain and medulla, in front of the cerebellum. It relays information to the cerebellum and contributes to breathing, sleep and posture."
+      },
+      {
+        "term": "Medulla",
+        "detail": "The lowest of the three, continuous with the spinal cord. Networks here regulate heart rate, swallowing and breathing. Breathing involves the pons too."
+      },
+      {
+        "term": "Hindbrain",
+        "detail": "Includes the pons, medulla and cerebellum. The cerebellum belongs to the hindbrain but sits outside the brainstem. The midbrain belongs to the brainstem but is not hindbrain."
+      }
+    ],
+    "cues": [
+      {
+        "hook": "My Phone Moves",
+        "link": "Say the words as you move a finger downward. M for midbrain, P for pons and M for medulla. Picture a phone vibrating in the middle.",
+        "prompt": "Recite the brainstem from the thalamus toward the spinal cord.",
+        "answer": "Midbrain → pons → medulla."
+      },
+      {
+        "hook": "Pons is the bridge",
+        "link": "Picture a bridge bulging forward with a path back to the cerebellum. Think P for posture.",
+        "prompt": "Which region lies between midbrain and medulla and contributes to posture?",
+        "answer": "The pons. It also participates in regulating breathing."
+      },
+      {
+        "hook": "Swap the top for the back",
+        "link": "Write the three brainstem names. Replace the top one with the cerebellum at the back to obtain the three hindbrain names.",
+        "prompt": "Which two structures are common to both lists?",
+        "answer": "Pons and medulla. Brainstem adds midbrain, hindbrain adds cerebellum."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "A sample asks for a broad division controlling heart rate. Which contains the medulla?",
+        "answer": "Hindbrain",
+        "other": [
+          "Forebrain",
+          "Midbrain"
+        ],
+        "why": "Medullary networks help regulate heart rate. Match the level of detail asked for."
+      },
+      {
+        "prompt": "Which member of the brainstem is absent from the hindbrain list?",
+        "answer": "Midbrain",
+        "other": [
+          "Medulla",
+          "Pons"
+        ],
+        "why": "The midbrain is above the pons and belongs to its own developmental division."
+      }
+    ],
+    "focus": {
+      "term": "Arousal and automatic control",
+      "detail": "The brainstem reticular activating system helps maintain arousal. Medullary networks help regulate blood pressure as well as breathing and heart rate. The pons helps coordinate breathing with other regions, so avoid assigning breathing exclusively to one structure."
+    }
+  },
+  {
+    "id": "limbic",
+    "title": "Memory, emotion and motivation",
+    "goal": "Tell the hippocampus, amygdala and reward circuits apart.",
+    "refs": [
+      "BF13",
+      "BF34",
+      "BF35",
+      "BF36",
+      "BF38",
+      "BF39",
+      "NS34",
+      "GUIDE",
+      "REVIEW"
+    ],
+    "practice": [
+      "A005",
+      "A016"
+    ],
+    "intro": "You remember a dog barking at a particular gate. The next time you see the gate you feel tense. Remembering the place and learning the emotional significance of the bark are related but separable jobs. Two structures deep in each temporal lobe help explain the difference.",
+    "example": "The term limbic system groups interconnected regions involved in emotion, motivation and memory. Its boundaries vary by textbook. Use the individual structures and their connections to reason about a problem.",
+    "explore": [
+      {
+        "term": "Hippocampus",
+        "detail": "A curved structure in the medial temporal lobe. It helps link details of new events with their context and supports spatial memory. It does not permanently store every memory."
+      },
+      {
+        "term": "Amygdala",
+        "detail": "An almond-shaped group of nuclei near the front of the hippocampus. It helps learn which cues predict significant events, including threats, and can affect how strongly experiences are remembered."
+      },
+      {
+        "term": "Reward circuits",
+        "detail": "Dopamine signals from the midbrain to targets including the ventral striatum help us learn about predictions and outcomes. Unexpected rewards can change later choices. Dopamine has other jobs too, including movement control."
+      },
+      {
+        "term": "Evidence from H.M.",
+        "detail": "After surgery involving both medial temporal lobes, Henry Molaison had great difficulty forming new conscious memories. He could still improve at tracing shapes in a mirror. Skill learning and remembering the practice session rely on partly different systems."
+      }
+    ],
+    "cues": [
+      {
+        "hook": "A hippo with a campus map",
+        "link": "Imagine a hippo remembering where a party happened on campus. The silly picture connects hippocampus with event and place.",
+        "prompt": "Which structure helps bind the people, place and time of a new event?",
+        "answer": "The hippocampus. Recognizing an emotionally important cue also involves the amygdala."
+      },
+      {
+        "hook": "An almond alarm",
+        "link": "Amygdala comes from the Greek word for almond. Picture an almond-shaped alarm that learns which sounds matter. It responds to more than fear.",
+        "prompt": "Which temporal structure helps learn that a tone predicts danger?",
+        "answer": "The amygdala."
+      },
+      {
+        "hook": "The mirror remembers",
+        "link": "Picture a mirror showing a smoother drawing each day while the name on the practice diary fades.",
+        "prompt": "What improved in H.M. even when he could not remember the practice sessions?",
+        "answer": "Mirror tracing, a learned motor skill. His new episodic memories were severely impaired."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Someone remembers a picnic location but struggles to learn which sound signals danger. Which structure best fits the second difficulty?",
+        "answer": "Amygdala",
+        "other": [
+          "Primary visual cortex",
+          "Medulla"
+        ],
+        "why": "The key clue is learning emotional significance, rather than locating the picnic."
+      },
+      {
+        "prompt": "What does the mirror-tracing result show?",
+        "answer": "Skill learning can persist despite impaired event memory",
+        "other": [
+          "The hippocampus stores all practiced skills",
+          "All memory formation had stopped"
+        ],
+        "why": "Improvement on a task and remembering having done the task can come apart."
+      }
+    ],
+    "focus": {
+      "term": "Shape clues",
+      "detail": "Hippocampus means seahorse, a reminder of the curved form of this medial temporal structure. Amygdala means almond. Picture a seahorse navigating a familiar reef while an almond-shaped alarm flags a threat."
+    }
+  },
+  {
+    "id": "relay",
+    "title": "Thalamus and hypothalamus",
+    "goal": "Follow a sensory relay and a hormone control pathway.",
+    "refs": [
+      "BF13",
+      "BF22",
+      "BF24",
+      "BF25",
+      "BF63",
+      "BF70",
+      "BF71",
+      "NS5",
+      "BF14",
+      "REVIEW"
+    ],
+    "practice": [
+      "A014",
+      "A015"
+    ],
+    "intro": "The diencephalon is part of the forebrain. Its thalamus and hypothalamus sit close together but play different roles. The thalamus helps route information to cortex. Below it, the hypothalamus coordinates responses to internal needs.",
+    "example": "When you hear a whistle during a run, sound information reaches auditory cortex through a thalamic relay. As you heat up and lose water, hypothalamic circuits help regulate temperature and thirst.",
+    "explore": [
+      {
+        "term": "Thalamus",
+        "detail": "Most major sensory pathways relay through thalamic nuclei before primary cortex. The cortex also sends signals back. The thalamus participates in motor and attention circuits as well."
+      },
+      {
+        "term": "Sensory routes",
+        "detail": "The lateral geniculate nucleus relays visual signals. The medial geniculate nucleus relays auditory signals. Smell reaches primary olfactory areas without this initial obligatory thalamic stop, although later processing can involve the thalamus."
+      },
+      {
+        "term": "Hypothalamus",
+        "detail": "Helps maintain homeostasis by regulating temperature, hunger, thirst, autonomic activity and hormone output. Its suprachiasmatic nucleus uses retinal light information to coordinate circadian timing."
+      },
+      {
+        "term": "Pituitary gland",
+        "detail": "The hypothalamus regulates the anterior pituitary through chemical signals in blood. The posterior pituitary releases hormones made by hypothalamic neurons, including vasopressin, which helps the kidneys conserve water. Vasopressin is also called antidiuretic hormone (ADH)."
+      }
+    ],
+    "cues": [
+      {
+        "hook": "Traffic and thermostat",
+        "link": "Draw a traffic junction for the thalamus. Draw a thermostat below it for the hypothalamus. The prefix hypo means below.",
+        "prompt": "Which structure coordinates body temperature and which relays sensory information?",
+        "answer": "Hypothalamus for temperature and thalamus for the sensory relay."
+      },
+      {
+        "hook": "Light goes lateral, music goes medial",
+        "link": "Repeat L for light and lateral, M for music and medial. Both names end in geniculate nucleus.",
+        "prompt": "Which geniculate relay would carry the sound of a violin?",
+        "answer": "Medial geniculate for sound. Lateral geniculate for sight."
+      },
+      {
+        "hook": "A clock above the crossing",
+        "link": "Supra means above. Picture a clock above the crossing of the optic nerves, the optic chiasm.",
+        "prompt": "Name the hypothalamic clock that receives retinal input.",
+        "answer": "The suprachiasmatic nucleus, or SCN."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Which sensory system reaches its primary cortical areas without first requiring a thalamic relay?",
+        "answer": "Smell",
+        "other": [
+          "Vision",
+          "Hearing"
+        ],
+        "why": "Olfactory bulb projections reach primary olfactory cortex directly."
+      },
+      {
+        "prompt": "Which pair connects regulation of internal conditions with hormonal output?",
+        "answer": "Hypothalamus and pituitary",
+        "other": [
+          "Occipital lobe and cerebellum",
+          "Pons and corpus callosum"
+        ],
+        "why": "Hypothalamic signals control pituitary release through blood vessels and neural projections."
+      }
+    ],
+    "focus": {
+      "term": "Three hypothalamic jobs",
+      "detail": "Clock, sleep, wake. The SCN sets timing. Neurons of the ventrolateral preoptic nucleus (VLPO) release GABA and galanin to dampen arousal. Orexin neurons in the lateral hypothalamus help stabilize wakefulness. In endocrine questions, distinguish releasing hormones such as GnRH and CRH acting on the anterior pituitary from oxytocin and vasopressin released by the posterior pituitary."
+    }
+  },
+  {
+    "id": "protection",
+    "title": "Protecting the brain",
+    "goal": "Distinguish mechanical protection, fluid cushioning and selective exchange.",
+    "refs": [
+      "BF17",
+      "BF91",
+      "BF124",
+      "NS49",
+      "JH",
+      "REVIEW"
+    ],
+    "practice": [
+      "A030"
+    ],
+    "intro": "Imagine three different challenges. A blow can move the brain inside the skull. Delicate tissue needs support and cushioning. Molecules in blood must be regulated before they enter neural tissue. Each problem has a different anatomical solution.",
+    "example": "Trace the protective layers from the skull inward. The membrane names here extend the short textbook account. Compare the location of cerebrospinal fluid with the location of the blood–brain barrier.",
+    "explore": [
+      {
+        "term": "Dura mater",
+        "detail": "The tough outer covering lies against the inner skull. The three membranes together are the meninges. They also surround the spinal cord."
+      },
+      {
+        "term": "Arachnoid mater",
+        "detail": "The middle, web-like membrane bridges over surface grooves. Below it, the subarachnoid space contains cerebrospinal fluid and vessels."
+      },
+      {
+        "term": "Pia mater",
+        "detail": "The delicate inner membrane hugs the surface of the brain and dips into its grooves. A fine layer following every fold is a clue to pia."
+      },
+      {
+        "term": "Cerebrospinal fluid",
+        "detail": "CSF is produced mainly by specialized cells of the choroid plexus in the ventricles. It circulates through ventricular spaces and around the brain and cord, providing buoyancy and cushioning."
+      },
+      {
+        "term": "Blood–brain barrier",
+        "detail": "Tight junctions between endothelial cells of brain capillaries limit passage of many substances. Transporters admit selected nutrients. Astrocytes help maintain the barrier, which is selective rather than completely sealed."
+      }
+    ],
+    "cues": [
+      {
+        "hook": "Drape a pillow",
+        "link": "D, A, P goes from skull to brain. Dura is durable, arachnoid suggests a spiderweb, pia is pressed to the surface.",
+        "prompt": "Name the three meninges from outside inward.",
+        "answer": "Dura mater → arachnoid mater → pia mater."
+      },
+      {
+        "hook": "A raft beneath a web",
+        "link": "Imagine a raft floating under a spiderweb. Sub means under and arachnoid recalls the web.",
+        "prompt": "Which fluid-filled space lies between arachnoid and pia?",
+        "answer": "The subarachnoid space contains cerebrospinal fluid."
+      },
+      {
+        "hook": "Cushion or checkpoint?",
+        "link": "Imagine a cushion around the brain and a checkpoint in the walls of its tiny blood vessels.",
+        "prompt": "What provides buoyancy, and what limits passage of blood-borne molecules?",
+        "answer": "CSF provides buoyancy. The blood–brain barrier regulates exchange."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Which membrane would follow the surface down into a deep cortical groove?",
+        "answer": "Pia mater",
+        "other": [
+          "Dura mater",
+          "Arachnoid mater"
+        ],
+        "why": "Pia stays in close contact with neural tissue."
+      },
+      {
+        "prompt": "What directly restricts movement between neighboring endothelial cells of brain capillaries?",
+        "answer": "Tight junctions",
+        "other": [
+          "The skull",
+          "Cerebrospinal fluid"
+        ],
+        "why": "Tight junctions limit movement between cells while specialized transport systems allow selective exchange."
+      }
+    ],
+    "focus": {
+      "term": "Follow the fluid",
+      "detail": "The ventricles are connected cavities inside the brain. CSF flows through them into spaces around the brain and spinal cord. Distinguish a ventricle, which is a cavity, from a meninx, which is one of the protective membranes."
+    }
+  },
+  {
+    "id": "essentials",
+    "title": "Brain Bee essentials",
+    "goal": "Switch between anatomical scales and avoid common competition traps.",
+    "refs": [
+      "BF12",
+      "BF13",
+      "BF14",
+      "BF15",
+      "BF26",
+      "NS4",
+      "NS5",
+      "NS22",
+      "RU",
+      "GUIDE"
+    ],
+    "practice": [
+      "A001",
+      "A003",
+      "A006",
+      "A010",
+      "A014",
+      "A015",
+      "A020",
+      "A027",
+      "A030"
+    ],
+    "intro": "Start a short-answer question by deciding what kind of answer it asks for. A lobe, a structure within a lobe, a brain division and an electrical recording are different levels of description. Practice naming both the precise structure and its larger region.",
+    "example": "For example, if a clue mentions new episodic memories, the structure is the hippocampus, the lobe is temporal and the broad brain division is forebrain. Match the requested level before answering.",
+    "explore": [
+      {
+        "term": "Three divisions",
+        "detail": "Early development produces forebrain, midbrain and hindbrain regions. Cerebral hemispheres, thalamus and hypothalamus are forebrain structures. Midbrain sits between forebrain and hindbrain. Hindbrain includes pons, medulla and cerebellum."
+      },
+      {
+        "term": "Directions and views",
+        "detail": "On a side view of the cerebrum, anterior means toward the forehead, posterior toward the back, superior above and inferior below. Medial means toward the midline, lateral toward the side. A midsagittal cut separates left and right halves."
+      },
+      {
+        "term": "Networks and layers",
+        "detail": "Neurons in cortical layers communicate across and within layers. Groups spanning layers can form functional columns. Feedback loops connect cortex with deeper structures. A complex behavior rarely depends on a single spot."
+      },
+      {
+        "term": "Electrical activity",
+        "detail": "Scalp electroencephalography records summed electrical activity. Alpha often appears during relaxed wakefulness with eyes shut. Faster beta activity accompanies alert engagement. Theta is slower than alpha and very slow delta waves are prominent in deep sleep."
+      }
+    ],
+    "cues": [
+      {
+        "hook": "Zoom out twice",
+        "link": "Picture a camera going from a room to a building to a neighborhood. Try hippocampus → temporal lobe → forebrain.",
+        "prompt": "Zoom out from the medulla. Name its stem grouping and its developmental division.",
+        "answer": "It is part of the brainstem and belongs to the hindbrain."
+      },
+      {
+        "hook": "Middle and margins",
+        "link": "Press two palms together. The touching surfaces face medially. The outer surfaces face laterally.",
+        "prompt": "Would a medial temporal structure be closer to the midline or the outside?",
+        "answer": "Closer to the midline than the lateral temporal surface."
+      },
+      {
+        "hook": "Busy adults take downtime",
+        "link": "B, A, T, D sorts these EEG bands from faster to slower. This is a frequency ranking, not a sequence of sleep stages.",
+        "prompt": "Order delta, theta, beta and alpha from fastest to slowest.",
+        "answer": "Beta → alpha → theta → delta."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "A question asks for the broad developmental division containing the thalamus. Which answer is at the right scale?",
+        "answer": "Forebrain",
+        "other": [
+          "Diencephalic relay nucleus",
+          "Parietal lobe"
+        ],
+        "why": "The thalamus is in the diencephalon, part of the forebrain."
+      },
+      {
+        "prompt": "Which EEG band is typically slower than theta and prominent during deep sleep?",
+        "answer": "Delta",
+        "other": [
+          "Beta",
+          "Alpha"
+        ],
+        "why": "Delta is the slowest of these four common bands."
+      }
+    ],
+    "focus": {
+      "term": "Know the units",
+      "detail": "An electroencephalograph is the instrument. An electroencephalogram is the recorded trace. One hertz means one cycle per second. Brain Facts groups alpha at 8–13 Hz, beta at 14–30 Hz, theta at 4–7 Hz and delta below 3.5 Hz. Band boundaries vary by convention. Frequency counts cycles, while amplitude measures signal size."
+    }
+  },
+  {
+    "id": "challenge",
+    "title": "Topic challenge",
+    "goal": "Reconstruct the map, apply it to a team sport and try all 30 anatomy questions.",
+    "refs": [
+      "BF13",
+      "BF15",
+      "BF22",
+      "BF24",
+      "BF26",
+      "BF32",
+      "BF35",
+      "NS5",
+      "NS22",
+      "RU",
+      "TBB",
+      "BF14"
+    ],
+    "practice": [
+      "A001",
+      "A002",
+      "A003",
+      "A004",
+      "A005",
+      "A006",
+      "A007",
+      "A008",
+      "A009",
+      "A010",
+      "A011",
+      "A012",
+      "A013",
+      "A014",
+      "A015",
+      "A016",
+      "A017",
+      "A018",
+      "A019",
+      "A020",
+      "A021",
+      "A022",
+      "A023",
+      "A024",
+      "A025",
+      "A026",
+      "A027",
+      "A028",
+      "A029",
+      "A030"
+    ],
+    "intro": "Imagine hearing a whistle, spotting a teammate, choosing to pass and feeling the ball leave your fingers. Before reading further, draw the four lobes on a side view and name two structures below the cerebrum. Then compare your sketch with the map.",
+    "example": "The next steps revisit the same event through several systems. For each clue, say the name, location and function aloud. After the checks, try the full 30-question Neuroanatomy set.",
+    "explore": [
+      {
+        "term": "Hear and see",
+        "detail": "Sound reaches auditory cortex in the temporal lobe. Visual information reaches occipital cortex. The corresponding sensory pathways use different thalamic relays."
+      },
+      {
+        "term": "Locate and decide",
+        "detail": "Parietal networks help represent the teammate’s location relative to you. Frontal networks help choose the pass. Basal ganglia loops support selecting the intended action."
+      },
+      {
+        "term": "Throw and adjust",
+        "detail": "Motor cortex sends commands through descending pathways. Spinal motor neurons activate muscle. Cerebellar processing helps tune the timing and force of the throw."
+      },
+      {
+        "term": "Feel and remember",
+        "detail": "Touch information reaches the somatosensory strip in the parietal lobe. Hippocampal networks help encode what happened. Amygdala circuits can attach emotional significance to the result."
+      }
+    ],
+    "cues": [
+      {
+        "hook": "Hear, see, locate, plan",
+        "link": "Run the four actions in your head. Point to each lobe as you say its name.",
+        "prompt": "Which four lobes match those actions, in order?",
+        "answer": "Temporal, occipital, parietal, frontal."
+      },
+      {
+        "hook": "One hand, opposite hemisphere",
+        "link": "Mime a throw with your right hand. Point across to the hemisphere that sends most of its fine motor commands.",
+        "prompt": "Name the side and lobe of the main cortical hand command.",
+        "answer": "Left frontal lobe, in primary motor cortex."
+      },
+      {
+        "hook": "A coach and a diary",
+        "link": "Picture a coach correcting the throw and a diary recording the event. One helps tune a skill, the other cues event memory.",
+        "prompt": "Which structures match the coach and the diary?",
+        "answer": "Cerebellum for correction and hippocampus for forming the event memory."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "A player recognizes a ball but struggles to judge its position relative to the hand. Which lobe is most relevant to that spatial calculation?",
+        "answer": "Parietal",
+        "other": [
+          "Temporal",
+          "Frontal"
+        ],
+        "why": "Parietal networks use spatial information to guide action."
+      },
+      {
+        "prompt": "A clue mentions a heartbeat and asks for the most specific brainstem structure. What should you say?",
+        "answer": "Medulla",
+        "other": [
+          "Hindbrain",
+          "Brainstem"
+        ],
+        "why": "Medulla is the specific structure. The other two are broader groupings."
+      }
+    ],
+    "focus": {
+      "term": "Feedback changes what happens next",
+      "detail": "A feedforward circuit transforms input as it passes to the next stage. Nearby cortical columns can influence one another. Feedback from visual cortex to the thalamus helps shape processing of the next input. Try drawing both arrows of this thalamocortical loop."
+    }
+  }
+]

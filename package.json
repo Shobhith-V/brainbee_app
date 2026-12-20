@@ -9,7 +9,7 @@
     "preview:local": "vite",
     "check": "tsc --noEmit && python3 validate.py",
     "portable": "node scripts/portable.mjs",
-    "test": "npm run check && node scripts/bank-test.mjs && npm run portable && node scripts/test.mjs"
+    "test": "npm run check && node scripts/bank-test.mjs && node scripts/lessons-test.mjs && npm run portable && node scripts/test.mjs"
   },
   "dependencies": {
     "react": "18.3.1",

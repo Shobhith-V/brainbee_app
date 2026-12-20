@@ -111,3 +111,84 @@ select{text-transform:capitalize}
 @media(max-width:740px){.topics,.quick,.games{grid-template-columns:1fr}.filters{grid-template-columns:1fr}.filters label{margin:6px 0}main{padding-inline:16px}header{gap:8px;height:72px}h1{font-size:22px}h2{font-size:21px}.stat{padding:6px 9px;font-size:13px}.stat span,.avatar{display:none}.hero{padding:22px 18px;border-radius:19px}.hero h2{font-size:clamp(23px,5.6vw,32px)}.hero p{font-size:12px;gap:3px}.hero img{right:0;top:8%;width:34%}.hero i{font-size:19px}.hero i:nth-of-type(3){top:72%}.hero .primary{margin-top:18px;padding:9px 15px;min-height:40px;font-size:14px}.heading{margin-block:24px 14px}.badge{font-size:11px}.tile{flex-direction:row}.art{width:36%;height:auto;flex:none}.art img{position:absolute;inset:0;object-fit:contain}.details{padding:15px 14px}.details .row{margin-bottom:8px;padding-top:6px}.details p{margin-top:3px;font-size:13px}.practice{padding:7px;font-size:14px}.action>svg{display:inline}.quiz{padding:18px 12px}.quiz .row{gap:6px}.panel{padding:18px}.trail{opacity:.45}}
 @media(max-width:380px){h1{font-size:19px}.hero img{width:29%;top:19%}.stat{padding:5px}.hero p{font-size:11px}.quiz .primary{padding:10px;gap:6px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* Neuroanatomy learning path */
+.learnBanner,.reviewBar,.lessonCard{background:white;border:1px solid var(--line);border-radius:17px;display:flex;align-items:center;gap:14px;padding:18px 21px;text-align:left}
+.learnBanner{margin-top:18px;width:100%;color:var(--purple)}
+.learnBanner small,.reviewBar div{margin-right:auto}
+.learnBanner small,.course p,.study .tip,.references,.course .heading span{color:var(--muted);font-size:14px}
+.learnBanner svg:last-child{margin-left:auto}
+.intro{background:linear-gradient(120deg,#eeeaff,#fcfaff);border-color:#e0dbff;display:flow-root}
+.intro img{float:right;width:32%;margin:0 2%}
+.eyebrow{display:flex;align-items:center;gap:8px;font-weight:800;color:#6442c5;font-size:14px;margin-bottom:15px}
+.eyebrow span{margin-left:auto;display:flex;align-items:center;gap:5px}
+.course .intro h2,.study .panel h2{font-size:clamp(25px,3vw,34px)}
+.intro .row{max-width:420px;margin:18px 0}
+.intro progress{background:white;height:9px}
+.reviewBar{background:#fff8df;border-color:#f5e3ac}
+.reviewBar>svg{color:#aa6000}
+.reviewBar button,.study .back,.learnActions button:not(.primary),.lessonCard small,.references a{color:#5936cd}
+.reviewBar p{margin-top:4px;color:#77592a}
+.lessonGrid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.lessonCard{align-items:start;justify-content:start}
+.lessonCard>svg{margin-left:auto;align-self:center}
+.lessonCard>b{flex:none;background:#eeeaff;color:var(--purple);border-radius:13px;display:grid;place-items:center;width:42px;height:42px}
+.lessonCard p{margin:7px 0 13px}
+.lessonCard small{font-size:13px}
+.lessonCard:hover,.learnBanner:hover{border-color:#9d83fc;box-shadow:0 4px 16px #4631830c}
+.study{max-width:830px}
+.study .panel{line-height:1.65}
+.study h3,.memory h3{line-height:1.4}
+.study .panel>p,.fact p,.trick p{color:#464b68}
+.study .row{flex-wrap:wrap;font-size:14px}
+.steps{display:flex;gap:6px;margin:24px 0;border-bottom:1px solid var(--line)}
+.steps button{flex:1;min-width:0;color:var(--muted);font-size:14px;min-height:44px;border-bottom:3px solid transparent}
+.steps [aria-current]{color:var(--purple);border-color:var(--purple)}
+.steps button:disabled{opacity:.75}
+.fact,.memory{border-radius:18px;padding:21px;background:#f3f1ff;margin:18px 0 24px}
+.study .fact h3,.memory h3{margin-top:0}
+.study .fact p:last-child,.study .trick p:last-child{margin-bottom:0}
+.study .fact p:first-child{margin-top:0}
+.study .primary{margin-bottom:5px}
+.references{border-top:1px solid var(--line);margin-top:26px;padding-top:16px}
+.references summary{cursor:pointer;font-weight:700}
+.references a{text-decoration:underline}
+.study .references p{margin:6px 0}
+.stops,.learnActions{display:flex;gap:10px;flex-wrap:wrap}
+.stops button{padding:10px 13px;border-radius:12px;border:1px solid var(--line);font-size:15px}
+.stops b{color:var(--purple)}
+.stops [aria-pressed=true]{background:#eeeaff;border-color:var(--purple)}
+.stops svg{color:#13806f}
+.atlas{text-align:center;background:#f9f9ff;border-radius:15px}
+.atlas svg{width:100%;max-width:420px}
+.atlas [role=button]{cursor:pointer}
+.atlas [role=button]:focus-visible{outline:none;stroke:#3619ba;stroke-width:7}
+.atlas small{padding:6px 0 13px}
+.memory{background:#fff8df;border:1px solid #f1db95}
+.memory>svg{color:#af6504;margin-bottom:10px}
+.memory button{margin-top:14px;color:#754410;text-decoration:underline}
+.trick{margin:17px 0 0;padding:14px 0;border-top:1px solid #eed898}
+.trick b{color:#834c0d}
+.reveal{padding:15px;background:white;border-radius:12px;font-weight:700}
+.learnActions{align-items:center;justify-content:space-between}
+@media(max-width:1040px){.lessonGrid{grid-template-columns:1fr}}
+@media(max-width:680px){
+  .reviewBar,.learnBanner{flex-wrap:wrap;gap:9px;padding:14px}
+  .reviewBar div{width:calc(100% - 40px)}
+  .intro img{width:26%;margin:0}
+  .intro .eyebrow{display:block}
+  .lessonCard{padding:14px;gap:10px}
+  .lessonCard h3{font-size:17px}
+  .steps{gap:1px}
+  .steps button{font-size:clamp(10px,2.65vw,13px);letter-spacing:-.02em;flex:auto}
+  .learnBanner small{order:3;width:100%;padding-left:33px}
+  .study .panel{padding:17px 12px}
+  .study .memory,.study .fact{padding:14px}
+}
+.cueIndex{background:white;border:1px solid var(--line);border-radius:16px;margin-top:10px;padding:15px 20px}
+.cueIndex summary{cursor:pointer;font-weight:750;color:#5135bb}
+.cueIndex input{margin:16px 0 10px}
+.cueResults{max-height:360px;overflow-y:auto;margin-top:12px}
+.cueResults details{border-top:1px solid var(--line);padding:12px 4px}
+.cueResults p{margin:10px 0;line-height:1.65}
+.cueResults .back{color:var(--purple)}

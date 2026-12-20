@@ -8,7 +8,7 @@ Object.assign(globalThis,{window,document,HTMLElement:window.HTMLElement,localSt
 window.scrollTo=()=>{}
 window.getComputedStyle=()=>({})
 globalThis.requestAnimationFrame=f=>setTimeout(f,1)
-const wait=()=>new Promise(r=>setTimeout(r,35))
+const wait=()=>new Promise(r=>setTimeout(r,16))
 const all=sel=>[...document.querySelectorAll(sel)]
 const text=()=>document.body.querySelector('#root').textContent
 async function click(label){
@@ -64,3 +64,81 @@ await click('Leave')
 await click('Progress')
 assert.match(text(),/Topic mastery/)
 console.log('Portable app checks passed')
+
+const lessons=JSON.parse(readFileSync('content/lessons/neuroanatomy.json','utf8'))
+const profile=()=>JSON.parse(stored.get('neurobee-v1'))
+async function press(selector,i=0){
+  const button=all(selector)[i]
+  assert(button&&!button.disabled,'Cannot press '+selector+' '+i+' on '+text())
+  button.dispatchEvent(new window.Event('click',{bubbles:true}))
+  await wait()
+}
+await click('Learn')
+assert.equal(all('.lessonCard').length,10)
+const baseXP=profile().xp
+for(let i=0;i<lessons.length;i++){
+  const lesson=lessons[i]
+  await press('.lessonCard',i)
+  assert(text().includes(lesson.goal))
+  await press('.study .primary')
+  if(i===0){
+    await click('Dashboard')
+    await click('Learn')
+    await click('Resume lesson')
+  }
+  assert(all('.study .primary')[0].disabled)
+  for(let j=1;j<lesson.explore.length;j++){
+    if(lesson.id==='lobes')await press('.atlas [role=button]',j)
+    else await press('.stops button',j)
+    assert(text().includes(lesson.explore[j].detail))
+  }
+  await press('.study .primary')
+  if(i===0){
+    await click('Show memory trick')
+    assert(text().includes(lesson.cues[0].hook))
+    await click('Reveal answer')
+    await click('Again')
+    assert.match(text(),/3 left/)
+  }
+  for(let j=0;j<lesson.cues.length;j++){
+    await click('Reveal answer')
+    await click('Got it')
+  }
+  for(const q of lesson.checks){
+    assert(text().includes(q.prompt))
+    const options=all('.study .option').map(e=>e.textContent)
+    await press('.study .option',options.indexOf(q.other[0]))
+    assert(!all('.study .primary').length)
+    await press('.study .option',options.indexOf(q.answer))
+    await press('.study .primary')
+  }
+  assert.equal(profile().xp,baseXP+50*(i+1))
+  assert(text().includes('Lesson complete'))
+  if(i===0){
+    await click('Practice ·')
+    assert(text().includes('1 / '+lesson.practice.length))
+    await click('Exit')
+    await click('Leave')
+  }
+  await click('All lessons')
+}
+assert.equal(profile().learning.completed.length,10)
+assert.equal(Object.keys(profile().learning.cards).length,30)
+await press('.lessonCard')
+await click('Check')
+for(const q of lessons[0].checks){
+  await press('.study .option',all('.study .option').findIndex(e=>e.textContent===q.answer))
+  await press('.study .primary')
+}
+assert.equal(profile().xp,baseXP+500)
+await click('All lessons')
+await click('Review all cues')
+await click('Reveal answer')
+await click('Again')
+await click('Lessons')
+assert.match(text(),/1 due today/)
+await click('Review due')
+await click('Reveal answer')
+await click('Got it')
+assert.match(text(),/0 due today/)
+console.log('All lessons, memory review, resume, linked practice and one-time XP passed')

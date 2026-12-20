@@ -1,3 +1,4 @@
+import {lessonFor} from './learning'
 import {asset} from './assets'
 import React,{useEffect,useState,useMemo} from 'react'
 import {Bookmark,Check,ArrowRight,Heart,X,Lightbulb} from 'lucide-react'
@@ -8,7 +9,7 @@ type Result={q:Question;ok:boolean;guess:string}
 function Notes({q}:{q:Question}){
   return <><strong>{solution(q)}</strong><p>{q.explanation}</p><small>{q.source==='BF'?'Brain Facts (2018)':'Neuroscience: Science of the Brain (2003)'} · PDF p. {q.page}</small></>
 }
-export default function Quiz({session:{items,name},leave,again}:{session:Session;leave:()=>void;again:()=>void}){
+export default function Quiz({session:{items,name},leave,again,learn}:{session:Session;learn:(id:string)=>void;leave:()=>void;again:()=>void}){
   const [index,setIndex]=useState(0),[results,setResults]=useState<Result[]>([]),[done,setDone]=useState(false)
   const [values,setValues]=useState<string[]>([]),[hint,setHint]=useState(false),[flip,setFlip]=useState(false)
   const [confirm,setConfirm]=useState(false)
@@ -19,6 +20,7 @@ export default function Quiz({session:{items,name},leave,again}:{session:Session
   const q=items[index],a=q.answer
   const saved=s.saved.includes(q.id), result=results[index]
   const hits=results.filter(r=>r.ok).length
+  const recommended=Array.from(new Set(results.filter(r=>!r.ok).map(r=>lessonFor(r.q.id)).filter(l=>l!==undefined)))
   const lives=3-results.length+hits
   const options=useMemo(()=>{
     if(q.options)return shuffle(q.options)
@@ -66,6 +68,7 @@ export default function Quiz({session:{items,name},leave,again}:{session:Session
       <p>{cards?items.length+' cards reviewed':hits+' / '+(exam?items.length:results.length)+' correct · +'+hits*10+' XP'}</p>
       {results.length<items.length&&!cards&&<p>{items.length-results.length} unanswered</p>}
       <div className="row"><button onClick={leave} className="primary">Finish <Check/></button><button onClick={again}>Try again</button></div>
+      {recommended.length>0&&<><h3>Lessons for missed questions</h3>{recommended.map(l=><button className="listitem" key={l.id} onClick={()=>learn(l.id)}>{l.title}<ArrowRight size={17}/></button>)}</>}
       {results.map(r=><div key={r.q.id} className={'feedback '+(r.ok?'yes':'no')}><h3>{r.ok?'Correct':'Review'} · {r.q.prompt}</h3><p>Your answer: {r.guess}</p><Notes q={r.q}/></div>)}
     </section>:!confirm&&<>
       <div className="row my-6"><progress value={index+1} max={items.length}/><b className="shrink-0">{index+1} / {items.length}</b></div>
