@@ -10,5 +10,9 @@
     "BF":{"title":"Brain Facts (2018)","pages":140},
     "NS":{"title":"Neuroscience: Science of the Brain (2003)","pages":60}
   },
-  "plannedImages":["brain-lateral","neuron","synapse"]
+  "images": {
+    "brain-lateral": "images/brain-lateral.svg",
+    "neuron": "images/neuron.svg",
+    "synapse": "images/synapse.svg"
+  }
 }

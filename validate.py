@@ -1,5 +1,6 @@
 """Validate the local question bank using only the Python standard library."""
 import json
+import xml.etree.ElementTree as ET
 from collections import Counter
 from pathlib import Path
 
@@ -16,7 +17,7 @@ def distinct(items, minimum):
             and len({s.strip().casefold() for s in items}) == len(items))
 
 
-def valid_answer(q, catalog):
+def valid_answer(q, catalog, root=ROOT):
     a, fmt = q["answer"], q["format"]
     if fmt == "boolean":
         return type(a) is bool
@@ -30,8 +31,12 @@ def valid_answer(q, catalog):
         return (isinstance(a, dict) and distinct(list(a), 2)
                 and distinct(list(a.values()), 2))
     if fmt == "image":
-        return (filled(a) and q["asset"] in catalog["plannedImages"]
-                and filled(q["region"]) and q["status"] == "draft")
+        svg = ET.parse(root / catalog["images"][q["asset"]]).getroot()
+        highlights = [node.get("id") for node in svg.iter()
+                      if node.get("data-highlight") == "true"]
+        return (filled(a) and filled(q["region"]) and highlights == [q["region"]]
+                and svg.tag == "{http://www.w3.org/2000/svg}svg"
+                and filled(svg.findtext("{http://www.w3.org/2000/svg}title")))
     return False
 
 
@@ -63,17 +68,17 @@ def validate(root=ROOT):
                     raise ValueError("Invalid classification")
                 if type(q["page"]) is not int or not 1 <= q["page"] <= catalog["sources"][q["source"]]["pages"]:
                     raise ValueError("Invalid PDF page")
-                if not valid_answer(q, catalog):
+                if not valid_answer(q, catalog, root):
                     raise ValueError("Invalid answer or unverified image")
                 patterns.add(q["pattern"])
                 counts[q["format"]] += 1
-            except (ValueError, KeyError, TypeError) as error:
+            except (ValueError, KeyError, TypeError, OSError, ET.ParseError) as error:
                 raise ValueError(f"{path.name} item {index}: {error}") from error
         print(f"{topic}: {len(rows)} of {catalog['topics'][topic]['target']}")
     if patterns != set(catalog["patterns"]) or set(counts) != set(catalog["formats"]):
         raise ValueError("Missing pattern or format coverage")
     print(f"{len(seen)} questions, {len(patterns)} patterns, {len(counts)} formats")
-    print(f"{counts['image']} image drafts awaiting diagrams")
+    print(f"{counts['image']} image questions linked to matching SVG highlights")
 
 
 if __name__ == "__main__":

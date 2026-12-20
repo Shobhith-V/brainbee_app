@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img">
+<defs>
+<linearGradient id="blue" x2="0%" y2="100%"><stop stop-color="#e0f5ff"/><stop offset="1" stop-color="#83b4d7"/></linearGradient>
+<linearGradient id="gold" x2="0%" y2="100%"><stop stop-color="#ffe792"/><stop offset="1" stop-color="#ff974b"/></linearGradient>
+</defs>
+<rect width="640" height="400" fill="#f6fafc" rx="24"/>
+<title>Close view of two communicating cells. The space between the upper terminal and lower cell is highlighted.</title>
+<g stroke="#294a6b" stroke-width="5" stroke-linejoin="round">
+<path id="cleft" data-highlight="true" fill="url(#gold)" stroke="#b96018" stroke-dasharray="6 6" stroke-width="3" d="M116 205Q320 249 524 205V269Q320 313 116 269Z"/>
+<path fill="url(#blue)" d="M245 18C247 80 83 63 98 178Q101 201 116 205Q320 249 524 205Q539 201 542 178C557 63 393 80 395 18"/>
+<path fill="url(#blue)" d="M64 366V302Q64 258 116 269Q320 313 524 269Q576 258 576 302V366"/>
+<path fill="none" stroke="#557da1" stroke-width="10" d="M165 292Q320 324 475 292"/>
+<g fill="#f5fbff" stroke-width="3">
+<circle cx="163" cy="154" r="32"/><circle cx="256" cy="121" r="32"/><circle cx="376" cy="114" r="32"/><circle cx="472" cy="159" r="32"/>
+<path d="M302 226C312 219 287 211 287 189A33 33 0 1 1 353 189C353 211 328 219 338 226" stroke-width="5"/>
+</g>
+<g fill="#407fa0" stroke-width="3">
+<path id="channel" d="M-19 15V-15L-7 -19L0 -6L7 -19L19 -15V15L7 21L0 10L-7 21Z" transform="translate(320 291)"/>
+<path d="M164 294V264L176 260L183 273L190 260L202 264V294Z M438 294V264L450 260L457 273L464 260V294Z"/>
+</g>
+</g>
+<path d="M306 222H334V231H306Z" fill="#ffffff"/>
+<g fill="#155668">
+<circle cx="151" cy="146" r="5"/>
+<circle cx="170" cy="142" r="5"/>
+<circle cx="176" cy="159" r="5"/>
+<circle cx="159" cy="166" r="5"/>
+<circle cx="244" cy="113" r="5"/>
+<circle cx="263" cy="109" r="5"/>
+<circle cx="269" cy="126" r="5"/>
+<circle cx="252" cy="133" r="5"/>
+<circle cx="364" cy="106" r="5"/>
+<circle cx="383" cy="102" r="5"/>
+<circle cx="389" cy="119" r="5"/>
+<circle cx="372" cy="126" r="5"/>
+<circle cx="460" cy="151" r="5"/>
+<circle cx="479" cy="147" r="5"/>
+<circle cx="485" cy="164" r="5"/>
+<circle cx="468" cy="171" r="5"/>
+<circle cx="308" cy="181" r="5"/>
+<circle cx="327" cy="177" r="5"/>
+<circle cx="333" cy="194" r="5"/>
+<circle cx="316" cy="201" r="5"/>
+<circle cx="317" cy="211" r="5"/>
+<circle cx="324" cy="228" r="5"/>
+<circle cx="301" cy="247" r="5"/>
+<circle cx="350" cy="251" r="5"/>
+<circle cx="254" cy="265" r="5"/>
+<circle cx="391" cy="241" r="5"/>
+<circle cx="188" cy="246" r="5"/>
+<circle cx="453" cy="252" r="5"/>
+<circle cx="321" cy="267" r="5"/>
+</g></svg>
