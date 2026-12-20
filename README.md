@@ -1,15 +1,28 @@
-# Brain Bee Practice
+# NeuroBee · brainbee_app
 
-Local content repository for an independent neuroscience practice app. The first 30 questions are original drafts. No website or authentication is included.
+An independent Brain Bee practice app with 270 draft questions across nine neuroscience topics. No sign-in is required. Progress stays in the current browser.
+
+## Run locally
+
+Use Node.js 22 and Python 3.8 or newer.
+
+```sh
+npm ci
+npm run dev
+```
+
+Open http://localhost:3000. Run `npm test` to validate the content, check scoring and rebuild the standalone preview. Run `npm run build` for the Next.js production build. See [app notes](docs/app.md) for details.
+
+## Content validation
 
 Run `python3 validate.py` from this directory with Python 3.8 or newer. No packages, credentials or textbooks are required for validation.
 
 ## Editing questions
 
-- [Catalog](content/catalog.json) defines topics, concept keys, 12 question patterns, six answer formats and editorial targets. [Question plan](docs/question-types.md) gives the proposed 250-item distribution. The [curriculum](docs/curriculum.md) also lists future topics.
+- [Catalog](content/catalog.json) defines topics, concept keys, 12 question patterns, six answer formats and editorial targets. [Question plan](docs/question-types.md) gives the original three-topic pilot targets. The [curriculum](docs/curriculum.md) also lists future topics.
 - Edit the corresponding JSON array in [questions](content/questions). Keep IDs stable. Use difficulty 1 through 4 for beginner through challenge. Record the PDF page counting the cover as page 1.
 - A pattern describes the thinking involved. A format describes how the student responds. Short answers list accepted spellings. Choices use the exact option text. Boolean answers use JSON booleans. Matching maps each label to its answer. Ordering stores the correct sequence. Shuffle options, match values and sequence items before display.
-- Image questions use original schematic SVGs in [content/images](content/images). Resolve the asset key through the catalog relative to content/. The highlighted element carries `data-highlight="true"` and its ID matches the question region. Review the drawing and answer together before publication. Exclude all drafts from student practice.
+- Image questions use original schematic SVGs in [content/images](content/images). Resolve the asset key through the catalog relative to content/. The highlighted element carries `data-highlight="true"` and its ID matches the question region. Review the drawing and answer together before publication. The preview includes drafts pending scientific review.
 - Validation checks structure and coverage. A subject reviewer must check scientific accuracy, source support, accepted answers and ambiguity before marking text questions reviewed.
 
 ## Sources
