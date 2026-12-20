@@ -1,0 +1,515 @@
+[
+  {
+    "id": "M001",
+    "concept": "muscle-control",
+    "pattern": "terminology",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 29,
+    "prompt": "What kind of muscle action decreases the angle at the elbow as you lift a cup?",
+    "format": "short",
+    "answer": [
+      "flexion",
+      "elbow flexion"
+    ],
+    "explanation": "Flexion bends the joint.",
+    "status": "draft"
+  },
+  {
+    "id": "M002",
+    "concept": "muscle-control",
+    "pattern": "comparison",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 29,
+    "prompt": "Which movement straightens a bent elbow?",
+    "format": "choice",
+    "answer": "Extension",
+    "explanation": "Extension increases the angle between the upper arm and forearm.",
+    "status": "draft",
+    "options": [
+      "Extension",
+      "Flexion",
+      "Rotation"
+    ]
+  },
+  {
+    "id": "M003",
+    "concept": "muscle-control",
+    "pattern": "terminology",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 29,
+    "prompt": "What do we call simultaneous contraction of opposing muscles around a joint?",
+    "format": "short",
+    "answer": [
+      "co-contraction",
+      "cocontraction",
+      "co contraction"
+    ],
+    "explanation": "Activating both sides can stabilize a joint.",
+    "status": "draft"
+  },
+  {
+    "id": "M004",
+    "concept": "muscle-control",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 29,
+    "prompt": "Match each action to its mechanical effect at the elbow.",
+    "format": "match",
+    "answer": {
+      "Flexion": "Bends the joint",
+      "Extension": "Straightens the joint",
+      "Co-contraction": "Increases joint stiffness"
+    },
+    "explanation": "Opposing muscle groups can alternate or act together.",
+    "status": "draft"
+  },
+  {
+    "id": "M005",
+    "concept": "reflexes",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 30,
+    "prompt": "Which sensory structures inside skeletal muscle detect changes in its length?",
+    "format": "short",
+    "answer": [
+      "muscle spindles",
+      "muscle spindle"
+    ],
+    "explanation": "Spindles signal stretch to the nervous system.",
+    "status": "draft"
+  },
+  {
+    "id": "M006",
+    "concept": "reflexes",
+    "pattern": "direct",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 30,
+    "prompt": "A simple stretch reflex must wait for a conscious decision. True or false?",
+    "format": "boolean",
+    "answer": false,
+    "explanation": "Spinal circuits can produce the response before conscious control.",
+    "status": "draft"
+  },
+  {
+    "id": "M007",
+    "concept": "reflexes",
+    "pattern": "sequence",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 31,
+    "prompt": "Order the main events in a knee-jerk reflex.",
+    "format": "order",
+    "answer": [
+      "Tendon tap",
+      "Muscle spindle stretch",
+      "Sensory signal reaches spinal cord",
+      "Quadriceps contraction"
+    ],
+    "explanation": "A brief stretch activates sensory fibers that recruit spinal motor neurons.",
+    "status": "draft"
+  },
+  {
+    "id": "M008",
+    "concept": "reflexes",
+    "pattern": "cause-effect",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 30,
+    "prompt": "A sensory fiber from a muscle spindle is interrupted. What is lost directly?",
+    "format": "choice",
+    "answer": "Stretch information entering the spinal cord",
+    "explanation": "The sensory limb carries length information into the reflex circuit.",
+    "status": "draft",
+    "options": [
+      "Stretch information entering the spinal cord",
+      "All descending motor commands",
+      "The muscle’s contractile proteins"
+    ]
+  },
+  {
+    "id": "M009",
+    "concept": "movement-circuits",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 32,
+    "prompt": "Which group of deep brain nuclei helps select actions and suppress unwanted movements?",
+    "format": "short",
+    "answer": [
+      "basal ganglia",
+      "basal nuclei"
+    ],
+    "explanation": "These nuclei participate in loops that regulate movement.",
+    "status": "draft"
+  },
+  {
+    "id": "M010",
+    "concept": "movement-circuits",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "NS",
+    "page": 23,
+    "prompt": "Which transmitter from the substantia nigra influences motor circuits in the basal ganglia?",
+    "format": "short",
+    "answer": [
+      "dopamine"
+    ],
+    "explanation": "Dopaminergic projections help regulate activity in the striatum.",
+    "status": "draft"
+  },
+  {
+    "id": "M011",
+    "concept": "movement-circuits",
+    "pattern": "cause-effect",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 32,
+    "prompt": "A person can generate force but consistently overshoots a target. Which region helps correct these errors?",
+    "format": "choice",
+    "answer": "Cerebellum",
+    "explanation": "The cerebellum helps adjust the timing and scale of movements.",
+    "status": "draft",
+    "options": [
+      "Cerebellum",
+      "Primary auditory cortex",
+      "Optic chiasm"
+    ]
+  },
+  {
+    "id": "M012",
+    "concept": "movement-circuits",
+    "pattern": "comparison",
+    "difficulty": 4,
+    "source": "NS",
+    "page": 21,
+    "prompt": "Match each level of motor control with a characteristic contribution.",
+    "format": "match",
+    "answer": {
+      "Spinal cord": "Local reflex circuits",
+      "Motor cortex": "Commands for voluntary action",
+      "Cerebellum": "Fine adjustment of timing"
+    },
+    "explanation": "Motor behavior coordinates several levels of the nervous system.",
+    "status": "draft"
+  },
+  {
+    "id": "M013",
+    "concept": "muscle-control",
+    "pattern": "direct",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 29,
+    "prompt": "Which two-headed muscle on the front of the upper arm helps bend the elbow?",
+    "format": "short",
+    "answer": [
+      "biceps",
+      "biceps brachii"
+    ],
+    "explanation": "The biceps is an elbow flexor.",
+    "status": "draft"
+  },
+  {
+    "id": "M014",
+    "concept": "muscle-control",
+    "pattern": "clue",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 29,
+    "prompt": "Which muscle on the back of the upper arm acts as an elbow extensor?",
+    "format": "short",
+    "answer": [
+      "triceps",
+      "triceps brachii"
+    ],
+    "explanation": "Contraction of the triceps can straighten the arm.",
+    "status": "draft"
+  },
+  {
+    "id": "M015",
+    "concept": "muscle-control",
+    "pattern": "terminology",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 29,
+    "prompt": "What term describes a muscle that produces the intended movement, as opposed to one that opposes it?",
+    "format": "short",
+    "answer": [
+      "agonist",
+      "prime mover",
+      "agonist muscle"
+    ],
+    "explanation": "An agonist supplies force in the intended direction.",
+    "status": "draft"
+  },
+  {
+    "id": "M016",
+    "concept": "muscle-control",
+    "pattern": "cause-effect",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 29,
+    "prompt": "During a fast reach, which muscle group helps brake the movement near the target?",
+    "format": "choice",
+    "answer": "Antagonists",
+    "explanation": "Opposing muscles can slow the limb precisely.",
+    "status": "draft",
+    "options": [
+      "The same agonists increasing their pull",
+      "Only the muscles of the opposite arm",
+      "Antagonists"
+    ]
+  },
+  {
+    "id": "M017",
+    "concept": "muscle-control",
+    "pattern": "terminology",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 29,
+    "prompt": "What type of contraction lets you hold a book still with your elbow at a fixed angle and no overall change in muscle length?",
+    "format": "short",
+    "answer": [
+      "isometric",
+      "isometric contraction"
+    ],
+    "explanation": "A muscle can generate tension without appreciable shortening.",
+    "status": "draft"
+  },
+  {
+    "id": "M018",
+    "concept": "muscle-control",
+    "pattern": "abbreviation",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 21,
+    "prompt": "Which recording of electrical activity in muscles is abbreviated EMG?",
+    "format": "short",
+    "answer": [
+      "electromyogram",
+      "electromyography",
+      "electromyographic recording",
+      "electro-myographic recording",
+      "electro-myogram",
+      "electro-myography"
+    ],
+    "explanation": "An EMG detects electrical activity associated with muscle activation.",
+    "status": "draft"
+  },
+  {
+    "id": "M019",
+    "concept": "muscle-control",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 21,
+    "prompt": "Which transmitter is released by a motor neuron onto a skeletal muscle fiber?",
+    "format": "short",
+    "answer": [
+      "acetylcholine",
+      "ACh"
+    ],
+    "explanation": "Acetylcholine activates receptors on the motor end plate.",
+    "status": "draft"
+  },
+  {
+    "id": "M020",
+    "concept": "muscle-control",
+    "pattern": "terminology",
+    "difficulty": 3,
+    "source": "NS",
+    "page": 21,
+    "prompt": "What is the specialized receptor-rich area of the muscle membrane at a neuromuscular junction called?",
+    "format": "short",
+    "answer": [
+      "motor end plate",
+      "motor endplate",
+      "motor end-plate",
+      "end plate",
+      "endplate"
+    ],
+    "explanation": "This part of the muscle membrane faces the motor nerve terminal.",
+    "status": "draft"
+  },
+  {
+    "id": "M021",
+    "concept": "reflexes",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 30,
+    "prompt": "Which class of motor neuron directly activates the force-producing fibers of a skeletal muscle?",
+    "format": "short",
+    "answer": [
+      "alpha motor neurons",
+      "alpha motor neuron",
+      "alpha motoneuron",
+      "alpha motoneurons",
+      "α motor neurons",
+      "α motor neuron"
+    ],
+    "explanation": "Alpha motor neurons activate extrafusal muscle fibers.",
+    "status": "draft"
+  },
+  {
+    "id": "M022",
+    "concept": "reflexes",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 31,
+    "prompt": "Which class of motor neuron keeps muscle spindles taut during muscle shortening?",
+    "format": "short",
+    "answer": [
+      "gamma motor neurons",
+      "gamma motor neuron",
+      "gamma motoneuron",
+      "gamma motoneurons",
+      "γ motor neurons",
+      "γ motor neuron"
+    ],
+    "explanation": "Gamma activity adjusts spindle sensitivity as a muscle shortens.",
+    "status": "draft"
+  },
+  {
+    "id": "M023",
+    "concept": "reflexes",
+    "pattern": "clue",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 31,
+    "prompt": "Which sensory organs near the junction of muscle and tendon detect muscle tension?",
+    "format": "short",
+    "answer": [
+      "Golgi tendon organs",
+      "Golgi tendon organ",
+      "GTO",
+      "GTOs"
+    ],
+    "explanation": "These receptors respond to force exerted through a tendon.",
+    "status": "draft"
+  },
+  {
+    "id": "M024",
+    "concept": "reflexes",
+    "pattern": "terminology",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 31,
+    "prompt": "What is the reflex arrangement in which activation of one muscle is accompanied by inhibition of its antagonist?",
+    "format": "short",
+    "answer": [
+      "reciprocal inhibition"
+    ],
+    "explanation": "An inhibitory interneuron reduces output to the opposing muscle.",
+    "status": "draft"
+  },
+  {
+    "id": "M025",
+    "concept": "reflexes",
+    "pattern": "cause-effect",
+    "difficulty": 4,
+    "source": "BF",
+    "page": 31,
+    "prompt": "If inhibitory interneurons for the knee flexors stop functioning during a knee jerk, what is most directly impaired?",
+    "format": "choice",
+    "answer": "Relaxation of the opposing flexors",
+    "explanation": "The sensory input can still arrive, but inhibition of the antagonist is weakened.",
+    "status": "draft",
+    "options": [
+      "Stretch detection in the quadriceps",
+      "Transmission from the tendon hammer to the skin",
+      "Relaxation of the opposing flexors"
+    ]
+  },
+  {
+    "id": "M026",
+    "concept": "reflexes",
+    "pattern": "comparison",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 30,
+    "prompt": "Match the stimulus with the reflex most directly engaged.",
+    "format": "match",
+    "answer": {
+      "A tendon tap that lengthens a muscle": "Stretch reflex",
+      "A painful prick to the sole": "Withdrawal reflex"
+    },
+    "explanation": "One pathway resists sudden stretch and the other moves a limb away from danger.",
+    "status": "draft"
+  },
+  {
+    "id": "M027",
+    "concept": "movement-circuits",
+    "pattern": "abbreviation",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 32,
+    "prompt": "In the control of rhythmic movements, what does CPG stand for?",
+    "format": "short",
+    "answer": [
+      "central pattern generator"
+    ],
+    "explanation": "A CPG is a circuit that produces a repeated sequence of motor activity.",
+    "status": "draft"
+  },
+  {
+    "id": "M028",
+    "concept": "movement-circuits",
+    "pattern": "cause-effect",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 32,
+    "prompt": "A spinal circuit alternates flexor and extensor activity after receiving a steady drive. Which feature does this illustrate?",
+    "format": "choice",
+    "answer": "Generation of rhythm within the circuit",
+    "explanation": "Central pattern generators can turn tonic drive into alternating bursts.",
+    "status": "draft",
+    "options": [
+      "Loss of all motor activity",
+      "Generation of rhythm within the circuit",
+      "One cortical instruction for every contraction"
+    ]
+  },
+  {
+    "id": "M029",
+    "concept": "movement-circuits",
+    "pattern": "comparison",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 22,
+    "prompt": "Where is primary motor cortex relative to primary somatosensory cortex?",
+    "format": "choice",
+    "answer": "Immediately anterior",
+    "explanation": "The motor strip lies in front of the central sulcus and the sensory strip behind it.",
+    "status": "draft",
+    "options": [
+      "Within the cerebellum",
+      "Immediately posterior",
+      "Immediately anterior"
+    ]
+  },
+  {
+    "id": "M030",
+    "concept": "movement-circuits",
+    "pattern": "cause-effect",
+    "difficulty": 4,
+    "source": "BF",
+    "page": 33,
+    "prompt": "After repeated throws with a heavier ball, a player gradually adjusts the force used. Which process best explains the improvement?",
+    "format": "choice",
+    "answer": "Error-based motor adaptation",
+    "explanation": "The cerebellum helps recalibrate movements as experience reveals errors.",
+    "status": "draft",
+    "options": [
+      "Permanent relaxation of all antagonists",
+      "Loss of spinal reflexes",
+      "Error-based motor adaptation"
+    ]
+  }
+]

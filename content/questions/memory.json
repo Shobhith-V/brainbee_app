@@ -1,0 +1,511 @@
+[
+  {
+    "id": "L001",
+    "concept": "memory-systems",
+    "pattern": "terminology",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 35,
+    "prompt": "Which type of memory lets you recall your most recent birthday party as a personal event?",
+    "format": "short",
+    "answer": [
+      "episodic memory",
+      "episodic"
+    ],
+    "explanation": "Episodic memories include events linked to time and place.",
+    "status": "draft"
+  },
+  {
+    "id": "L002",
+    "concept": "memory-systems",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 35,
+    "prompt": "Which memory system stores facts such as the capital of France?",
+    "format": "short",
+    "answer": [
+      "semantic memory",
+      "semantic"
+    ],
+    "explanation": "Semantic knowledge can be recalled without remembering when it was learned.",
+    "status": "draft"
+  },
+  {
+    "id": "L003",
+    "concept": "memory-systems",
+    "pattern": "comparison",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 36,
+    "prompt": "Which type of memory helps an experienced cyclist balance without naming each movement?",
+    "format": "choice",
+    "answer": "Procedural memory",
+    "explanation": "Practiced skills can be expressed through action.",
+    "status": "draft",
+    "options": [
+      "Procedural memory",
+      "Episodic memory",
+      "Semantic memory"
+    ]
+  },
+  {
+    "id": "L004",
+    "concept": "memory-systems",
+    "pattern": "clue",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 32,
+    "prompt": "Which system holds and manipulates numbers while you solve a mental arithmetic problem?",
+    "format": "short",
+    "answer": [
+      "working memory"
+    ],
+    "explanation": "Working memory keeps information available for current operations.",
+    "status": "draft"
+  },
+  {
+    "id": "L005",
+    "concept": "memory-systems",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 35,
+    "prompt": "Both episodic and semantic memories are forms of declarative memory. True or false?",
+    "format": "boolean",
+    "answer": true,
+    "explanation": "Both can be consciously recalled and described.",
+    "status": "draft"
+  },
+  {
+    "id": "L006",
+    "concept": "memory-systems",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 36,
+    "prompt": "Match each task to the memory it relies on most.",
+    "format": "match",
+    "answer": {
+      "Remembering yesterday’s lunch": "Episodic",
+      "Knowing word meanings": "Semantic",
+      "Playing a practiced scale": "Procedural"
+    },
+    "explanation": "Events, facts and learned skills use partly different systems.",
+    "status": "draft"
+  },
+  {
+    "id": "L007",
+    "concept": "learning",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 35,
+    "prompt": "Which medial temporal structure is especially important for forming new episodic memories?",
+    "format": "short",
+    "answer": [
+      "hippocampus"
+    ],
+    "explanation": "The hippocampus helps bind details into memories of events.",
+    "status": "draft"
+  },
+  {
+    "id": "L008",
+    "concept": "learning",
+    "pattern": "cause-effect",
+    "difficulty": 4,
+    "source": "BF",
+    "page": 36,
+    "prompt": "Someone improves at a motor task while forgetting each practice session. What does this suggest?",
+    "format": "choice",
+    "answer": "Skill learning can survive impaired event memory",
+    "explanation": "Procedural learning can dissociate from episodic memory.",
+    "status": "draft",
+    "options": [
+      "Skill learning can survive impaired event memory",
+      "All memory requires conscious recall",
+      "Motor practice prevents all forgetting"
+    ]
+  },
+  {
+    "id": "L009",
+    "concept": "learning",
+    "pattern": "abbreviation",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 37,
+    "prompt": "What does LTP stand for in the study of synapses?",
+    "format": "short",
+    "answer": [
+      "long-term potentiation",
+      "long term potentiation"
+    ],
+    "explanation": "LTP is a persistent increase in synaptic strength.",
+    "status": "draft"
+  },
+  {
+    "id": "L010",
+    "concept": "learning",
+    "pattern": "cause-effect",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 37,
+    "prompt": "After LTP, what would you expect from the same presynaptic input?",
+    "format": "choice",
+    "answer": "A larger postsynaptic response",
+    "explanation": "Potentiation increases the efficacy of the activated connection.",
+    "status": "draft",
+    "options": [
+      "A larger postsynaptic response",
+      "Permanent loss of the synapse",
+      "A smaller response by definition"
+    ]
+  },
+  {
+    "id": "L011",
+    "concept": "learning",
+    "pattern": "terminology",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 38,
+    "prompt": "A tone repeatedly paired with food eventually triggers salivation by itself. What kind of learning is this?",
+    "format": "short",
+    "answer": [
+      "classical conditioning",
+      "Pavlovian conditioning"
+    ],
+    "explanation": "A previously neutral stimulus acquires predictive value.",
+    "status": "draft"
+  },
+  {
+    "id": "L012",
+    "concept": "learning",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 38,
+    "prompt": "Which structure is especially important when learning that a cue predicts danger?",
+    "format": "short",
+    "answer": [
+      "amygdala"
+    ],
+    "explanation": "The amygdala helps associate sensory cues with threat.",
+    "status": "draft"
+  },
+  {
+    "id": "L013",
+    "concept": "memory-systems",
+    "pattern": "clue",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 34,
+    "prompt": "Which famous amnesia research participant was originally identified by the initials H.M.?",
+    "format": "short",
+    "answer": [
+      "Henry Molaison",
+      "Henry Gustav Molaison",
+      "Molaison"
+    ],
+    "explanation": "His case helped distinguish several human memory systems.",
+    "status": "draft"
+  },
+  {
+    "id": "L014",
+    "concept": "memory-systems",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 34,
+    "prompt": "What condition led Henry Molaison to undergo the surgery that changed his memory?",
+    "format": "short",
+    "answer": [
+      "epilepsy",
+      "seizures",
+      "severe seizures",
+      "epileptic seizures"
+    ],
+    "explanation": "The operation aimed to reduce severe seizures.",
+    "status": "draft"
+  },
+  {
+    "id": "L015",
+    "concept": "memory-systems",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 34,
+    "prompt": "Which task showed that H.M. could improve a skill across sessions?",
+    "format": "choice",
+    "answer": "Mirror tracing",
+    "explanation": "His accuracy improved while tracing shapes using a mirror.",
+    "status": "draft",
+    "options": [
+      "Learning the names of new staff",
+      "Recalling the date of his operation",
+      "Mirror tracing"
+    ]
+  },
+  {
+    "id": "L016",
+    "concept": "memory-systems",
+    "pattern": "terminology",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 34,
+    "prompt": "What form of amnesia affects memories formed before the onset of an illness or injury?",
+    "format": "short",
+    "answer": [
+      "retrograde amnesia",
+      "retrograde"
+    ],
+    "explanation": "The term refers to loss of access to earlier events.",
+    "status": "draft"
+  },
+  {
+    "id": "L017",
+    "concept": "memory-systems",
+    "pattern": "clue",
+    "difficulty": 3,
+    "source": "NS",
+    "page": 32,
+    "prompt": "Which working-memory process helps you retain a phone number by repeating it silently?",
+    "format": "short",
+    "answer": [
+      "subvocal rehearsal",
+      "silent rehearsal",
+      "rehearsal",
+      "articulatory rehearsal",
+      "silent rehearsal loop",
+      "phonological loop"
+    ],
+    "explanation": "Internal repetition refreshes a temporary verbal representation.",
+    "status": "draft"
+  },
+  {
+    "id": "L018",
+    "concept": "memory-systems",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "NS",
+    "page": 32,
+    "prompt": "Which working-memory component holds a temporary image of an object and its location?",
+    "format": "short",
+    "answer": [
+      "visuospatial sketchpad",
+      "visuo-spatial sketchpad",
+      "visual sketchpad",
+      "visuospatial sketch pad",
+      "visuo-spatial sketch pad"
+    ],
+    "explanation": "This component maintains visual and spatial information during a task.",
+    "status": "draft"
+  },
+  {
+    "id": "L019",
+    "concept": "memory-systems",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "NS",
+    "page": 32,
+    "prompt": "Which task would most directly interfere with silently rehearsing a list of words?",
+    "format": "choice",
+    "answer": "Repeating an unrelated syllable aloud",
+    "explanation": "Speaking competes with the verbal rehearsal process.",
+    "status": "draft",
+    "options": [
+      "Repeating an unrelated syllable aloud",
+      "Resting a hand on a desk",
+      "Looking at a stationary dot"
+    ]
+  },
+  {
+    "id": "L020",
+    "concept": "memory-systems",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 35,
+    "prompt": "You recall both a science fact and the lesson in which you learned it. Match the two parts of the memory.",
+    "format": "match",
+    "answer": {
+      "The fact itself": "Semantic knowledge",
+      "The experience of the lesson": "Episodic recollection"
+    },
+    "explanation": "A single experience can contribute to multiple types of memory.",
+    "status": "draft"
+  },
+  {
+    "id": "L021",
+    "concept": "plasticity",
+    "pattern": "terminology",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 37,
+    "prompt": "What process stabilizes a newly acquired memory over time?",
+    "format": "short",
+    "answer": [
+      "consolidation",
+      "memory consolidation"
+    ],
+    "explanation": "Consolidation helps a new memory persist beyond initial learning.",
+    "status": "draft"
+  },
+  {
+    "id": "L022",
+    "concept": "plasticity",
+    "pattern": "abbreviation",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 37,
+    "prompt": "In synaptic plasticity, what does LTD stand for?",
+    "format": "short",
+    "answer": [
+      "long-term depression",
+      "long term depression"
+    ],
+    "explanation": "LTD is a lasting decrease in the strength of synaptic transmission.",
+    "status": "draft"
+  },
+  {
+    "id": "L023",
+    "concept": "plasticity",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 37,
+    "prompt": "Which transmitter activates both AMPA and NMDA receptors?",
+    "format": "short",
+    "answer": [
+      "glutamate",
+      "glutamic acid"
+    ],
+    "explanation": "These are two classes of ionotropic glutamate receptors.",
+    "status": "draft"
+  },
+  {
+    "id": "L024",
+    "concept": "plasticity",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "NS",
+    "page": 30,
+    "prompt": "Which ion blocks many NMDA receptor channels at a typical resting membrane potential?",
+    "format": "short",
+    "answer": [
+      "magnesium",
+      "magnesium ions",
+      "magnesium ion",
+      "Mg2+",
+      "Mg²⁺"
+    ],
+    "explanation": "The voltage-dependent block limits current when the cell is at rest.",
+    "status": "draft"
+  },
+  {
+    "id": "L025",
+    "concept": "plasticity",
+    "pattern": "cause-effect",
+    "difficulty": 4,
+    "source": "NS",
+    "page": 30,
+    "prompt": "Why does strong postsynaptic depolarization help an activated NMDA receptor conduct current?",
+    "format": "choice",
+    "answer": "It relieves the magnesium block",
+    "explanation": "Depolarization relieves the pore block. Glutamate and a co-agonist must also bind for the channel to conduct.",
+    "status": "draft",
+    "options": [
+      "It removes the channel from the membrane",
+      "It relieves the magnesium block",
+      "It destroys glutamate in the cleft"
+    ]
+  },
+  {
+    "id": "L026",
+    "concept": "plasticity",
+    "pattern": "direct",
+    "difficulty": 4,
+    "source": "BF",
+    "page": 37,
+    "prompt": "Which ion entering through NMDA receptors acts as a second messenger in many forms of LTP?",
+    "format": "short",
+    "answer": [
+      "calcium",
+      "calcium ions",
+      "calcium ion",
+      "Ca2+",
+      "Ca²⁺",
+      "Ca++"
+    ],
+    "explanation": "Calcium can activate enzymes that change synaptic strength.",
+    "status": "draft"
+  },
+  {
+    "id": "L027",
+    "concept": "plasticity",
+    "pattern": "clue",
+    "difficulty": 4,
+    "source": "BF",
+    "page": 37,
+    "prompt": "Which four-letter transcription factor associated with long-term memory binds a cAMP response element?",
+    "format": "short",
+    "answer": [
+      "CREB"
+    ],
+    "explanation": "CREB can influence the expression of genes needed for persistent changes.",
+    "status": "draft"
+  },
+  {
+    "id": "L028",
+    "concept": "learning",
+    "pattern": "cause-effect",
+    "difficulty": 3,
+    "source": "NS",
+    "page": 36,
+    "prompt": "A rat learns where a hidden platform is in a pool. Which ability is tested by starting it from a new point each trial?",
+    "format": "choice",
+    "answer": "Spatial memory",
+    "explanation": "The rat must use the platform’s position relative to cues in the surroundings.",
+    "status": "draft",
+    "options": [
+      "Spatial memory",
+      "Recognition of a visible platform",
+      "Memory for a fixed sequence of turns"
+    ]
+  },
+  {
+    "id": "L029",
+    "concept": "learning",
+    "pattern": "cause-effect",
+    "difficulty": 4,
+    "source": "NS",
+    "page": 36,
+    "prompt": "Why would a visible-platform trial help interpret poor performance finding a hidden platform?",
+    "format": "choice",
+    "answer": "It checks whether the animal can see the goal and swim to it",
+    "explanation": "A control trial helps separate navigation problems from basic sensory or motor limitations.",
+    "status": "draft",
+    "options": [
+      "It proves all memory systems are intact",
+      "It removes the need for vision",
+      "It checks whether the animal can see the goal and swim to it"
+    ]
+  },
+  {
+    "id": "L030",
+    "concept": "learning",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 38,
+    "prompt": "In a conditioning experiment, a tone reliably predicts food. What term describes the learned salivation triggered by the tone alone?",
+    "format": "short",
+    "answer": [
+      "conditioned response",
+      "CR",
+      "conditioned reflex",
+      "conditioned salivation"
+    ],
+    "explanation": "The tone becomes a conditioned stimulus. Salivation in response to that tone is the conditioned response.",
+    "status": "draft"
+  }
+]

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 180">
+<defs>
+<radialGradient id="white" cx=".3" cy=".25" r=".8"><stop stop-color="#fff"/><stop offset=".65" stop-color="#f2f6ff"/><stop offset="1" stop-color="#a8bedf"/></radialGradient>
+<radialGradient id="rose" cx=".25" cy=".2" r=".8"><stop stop-color="#ffddd2"/><stop offset=".55" stop-color="#fc9f92"/><stop offset="1" stop-color="#dd6684"/></radialGradient>
+<linearGradient id="blue" x2=".3" y2="1"><stop stop-color="#9cfff9"/><stop offset="1" stop-color="#3384cc"/></linearGradient>
+<linearGradient id="purple" x2="0" y2="1"><stop stop-color="#a18aff"/><stop offset="1" stop-color="#6645d5"/></linearGradient>
+<linearGradient id="gold" x2=".4" y2="1"><stop stop-color="#ffef9d"/><stop offset="1" stop-color="#ffaf28"/></linearGradient>
+</defs>
+<g stroke="#683f76" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M136 17A74 74 0 1 0 218 114Q164 127 140 88Q116 55 136 17Z" fill="url(#gold)" stroke="#d68629" stroke-width="3"/>
+<path d="M84 97Q70 51 113 32" fill="none" stroke="#fff7c0" stroke-width="6"/>
+<path d="M170 23L178 46L201 54L178 62L170 85L162 62L139 54L162 46ZM220 65L225 78L239 84L225 89L220 104L215 89L201 84L215 78Z" fill="url(#purple)" stroke="#6340b8"/>
+<path d="M132 157C102 157 104 126 126 126C124 88 179 85 186 124Q214 113 222 136C244 125 253 155 232 157Z" fill="url(#white)" stroke="#7975ba"/>
+<path d="M48 55L53 60L48 65L43 60ZM212 25L217 30L212 35L207 30Z" fill="#fff5a5" stroke="#efac35"/></g></svg>

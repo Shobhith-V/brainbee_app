@@ -161,5 +161,347 @@
     ],
     "explanation": "These chemical messengers are released when vesicles fuse with the membrane.",
     "status": "draft"
+  },
+  {
+    "id": "S011",
+    "concept": "transmitters",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 18,
+    "prompt": "What is the main inhibitory transmitter in the adult brain?",
+    "format": "short",
+    "answer": [
+      "GABA",
+      "gamma-aminobutyric acid",
+      "gamma aminobutyric acid",
+      "γ-aminobutyric acid"
+    ],
+    "explanation": "GABA usually makes a postsynaptic neuron less likely to fire.",
+    "status": "draft"
+  },
+  {
+    "id": "S012",
+    "concept": "transmitters",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 18,
+    "prompt": "Which receptor type directly opens an ion channel when a transmitter binds?",
+    "format": "choice",
+    "answer": "Ionotropic",
+    "explanation": "An ionotropic receptor is itself a gated channel.",
+    "status": "draft",
+    "options": [
+      "Ionotropic",
+      "Metabotropic",
+      "Nuclear"
+    ]
+  },
+  {
+    "id": "S013",
+    "concept": "transmitters",
+    "pattern": "cause-effect",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 18,
+    "prompt": "Why can metabotropic responses take longer to start?",
+    "format": "choice",
+    "answer": "They use intermediate signaling steps",
+    "explanation": "A signaling cascade links the receptor to its cellular effects.",
+    "status": "draft",
+    "options": [
+      "They use intermediate signaling steps",
+      "They require a new axon",
+      "They occur only during sleep"
+    ]
+  },
+  {
+    "id": "S014",
+    "concept": "action-potential",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 8,
+    "prompt": "Which ion usually flows out of an axon during repolarization?",
+    "format": "short",
+    "answer": [
+      "potassium",
+      "potassium ions",
+      "K+",
+      "K⁺"
+    ],
+    "explanation": "Outward positive current helps restore a negative membrane potential.",
+    "status": "draft"
+  },
+  {
+    "id": "S015",
+    "concept": "action-potential",
+    "pattern": "terminology",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 7,
+    "prompt": "What term describes a membrane potential becoming less negative than its resting value?",
+    "format": "short",
+    "answer": [
+      "depolarization",
+      "depolarisation"
+    ],
+    "explanation": "The voltage moves closer to zero from a negative starting point.",
+    "status": "draft"
+  },
+  {
+    "id": "S016",
+    "concept": "action-potential",
+    "pattern": "cause-effect",
+    "difficulty": 4,
+    "source": "NS",
+    "page": 8,
+    "prompt": "If voltage-gated sodium channels cannot open, what happens to a typical axonal spike?",
+    "format": "choice",
+    "answer": "The rapid upstroke fails",
+    "explanation": "The rising phase depends on inward sodium current.",
+    "status": "draft",
+    "options": [
+      "The rapid upstroke fails",
+      "The spike doubles in size",
+      "The spike travels faster"
+    ]
+  },
+  {
+    "id": "S017",
+    "concept": "action-potential",
+    "pattern": "numerical",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 8,
+    "prompt": "Which voltage is closest to the resting membrane potential of the example neuron in Neuroscience?",
+    "format": "choice",
+    "answer": "−70 mV",
+    "explanation": "At rest, the inside is negative relative to the outside.",
+    "status": "draft",
+    "options": [
+      "0 mV",
+      "−70 mV",
+      "+30 mV"
+    ]
+  },
+  {
+    "id": "S018",
+    "concept": "action-potential",
+    "pattern": "numerical",
+    "difficulty": 3,
+    "source": "NS",
+    "page": 8,
+    "prompt": "A neuron goes from −70 mV to +30 mV. How large is the voltage change in millivolts?",
+    "format": "short",
+    "answer": [
+      "100",
+      "100 mV",
+      "100 millivolts",
+      "+100",
+      "+100 mV"
+    ],
+    "explanation": "Subtracting −70 from +30 gives a rise of 100 mV.",
+    "status": "draft"
+  },
+  {
+    "id": "S019",
+    "concept": "action-potential",
+    "pattern": "cause-effect",
+    "difficulty": 3,
+    "source": "NS",
+    "page": 8,
+    "prompt": "After many spikes, what helps maintain the sodium and potassium concentration gradients?",
+    "format": "choice",
+    "answer": "Energy-dependent ion pumps",
+    "explanation": "Pumps move ions against concentration gradients over time.",
+    "status": "draft",
+    "options": [
+      "Energy-dependent ion pumps",
+      "Passive diffusion alone",
+      "Transmitter receptors alone"
+    ]
+  },
+  {
+    "id": "S020",
+    "concept": "action-potential",
+    "pattern": "terminology",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 50,
+    "prompt": "What is the name for propagation in which a spike is regenerated at successive gaps in myelin?",
+    "format": "short",
+    "answer": [
+      "saltatory conduction",
+      "saltatory propagation"
+    ],
+    "explanation": "The active response appears to leap from node to node.",
+    "status": "draft"
+  },
+  {
+    "id": "S021",
+    "concept": "action-potential",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "NS",
+    "page": 8,
+    "prompt": "During an action potential, one group of sodium ions travels down the entire length of the axon. True or false?",
+    "format": "boolean",
+    "answer": false,
+    "explanation": "Local currents trigger fresh channel openings in neighboring membrane.",
+    "status": "draft"
+  },
+  {
+    "id": "S022",
+    "concept": "synapse",
+    "pattern": "abbreviation",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 9,
+    "prompt": "Expand EPSP in the context of a receiving neuron.",
+    "format": "short",
+    "answer": [
+      "excitatory postsynaptic potential",
+      "excitatory post-synaptic potential"
+    ],
+    "explanation": "An EPSP brings the membrane closer to firing threshold.",
+    "status": "draft"
+  },
+  {
+    "id": "S023",
+    "concept": "synapse",
+    "pattern": "abbreviation",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 10,
+    "prompt": "What does IPSP stand for?",
+    "format": "short",
+    "answer": [
+      "inhibitory postsynaptic potential",
+      "inhibitory post-synaptic potential"
+    ],
+    "explanation": "An IPSP opposes triggering an action potential.",
+    "status": "draft"
+  },
+  {
+    "id": "S024",
+    "concept": "synapse",
+    "pattern": "cause-effect",
+    "difficulty": 4,
+    "source": "NS",
+    "page": 10,
+    "prompt": "Two weak excitatory inputs together can reach threshold. Why might a long delay between them prevent firing?",
+    "format": "choice",
+    "answer": "The first response decays before the second arrives",
+    "explanation": "Summation depends on overlap between the responses.",
+    "status": "draft",
+    "options": [
+      "The first response decays before the second arrives",
+      "The axon loses its myelin",
+      "The second input becomes inhibitory by definition"
+    ]
+  },
+  {
+    "id": "S025",
+    "concept": "synapse",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 18,
+    "prompt": "Which process can end a transmitter’s action by changing its chemical structure?",
+    "format": "choice",
+    "answer": "Enzymatic breakdown",
+    "explanation": "Enzymes can convert a transmitter into inactive products.",
+    "status": "draft",
+    "options": [
+      "Axon growth",
+      "Enzymatic breakdown",
+      "Receptor synthesis"
+    ]
+  },
+  {
+    "id": "S026",
+    "concept": "synapse",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 18,
+    "prompt": "Where are many small transmitters such as acetylcholine synthesized, unlike neuropeptides made in the soma?",
+    "format": "choice",
+    "answer": "Axon terminal",
+    "explanation": "Enzymes in the terminal can synthesize small transmitter molecules locally.",
+    "status": "draft",
+    "options": [
+      "Postsynaptic nucleus",
+      "Synaptic cleft",
+      "Axon terminal"
+    ]
+  },
+  {
+    "id": "S027",
+    "concept": "transmitters",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 10,
+    "prompt": "Which amino acid besides GABA is a major inhibitory transmitter in spinal circuits?",
+    "format": "short",
+    "answer": [
+      "glycine"
+    ],
+    "explanation": "Glycine receptors can open chloride channels.",
+    "status": "draft"
+  },
+  {
+    "id": "S028",
+    "concept": "transmitters",
+    "pattern": "cause-effect",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 18,
+    "prompt": "Why can a transmitter affect one nearby cell but leave another unaffected?",
+    "format": "choice",
+    "answer": "Only one cell has a suitable receptor",
+    "explanation": "The target needs a receptor that recognizes the messenger.",
+    "status": "draft",
+    "options": [
+      "Only one cell contains water",
+      "The other cell has a nucleus",
+      "Only one cell has a suitable receptor"
+    ]
+  },
+  {
+    "id": "S029",
+    "concept": "transmitters",
+    "pattern": "clue",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 19,
+    "prompt": "Which naturally occurring cannabis-like messengers can suppress transmitter release?",
+    "format": "short",
+    "answer": [
+      "endocannabinoids",
+      "endocannabinoid"
+    ],
+    "explanation": "These modulators can adjust signaling at presynaptic terminals.",
+    "status": "draft"
+  },
+  {
+    "id": "S030",
+    "concept": "transmitters",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "NS",
+    "page": 10,
+    "prompt": "Match each signal to its typical effect in an adult neuron.",
+    "format": "match",
+    "answer": {
+      "EPSP": "Moves closer to firing threshold",
+      "IPSP": "Reduces the chance of firing",
+      "Action potential": "Carries a spike along the axon"
+    },
+    "explanation": "Local potentials influence whether the axon generates a spike.",
+    "status": "draft"
   }
 ]

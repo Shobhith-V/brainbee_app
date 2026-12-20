@@ -162,5 +162,338 @@
     },
     "explanation": "Different regions specialize in input, conduction and cell maintenance.",
     "status": "draft"
+  },
+  {
+    "id": "N011",
+    "concept": "glial-cells",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 17,
+    "prompt": "Which glial cells act as resident immune cells in the brain?",
+    "format": "short",
+    "answer": [
+      "microglia",
+      "microglial cells",
+      "microglial cell"
+    ],
+    "explanation": "Microglia respond to injury and clear debris.",
+    "status": "draft"
+  },
+  {
+    "id": "N012",
+    "concept": "glial-cells",
+    "pattern": "clue",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 17,
+    "prompt": "Which star-shaped glia help regulate the chemical environment around synapses?",
+    "format": "short",
+    "answer": [
+      "astrocytes",
+      "astrocyte"
+    ],
+    "explanation": "Astrocytes help control extracellular ions and transmitter levels.",
+    "status": "draft"
+  },
+  {
+    "id": "N013",
+    "concept": "glial-cells",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 17,
+    "prompt": "Match the glial cell to a characteristic role.",
+    "format": "match",
+    "answer": {
+      "Microglia": "Clear cellular debris",
+      "Astrocytes": "Buffer extracellular ions",
+      "Oligodendrocytes": "Wrap CNS axons"
+    },
+    "explanation": "These glia specialize in defense, chemical support and insulation.",
+    "status": "draft"
+  },
+  {
+    "id": "N014",
+    "concept": "neuron-structure",
+    "pattern": "direct",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 16,
+    "prompt": "Which long neuronal projection typically carries impulses away from the soma?",
+    "format": "short",
+    "answer": [
+      "axon"
+    ],
+    "explanation": "The axon carries output toward its terminals.",
+    "status": "draft"
+  },
+  {
+    "id": "N015",
+    "concept": "neuron-structure",
+    "pattern": "direct",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 16,
+    "prompt": "Which part of a typical neuron contains the nucleus?",
+    "format": "choice",
+    "answer": "Cell body",
+    "explanation": "The cell body is also called the soma.",
+    "status": "draft",
+    "options": [
+      "Cell body",
+      "Axon terminal",
+      "Myelin sheath"
+    ]
+  },
+  {
+    "id": "N016",
+    "concept": "neuron-structure",
+    "pattern": "terminology",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 127,
+    "prompt": "What are the gaps between adjacent myelin segments called?",
+    "format": "short",
+    "answer": [
+      "nodes of Ranvier",
+      "node of Ranvier",
+      "Ranvier nodes"
+    ],
+    "explanation": "At these gaps the axon regenerates the action potential.",
+    "status": "draft"
+  },
+  {
+    "id": "N017",
+    "concept": "neuron-structure",
+    "pattern": "clue",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 16,
+    "prompt": "Which common excitatory cortical cell is named for the triangular profile of its soma?",
+    "format": "short",
+    "answer": [
+      "pyramidal neuron",
+      "pyramidal cell",
+      "pyramidal neurone"
+    ],
+    "explanation": "The soma tapers toward the apical dendrite.",
+    "status": "draft"
+  },
+  {
+    "id": "N018",
+    "concept": "neuron-structure",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 16,
+    "prompt": "Where do basal dendrites of a pyramidal neuron emerge relative to its apical dendrite?",
+    "format": "choice",
+    "answer": "Near the base of the soma",
+    "explanation": "The apical dendrite rises from the apex, while basal dendrites radiate below it.",
+    "status": "draft",
+    "options": [
+      "From the axon terminal",
+      "Near the base of the soma",
+      "From the tip of the apical dendrite"
+    ]
+  },
+  {
+    "id": "N019",
+    "concept": "neuron-structure",
+    "pattern": "terminology",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 6,
+    "prompt": "What tiny projections on dendrites receive many excitatory synapses?",
+    "format": "short",
+    "answer": [
+      "dendritic spines",
+      "dendritic spine",
+      "spines"
+    ],
+    "explanation": "Spines provide small contact sites for incoming axons.",
+    "status": "draft"
+  },
+  {
+    "id": "N020",
+    "concept": "neuron-structure",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 4,
+    "prompt": "Which type of neuron can link sensory and motor neurons within a spinal reflex circuit?",
+    "format": "short",
+    "answer": [
+      "interneuron",
+      "interneurone",
+      "interneurons",
+      "interneurones",
+      "relay neuron"
+    ],
+    "explanation": "Interneurons connect other neurons within the CNS.",
+    "status": "draft"
+  },
+  {
+    "id": "N021",
+    "concept": "neuron-structure",
+    "pattern": "comparison",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 4,
+    "prompt": "Match each neuron to its part in a withdrawal circuit.",
+    "format": "match",
+    "answer": {
+      "Sensory neuron": "Brings input from skin",
+      "Interneuron": "Links cells inside the spinal cord",
+      "Motor neuron": "Carries output to muscle"
+    },
+    "explanation": "The three roles are input, local processing and output.",
+    "status": "draft"
+  },
+  {
+    "id": "N022",
+    "concept": "neuron-structure",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 16,
+    "prompt": "All neurons in a local circuit increase the firing probability of their neighbors. True or false?",
+    "format": "boolean",
+    "answer": false,
+    "explanation": "Some neurons inhibit their targets, helping regulate activity.",
+    "status": "draft"
+  },
+  {
+    "id": "N023",
+    "concept": "cell-transport",
+    "pattern": "terminology",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 6,
+    "prompt": "What protein framework supports the shape of a neuron and provides routes for internal transport?",
+    "format": "short",
+    "answer": [
+      "cytoskeleton"
+    ],
+    "explanation": "Protein filaments and tubules run through neuronal processes.",
+    "status": "draft"
+  },
+  {
+    "id": "N024",
+    "concept": "cell-transport",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 18,
+    "prompt": "What organelle packages newly made peptides into vesicles for transport down an axon?",
+    "format": "short",
+    "answer": [
+      "Golgi apparatus",
+      "Golgi complex",
+      "Golgi body",
+      "Golgi"
+    ],
+    "explanation": "Vesicles bud from the Golgi after processing and packaging.",
+    "status": "draft"
+  },
+  {
+    "id": "N025",
+    "concept": "cell-transport",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 18,
+    "prompt": "Which motor proteins carry many vesicles toward the axon terminal along microtubules?",
+    "format": "short",
+    "answer": [
+      "kinesins",
+      "kinesin",
+      "kinesin proteins"
+    ],
+    "explanation": "Kinesin motors move cargo toward the far end of the axon.",
+    "status": "draft"
+  },
+  {
+    "id": "N026",
+    "concept": "cell-transport",
+    "pattern": "cause-effect",
+    "difficulty": 4,
+    "source": "BF",
+    "page": 18,
+    "prompt": "If axonal microtubules disassemble, which task is most directly disrupted?",
+    "format": "choice",
+    "answer": "Long-distance vesicle transport",
+    "explanation": "Microtubules provide tracks for motors carrying cargo.",
+    "status": "draft",
+    "options": [
+      "Ion diffusion across an open channel",
+      "Transmitter binding to a receptor",
+      "Long-distance vesicle transport"
+    ]
+  },
+  {
+    "id": "N027",
+    "concept": "cell-transport",
+    "pattern": "sequence",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 18,
+    "prompt": "Order these steps for a neuropeptide made in the soma.",
+    "format": "order",
+    "answer": [
+      "Synthesis at ribosomes",
+      "Packaging by the Golgi",
+      "Transport down the axon",
+      "Arrival at the terminal"
+    ],
+    "explanation": "Peptide cargo must be synthesized and packaged before delivery.",
+    "status": "draft"
+  },
+  {
+    "id": "N028",
+    "concept": "glial-cells",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 17,
+    "prompt": "Which glial cell family includes the specialized cells that produce cerebrospinal fluid in the choroid plexus?",
+    "format": "short",
+    "answer": [
+      "ependymal cells",
+      "ependymal cell",
+      "ependymal glia",
+      "ependymocytes"
+    ],
+    "explanation": "Specialized ependymal cells contribute to fluid secretion.",
+    "status": "draft"
+  },
+  {
+    "id": "N029",
+    "concept": "glial-cells",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 17,
+    "prompt": "Every region of the brain has the same ratio of glia to neurons. True or false?",
+    "format": "boolean",
+    "answer": false,
+    "explanation": "The proportion varies with the cell composition of each region.",
+    "status": "draft"
+  },
+  {
+    "id": "N030",
+    "concept": "glial-cells",
+    "pattern": "terminology",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 50,
+    "prompt": "What term describes the programmed cell death that removes some developing neurons?",
+    "format": "short",
+    "answer": [
+      "apoptosis"
+    ],
+    "explanation": "During development, cells that lack survival signals can activate this process.",
+    "status": "draft"
   }
 ]

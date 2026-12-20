@@ -1,0 +1,498 @@
+[
+  {
+    "id": "V001",
+    "concept": "eye-optics",
+    "pattern": "direct",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 20,
+    "prompt": "Which light-sensitive layer lines the back of the eye?",
+    "format": "short",
+    "answer": [
+      "retina"
+    ],
+    "explanation": "Photoreceptors in the retina convert light into neural signals.",
+    "status": "draft"
+  },
+  {
+    "id": "V002",
+    "concept": "eye-optics",
+    "pattern": "comparison",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 21,
+    "prompt": "Which structure changes shape to focus on objects at different distances?",
+    "format": "choice",
+    "answer": "Lens",
+    "explanation": "Changing lens curvature adjusts the focus on the retina.",
+    "status": "draft",
+    "options": [
+      "Lens",
+      "Retina",
+      "Optic nerve"
+    ]
+  },
+  {
+    "id": "V003",
+    "concept": "eye-optics",
+    "pattern": "sequence",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 20,
+    "prompt": "Order these structures as light enters the eye and reaches its sensory surface.",
+    "format": "order",
+    "answer": [
+      "Cornea",
+      "Lens",
+      "Retina"
+    ],
+    "explanation": "Light first crosses the transparent cornea and then travels through the lens toward the retina.",
+    "status": "draft"
+  },
+  {
+    "id": "V004",
+    "concept": "eye-optics",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 21,
+    "prompt": "What is the transparent front surface that bends incoming light before it reaches the pupil?",
+    "format": "short",
+    "answer": [
+      "cornea"
+    ],
+    "explanation": "The cornea supplies much of the eye’s focusing power.",
+    "status": "draft"
+  },
+  {
+    "id": "V005",
+    "concept": "photoreceptors",
+    "pattern": "direct",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 21,
+    "prompt": "Which photoreceptors provide color vision in bright light?",
+    "format": "short",
+    "answer": [
+      "cones",
+      "cone",
+      "cone cells"
+    ],
+    "explanation": "Different cone types respond best to different ranges of wavelengths.",
+    "status": "draft"
+  },
+  {
+    "id": "V006",
+    "concept": "photoreceptors",
+    "pattern": "cause-effect",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 16,
+    "prompt": "Which cells help you detect a faint star at night?",
+    "format": "choice",
+    "answer": "Rods",
+    "explanation": "Rods respond to much lower light levels than cones.",
+    "status": "draft",
+    "options": [
+      "Rods",
+      "Cones",
+      "Ganglion cells alone"
+    ]
+  },
+  {
+    "id": "V007",
+    "concept": "photoreceptors",
+    "pattern": "terminology",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 21,
+    "prompt": "What tiny central retinal region provides the sharpest vision?",
+    "format": "short",
+    "answer": [
+      "fovea",
+      "fovea centralis"
+    ],
+    "explanation": "Densely packed cones support fine detail here.",
+    "status": "draft"
+  },
+  {
+    "id": "V008",
+    "concept": "photoreceptors",
+    "pattern": "cause-effect",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 21,
+    "prompt": "Why is there a natural blind spot at the optic disc?",
+    "format": "choice",
+    "answer": "It lacks photoreceptors",
+    "explanation": "Axons leave the eye here, leaving no rods or cones to detect light.",
+    "status": "draft",
+    "options": [
+      "It lacks photoreceptors",
+      "It has only cones",
+      "It absorbs only blue light"
+    ]
+  },
+  {
+    "id": "V009",
+    "concept": "photoreceptors",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "NS",
+    "page": 16,
+    "prompt": "Match each part of the eye to its special role.",
+    "format": "match",
+    "answer": {
+      "Rods": "Dim light",
+      "Cones": "Color discrimination",
+      "Lens": "Adjustable focus"
+    },
+    "explanation": "The lens focuses light while rods and cones detect it.",
+    "status": "draft"
+  },
+  {
+    "id": "V010",
+    "concept": "visual-pathways",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 22,
+    "prompt": "Where do some optic nerve fibers cross to the opposite side?",
+    "format": "short",
+    "answer": [
+      "optic chiasm",
+      "optic chiasma"
+    ],
+    "explanation": "Fibers from the nasal half of each retina cross here.",
+    "status": "draft"
+  },
+  {
+    "id": "V011",
+    "concept": "visual-pathways",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "NS",
+    "page": 17,
+    "prompt": "All fibers from the left eye travel exclusively to the right hemisphere. True or false?",
+    "format": "boolean",
+    "answer": false,
+    "explanation": "Each hemisphere receives visual input from both eyes.",
+    "status": "draft"
+  },
+  {
+    "id": "V012",
+    "concept": "visual-pathways",
+    "pattern": "cause-effect",
+    "difficulty": 4,
+    "source": "BF",
+    "page": 22,
+    "prompt": "Which half of the visual field is primarily represented in the right visual cortex?",
+    "format": "choice",
+    "answer": "Left half of both eyes’ visual fields",
+    "explanation": "Partial crossing at the optic chiasm groups information by side of visual space.",
+    "status": "draft",
+    "options": [
+      "Left half of both eyes’ visual fields",
+      "Right half of both eyes’ visual fields",
+      "All input from the left eye only"
+    ]
+  },
+  {
+    "id": "V013",
+    "concept": "eye-optics",
+    "pattern": "cause-effect",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 21,
+    "prompt": "As your gaze shifts from a book to a distant tree, what happens to the lens?",
+    "format": "choice",
+    "answer": "It flattens",
+    "explanation": "The flatter lens bends light less when focusing on distant objects.",
+    "status": "draft",
+    "options": [
+      "It flattens",
+      "It thickens",
+      "It moves behind the retina"
+    ]
+  },
+  {
+    "id": "V014",
+    "concept": "eye-optics",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 21,
+    "prompt": "Which central region of the retina contains the fovea?",
+    "format": "short",
+    "answer": [
+      "macula",
+      "macula lutea"
+    ],
+    "explanation": "The macula supports high-resolution central vision.",
+    "status": "draft"
+  },
+  {
+    "id": "V015",
+    "concept": "eye-optics",
+    "pattern": "terminology",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 23,
+    "prompt": "What is the clinical term for misalignment of the eyes, sometimes called crossed eyes?",
+    "format": "short",
+    "answer": [
+      "strabismus"
+    ],
+    "explanation": "The eyes point in different directions, making it harder to combine their images.",
+    "status": "draft"
+  },
+  {
+    "id": "V016",
+    "concept": "eye-optics",
+    "pattern": "cause-effect",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 23,
+    "prompt": "Which cue to depth disappears when you close one eye?",
+    "format": "choice",
+    "answer": "The difference between the two retinal images",
+    "explanation": "Binocular disparity requires simultaneous views from two positions.",
+    "status": "draft",
+    "options": [
+      "Overlap of nearby and distant objects",
+      "The difference between the two retinal images",
+      "The relative size of distant objects"
+    ]
+  },
+  {
+    "id": "V017",
+    "concept": "eye-optics",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 23,
+    "prompt": "Closing one eye eliminates every cue that can indicate depth. True or false?",
+    "format": "boolean",
+    "answer": false,
+    "explanation": "Binocular information is lost, but cues such as occlusion remain.",
+    "status": "draft"
+  },
+  {
+    "id": "V018",
+    "concept": "photoreceptors",
+    "pattern": "terminology",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 17,
+    "prompt": "What is the conversion of light into electrical signals in rods and cones called?",
+    "format": "short",
+    "answer": [
+      "phototransduction",
+      "photo-transduction"
+    ],
+    "explanation": "Light activates a molecular cascade that changes photoreceptor voltage.",
+    "status": "draft"
+  },
+  {
+    "id": "V019",
+    "concept": "photoreceptors",
+    "pattern": "numerical",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 21,
+    "prompt": "How many major cone classes support typical human color vision?",
+    "format": "short",
+    "answer": [
+      "3",
+      "three"
+    ],
+    "explanation": "The classes have different but overlapping wavelength sensitivities.",
+    "status": "draft"
+  },
+  {
+    "id": "V020",
+    "concept": "photoreceptors",
+    "pattern": "sequence",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 21,
+    "prompt": "Order these retinal cells by the path of a visual signal from its initial detection to the retinal output.",
+    "format": "order",
+    "answer": [
+      "Photoreceptor",
+      "Bipolar cell",
+      "Ganglion cell"
+    ],
+    "explanation": "Bipolar cells relay signals from rods or cones to ganglion cells.",
+    "status": "draft"
+  },
+  {
+    "id": "V021",
+    "concept": "photoreceptors",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 21,
+    "prompt": "Which retinal cells send their axons out of the eye to form the optic nerve?",
+    "format": "choice",
+    "answer": "Ganglion cells",
+    "explanation": "Retinal ganglion cells provide the output to the brain.",
+    "status": "draft",
+    "options": [
+      "Ganglion cells",
+      "Cone cells",
+      "Bipolar cells"
+    ]
+  },
+  {
+    "id": "V022",
+    "concept": "photoreceptors",
+    "pattern": "direct",
+    "difficulty": 4,
+    "source": "BF",
+    "page": 21,
+    "prompt": "In most of the human retina, incoming light passes through layers of neurons before reaching the photoreceptors. True or false?",
+    "format": "boolean",
+    "answer": true,
+    "explanation": "Light and the resulting neural signal travel in opposite directions through these layers.",
+    "status": "draft"
+  },
+  {
+    "id": "V023",
+    "concept": "visual-pathways",
+    "pattern": "abbreviation",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 22,
+    "prompt": "Which thalamic visual relay is abbreviated LGN?",
+    "format": "short",
+    "answer": [
+      "lateral geniculate nucleus",
+      "lateral geniculate body"
+    ],
+    "explanation": "The LGN receives retinal signals and projects to primary visual cortex.",
+    "status": "draft"
+  },
+  {
+    "id": "V024",
+    "concept": "visual-pathways",
+    "pattern": "sequence",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 22,
+    "prompt": "Place these stations of the main visual route in order, starting at the eye.",
+    "format": "order",
+    "answer": [
+      "Retina",
+      "Optic nerve",
+      "Optic chiasm",
+      "Lateral geniculate nucleus",
+      "Primary visual cortex"
+    ],
+    "explanation": "The pathway passes through the chiasm before reaching the thalamic relay.",
+    "status": "draft"
+  },
+  {
+    "id": "V025",
+    "concept": "visual-pathways",
+    "pattern": "comparison",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 22,
+    "prompt": "Which visual stream projects toward the parietal lobe?",
+    "format": "choice",
+    "answer": "Dorsal",
+    "explanation": "The dorsal stream contributes to spatial processing and visually guided movement.",
+    "status": "draft",
+    "options": [
+      "Dorsal",
+      "Olfactory",
+      "Ventral"
+    ]
+  },
+  {
+    "id": "V026",
+    "concept": "visual-pathways",
+    "pattern": "cause-effect",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 22,
+    "prompt": "You see a small silhouette and identify it as a cat. Which visual stream is especially important for recognizing the object?",
+    "format": "short",
+    "answer": [
+      "ventral stream",
+      "ventral",
+      "ventral visual stream",
+      "what stream"
+    ],
+    "explanation": "The ventral pathway into temporal cortex supports object identity.",
+    "status": "draft"
+  },
+  {
+    "id": "V027",
+    "concept": "visual-pathways",
+    "pattern": "terminology",
+    "difficulty": 3,
+    "source": "NS",
+    "page": 18,
+    "prompt": "What does V1 designate in the visual system?",
+    "format": "short",
+    "answer": [
+      "primary visual cortex",
+      "visual area 1",
+      "primary visual area",
+      "striate cortex"
+    ],
+    "explanation": "V1 is an early cortical stage of visual processing.",
+    "status": "draft"
+  },
+  {
+    "id": "V028",
+    "concept": "visual-pathways",
+    "pattern": "cause-effect",
+    "difficulty": 4,
+    "source": "NS",
+    "page": 17,
+    "prompt": "A V1 cell responds strongly to a vertical bar but weakly when that bar rotates 90 degrees. What property is being tested?",
+    "format": "choice",
+    "answer": "Orientation selectivity",
+    "explanation": "Only the angle of the bar changed.",
+    "status": "draft",
+    "options": [
+      "Lens accommodation",
+      "Binocular disparity",
+      "Orientation selectivity"
+    ]
+  },
+  {
+    "id": "V029",
+    "concept": "visual-pathways",
+    "pattern": "clue",
+    "difficulty": 4,
+    "source": "NS",
+    "page": 18,
+    "prompt": "A person reports no conscious vision in part of the visual field yet locates flashes there above chance. Name this phenomenon.",
+    "format": "short",
+    "answer": [
+      "blindsight",
+      "blind sight"
+    ],
+    "explanation": "Some visual information can guide responses without conscious visual awareness.",
+    "status": "draft"
+  },
+  {
+    "id": "V030",
+    "concept": "visual-pathways",
+    "pattern": "terminology",
+    "difficulty": 4,
+    "source": "NS",
+    "page": 20,
+    "prompt": "What is the alternating perception that can occur when incompatible images are presented to the two eyes?",
+    "format": "short",
+    "answer": [
+      "binocular rivalry"
+    ],
+    "explanation": "Awareness can switch between the two images even while the stimuli remain fixed.",
+    "status": "draft"
+  }
+]

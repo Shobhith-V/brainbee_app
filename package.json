@@ -1,0 +1,33 @@
+{
+  "name": "neurobee",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "next build",
+    "start": "next start",
+    "preview:local": "vite",
+    "check": "tsc --noEmit && python3 validate.py",
+    "portable": "node scripts/portable.mjs",
+    "test": "npm run check && node scripts/bank-test.mjs && npm run portable && node scripts/test.mjs"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "lucide-react": "0.395.0",
+    "recharts": "2.15.4",
+    "zustand": "4.5.7",
+    "next": "^15.5.0"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.31",
+    "@types/react-dom": "18.3.7",
+    "vite": "5.4.21",
+    "tailwindcss": "3.4.19",
+    "postcss": "8.5.15",
+    "autoprefixer": "10.5.0",
+    "typescript": "5.9.3",
+    "linkedom": "0.18.12",
+    "@types/node": "^22.0.0"
+  }
+}

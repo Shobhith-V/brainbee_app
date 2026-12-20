@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img">
+<defs>
+<linearGradient id="blue" x2="0%" y2="100%"><stop stop-color="#e0f5ff"/><stop offset="1" stop-color="#83b4d7"/></linearGradient>
+<linearGradient id="gold" x2="0%" y2="100%"><stop stop-color="#ffe792"/><stop offset="1" stop-color="#ff974b"/></linearGradient>
+</defs>
+<rect width="640" height="400" fill="#f6fafc" rx="24"/>
+<title>Left side of the brain, front facing left. The rear region is highlighted.</title>
+<g stroke="#294a6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path fill="#85aaca" d="M299 237Q300 271 321 279Q298 310 339 321L367 374L403 361Q367 299 379 243Z"/>
+<path fill="url(#blue)" d="M362 241C316 316 429 355 489 318Q537 294 494 242Z"/>
+<path fill="none" stroke="#547da4" d="M367 282Q426 318 506 278M378 298Q425 330 498 295M397 315Q440 336 480 313"/>
+<path fill="url(#blue)" d="M180 238Q131 247 106 212Q76 203 87 162Q80 137 107 114Q112 81 158 74Q181 42 219 50Q243 22 286 36Q321 19 351 37Q395 24 422 55Q466 51 482 87Q523 95 530 135Q562 153 552 190Q574 226 540 248Q515 271 458 249Q418 249 381 265Q328 274 286 293Q222 315 193 287Q175 269 180 238Z"/>
+<path id="occipital-lobe" data-highlight="true" fill="url(#gold)" stroke="#a24a14" d="M482 87Q523 95 530 135Q562 153 552 190Q574 226 540 248Q515 271 458 249L434 246Q461 211 458 169Q481 142 482 87Z"/>
+<g fill="none" stroke="#5981a5" stroke-width="5">
+<path d="M180 238Q202 199 267 196T365 159M307 185Q318 154 285 124T286 36M158 74Q146 109 190 109T236 77M219 50L216 81M107 114Q115 143 167 138T251 161M87 162Q138 184 163 159M143 217Q159 187 209 177M265 181Q261 135 231 116M351 37Q314 56 327 97T348 143M422 55Q365 61 373 108T439 143M417 87Q405 112 460 111M398 142Q412 173 383 191M213 241Q234 217 283 225T378 211Q405 193 436 202M249 297Q239 265 277 257T328 247M358 269Q363 234 412 234"/>
+</g>
+<path fill="none" stroke="#bc5d26" d="M530 135Q488 126 494 164T552 190M463 201Q496 183 512 216M491 255Q481 232 499 228"/>
+</g></svg>

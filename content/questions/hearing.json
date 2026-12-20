@@ -1,0 +1,506 @@
+[
+  {
+    "id": "H001",
+    "concept": "middle-ear",
+    "pattern": "terminology",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 23,
+    "prompt": "Which thin membrane vibrates at the end of the ear canal?",
+    "format": "short",
+    "answer": [
+      "eardrum",
+      "tympanic membrane",
+      "ear drum"
+    ],
+    "explanation": "Sound pressure moves this membrane and the attached middle-ear bones.",
+    "status": "draft"
+  },
+  {
+    "id": "H002",
+    "concept": "middle-ear",
+    "pattern": "numerical",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 23,
+    "prompt": "How many small bones form the chain in one human middle ear?",
+    "format": "short",
+    "answer": [
+      "3",
+      "three"
+    ],
+    "explanation": "The chain contains the malleus, incus and stapes.",
+    "status": "draft"
+  },
+  {
+    "id": "H003",
+    "concept": "middle-ear",
+    "pattern": "sequence",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 23,
+    "prompt": "Order the middle-ear bones from the eardrum toward the inner ear.",
+    "format": "order",
+    "answer": [
+      "Malleus",
+      "Incus",
+      "Stapes"
+    ],
+    "explanation": "The malleus receives the vibration first and the stapes delivers it to the inner ear.",
+    "status": "draft"
+  },
+  {
+    "id": "H004",
+    "concept": "middle-ear",
+    "pattern": "clue",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 24,
+    "prompt": "Which ossicle has a footplate that moves against the oval window?",
+    "format": "short",
+    "answer": [
+      "stapes",
+      "stirrup"
+    ],
+    "explanation": "This last bone transfers mechanical energy into the inner ear.",
+    "status": "draft"
+  },
+  {
+    "id": "H005",
+    "concept": "middle-ear",
+    "pattern": "cause-effect",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 23,
+    "prompt": "If the ossicles stop moving freely, what is directly reduced?",
+    "format": "choice",
+    "answer": "Vibration transfer into the inner ear",
+    "explanation": "The bones normally couple eardrum movement to cochlear fluid movement.",
+    "status": "draft",
+    "options": [
+      "Vibration transfer into the inner ear",
+      "The number of auditory neurons",
+      "The frequency of the original sound source"
+    ]
+  },
+  {
+    "id": "H006",
+    "concept": "cochlea",
+    "pattern": "direct",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 23,
+    "prompt": "Which spiral-shaped inner-ear structure is responsible for hearing?",
+    "format": "short",
+    "answer": [
+      "cochlea"
+    ],
+    "explanation": "Its fluid-filled chambers contain the sensory machinery of hearing.",
+    "status": "draft"
+  },
+  {
+    "id": "H007",
+    "concept": "cochlea",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 24,
+    "prompt": "Which sensory cells convert mechanical deflection into electrical changes in the cochlea?",
+    "format": "short",
+    "answer": [
+      "hair cells",
+      "hair cell",
+      "cochlear hair cells"
+    ],
+    "explanation": "Bending their bundles changes the flow of ions.",
+    "status": "draft"
+  },
+  {
+    "id": "H008",
+    "concept": "cochlea",
+    "pattern": "terminology",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 24,
+    "prompt": "Which cochlear membrane vibrates most strongly at different locations for different pitches?",
+    "format": "short",
+    "answer": [
+      "basilar membrane"
+    ],
+    "explanation": "Its mechanical properties vary along the cochlea.",
+    "status": "draft"
+  },
+  {
+    "id": "H009",
+    "concept": "cochlea",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 24,
+    "prompt": "Which sound produces maximal vibration closer to the base of the cochlea?",
+    "format": "choice",
+    "answer": "High whistle",
+    "explanation": "The stiff base responds best to high frequencies.",
+    "status": "draft",
+    "options": [
+      "High whistle",
+      "Low bass note",
+      "Both peak in the same place"
+    ]
+  },
+  {
+    "id": "H010",
+    "concept": "cochlea",
+    "pattern": "cause-effect",
+    "difficulty": 4,
+    "source": "BF",
+    "page": 24,
+    "prompt": "Damage near the cochlear apex would most directly affect which sounds?",
+    "format": "choice",
+    "answer": "Low frequencies",
+    "explanation": "The more flexible apex responds best to low frequencies.",
+    "status": "draft",
+    "options": [
+      "Low frequencies",
+      "High frequencies",
+      "Only sounds from behind"
+    ]
+  },
+  {
+    "id": "H011",
+    "concept": "auditory-pathway",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 24,
+    "prompt": "The auditory cortex receives sound as pressure waves traveling through air. True or false?",
+    "format": "boolean",
+    "answer": false,
+    "explanation": "By this stage, sound information travels as neural activity.",
+    "status": "draft"
+  },
+  {
+    "id": "H012",
+    "concept": "auditory-pathway",
+    "pattern": "sequence",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 24,
+    "prompt": "Arrange these stages of hearing from mechanical input to cortical processing.",
+    "format": "order",
+    "answer": [
+      "Eardrum vibration",
+      "Cochlear hair bundle movement",
+      "Auditory nerve activity",
+      "Auditory cortex response"
+    ],
+    "explanation": "The cochlea converts mechanical movement into signals carried toward the brain.",
+    "status": "draft"
+  },
+  {
+    "id": "H013",
+    "concept": "middle-ear",
+    "pattern": "terminology",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 23,
+    "prompt": "Besides passing vibrations onward, what do the three small middle-ear bones do to sound pressure at the oval window?",
+    "format": "choice",
+    "answer": "Increase it",
+    "explanation": "The eardrum and bone chain concentrate force onto the small oval window.",
+    "status": "draft",
+    "options": [
+      "Keep it constant",
+      "Increase it",
+      "Reduce it to zero"
+    ]
+  },
+  {
+    "id": "H014",
+    "concept": "middle-ear",
+    "pattern": "comparison",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 23,
+    "prompt": "Match each middle-ear bone to the object its name describes.",
+    "format": "match",
+    "answer": {
+      "Malleus": "Hammer",
+      "Incus": "Anvil",
+      "Stapes": "Stirrup"
+    },
+    "explanation": "The names reflect the shapes of these bones.",
+    "status": "draft"
+  },
+  {
+    "id": "H015",
+    "concept": "middle-ear",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 23,
+    "prompt": "Which membrane receives the piston-like movement of the stapes?",
+    "format": "short",
+    "answer": [
+      "oval window",
+      "oval window membrane"
+    ],
+    "explanation": "The moving footplate transmits pressure into cochlear fluid.",
+    "status": "draft"
+  },
+  {
+    "id": "H016",
+    "concept": "middle-ear",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 23,
+    "prompt": "What is the main difference between the media on opposite sides of the oval window?",
+    "format": "choice",
+    "answer": "Air in the middle ear and fluid in the inner ear",
+    "explanation": "Movement of the window creates pressure waves in the fluid.",
+    "status": "draft",
+    "options": [
+      "Air on both sides",
+      "Air in the middle ear and fluid in the inner ear",
+      "Fluid in the middle ear and air in the inner ear"
+    ]
+  },
+  {
+    "id": "H017",
+    "concept": "middle-ear",
+    "pattern": "exception",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 23,
+    "prompt": "Which structure does not belong to the middle-ear bone chain?",
+    "format": "choice",
+    "answer": "Basilar membrane",
+    "explanation": "The basilar membrane is inside the cochlea.",
+    "status": "draft",
+    "options": [
+      "Incus",
+      "Basilar membrane",
+      "Malleus",
+      "Stapes"
+    ]
+  },
+  {
+    "id": "H018",
+    "concept": "cochlea",
+    "pattern": "terminology",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 24,
+    "prompt": "What are the microscopic hair-like projections that bend on cochlear hair cells called?",
+    "format": "short",
+    "answer": [
+      "stereocilia",
+      "stereocilium"
+    ],
+    "explanation": "These projections form a bundle on the sensory cell.",
+    "status": "draft"
+  },
+  {
+    "id": "H019",
+    "concept": "cochlea",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 24,
+    "prompt": "Which overlying membrane interacts with hair bundles as the basilar membrane moves?",
+    "format": "short",
+    "answer": [
+      "tectorial membrane"
+    ],
+    "explanation": "Relative movement between the membranes bends the bundles of outer hair cells.",
+    "status": "draft"
+  },
+  {
+    "id": "H020",
+    "concept": "cochlea",
+    "pattern": "sequence",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 24,
+    "prompt": "Arrange these cochlear events from mechanical movement to the first electrical change in a hair cell.",
+    "format": "order",
+    "answer": [
+      "Bundle bends toward taller projections",
+      "Mechanically gated channels open",
+      "Ions enter the hair cell",
+      "Membrane depolarizes"
+    ],
+    "explanation": "Deflection opens channels, allowing positive charge into the cell.",
+    "status": "draft"
+  },
+  {
+    "id": "H021",
+    "concept": "cochlea",
+    "pattern": "cause-effect",
+    "difficulty": 4,
+    "source": "BF",
+    "page": 24,
+    "prompt": "Hair bundles bend normally but their mechanically gated channels remain shut. Which event is directly impaired?",
+    "format": "choice",
+    "answer": "Conversion of movement into a receptor potential",
+    "explanation": "The channel current links mechanical motion to a change in voltage.",
+    "status": "draft",
+    "options": [
+      "Movement of the ossicles",
+      "Eardrum vibration",
+      "Conversion of movement into a receptor potential"
+    ]
+  },
+  {
+    "id": "H022",
+    "concept": "cochlea",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 24,
+    "prompt": "Adult human cochlear hair cells routinely replace themselves after they die. True or false?",
+    "format": "boolean",
+    "answer": false,
+    "explanation": "Mature mammalian cochlear hair cells have very limited regenerative capacity.",
+    "status": "draft"
+  },
+  {
+    "id": "H023",
+    "concept": "cochlea",
+    "pattern": "cause-effect",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 24,
+    "prompt": "A person has intact ossicles but many lost cochlear hair cells. Which stage is most directly impaired?",
+    "format": "choice",
+    "answer": "Sensory transduction",
+    "explanation": "Hair cells generate electrical responses to vibration inside the cochlea.",
+    "status": "draft",
+    "options": [
+      "Sensory transduction",
+      "Transmission through the ossicle chain",
+      "Sound entering the ear canal"
+    ]
+  },
+  {
+    "id": "H024",
+    "concept": "auditory-pathway",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 24,
+    "prompt": "What nerve carries sound information from cochlear hair cells toward the brainstem?",
+    "format": "short",
+    "answer": [
+      "auditory nerve",
+      "cochlear nerve",
+      "cochlear branch of the vestibulocochlear nerve"
+    ],
+    "explanation": "Auditory nerve fibers convey the output of the inner ear.",
+    "status": "draft"
+  },
+  {
+    "id": "H025",
+    "concept": "auditory-pathway",
+    "pattern": "sequence",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 24,
+    "prompt": "Put these major auditory stations in order after the cochlea.",
+    "format": "order",
+    "answer": [
+      "Auditory nerve",
+      "Brainstem",
+      "Thalamus",
+      "Primary auditory cortex"
+    ],
+    "explanation": "Ascending sound signals pass through several relays before reaching cortex.",
+    "status": "draft"
+  },
+  {
+    "id": "H026",
+    "concept": "auditory-pathway",
+    "pattern": "cause-effect",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 24,
+    "prompt": "Why does comparing signals from both ears help a listener find a ringing phone?",
+    "format": "choice",
+    "answer": "A sound can reach the ears at different times and levels",
+    "explanation": "The brain uses these differences to estimate direction.",
+    "status": "draft",
+    "options": [
+      "A sound can reach the ears at different times and levels",
+      "Each ear hears only one frequency",
+      "The eardrums generate identical nerve impulses"
+    ]
+  },
+  {
+    "id": "H027",
+    "concept": "auditory-pathway",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 24,
+    "prompt": "The orderly frequency map of the cochlea is completely lost by the time signals reach primary auditory cortex. True or false?",
+    "format": "boolean",
+    "answer": false,
+    "explanation": "The organization by preferred frequency persists at cortical levels.",
+    "status": "draft"
+  },
+  {
+    "id": "H028",
+    "concept": "auditory-pathway",
+    "pattern": "comparison",
+    "difficulty": 4,
+    "source": "BF",
+    "page": 24,
+    "prompt": "Two tones have the same pitch and duration, but one is louder. Which physical property differs?",
+    "format": "choice",
+    "answer": "Sound intensity",
+    "explanation": "Auditory neurons can respond to differences in intensity even when frequency stays the same.",
+    "status": "draft",
+    "options": [
+      "Sound intensity",
+      "Frequency",
+      "Duration"
+    ]
+  },
+  {
+    "id": "H029",
+    "concept": "auditory-pathway",
+    "pattern": "comparison",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 23,
+    "prompt": "A violin note changes from low to high without getting louder. Which property increases?",
+    "format": "choice",
+    "answer": "Frequency",
+    "explanation": "Higher rates of vibration generally produce a higher pitch.",
+    "status": "draft",
+    "options": [
+      "Distance to the listener",
+      "Duration",
+      "Frequency"
+    ]
+  },
+  {
+    "id": "H030",
+    "concept": "auditory-pathway",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 24,
+    "prompt": "Which task depends especially on combining information across many notes in higher auditory areas?",
+    "format": "choice",
+    "answer": "Recognizing a melody",
+    "explanation": "A melody depends on patterns across sounds over time.",
+    "status": "draft",
+    "options": [
+      "Recognizing a melody",
+      "Opening channels in stereocilia",
+      "Moving the eardrum"
+    ]
+  }
+]

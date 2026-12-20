@@ -1,14 +1,132 @@
 {
   "topics": {
-    "neuroanatomy": {"title":"Neuroanatomy","target":100,"concepts":["hemispheres","lobes","cerebellum","amygdala","nervous-system"]},
-    "neurons-glia": {"title":"Neurons and Glia","target":75,"concepts":["neuron-structure","myelin","glial-cells"]},
-    "neural-communication": {"title":"Neural Communication","target":75,"concepts":["action-potential","synapse","reuptake","transmitters"]}
+    "neuroanatomy": {
+      "title": "Neuroanatomy",
+      "target": 100,
+      "concepts": [
+        "hemispheres",
+        "lobes",
+        "cerebellum",
+        "amygdala",
+        "nervous-system",
+        "deep-structures",
+        "brainstem"
+      ],
+      "art": "brain"
+    },
+    "neurons-glia": {
+      "title": "Neurons and Glia",
+      "target": 75,
+      "concepts": [
+        "neuron-structure",
+        "myelin",
+        "glial-cells",
+        "cell-transport"
+      ],
+      "art": "neuron"
+    },
+    "neural-communication": {
+      "title": "Neural Communication",
+      "target": 75,
+      "concepts": [
+        "action-potential",
+        "synapse",
+        "reuptake",
+        "transmitters"
+      ],
+      "art": "synapse"
+    },
+    "vision": {
+      "title": "Vision",
+      "concepts": [
+        "eye-optics",
+        "photoreceptors",
+        "visual-pathways"
+      ],
+      "target": 30,
+      "art": "eye"
+    },
+    "hearing": {
+      "title": "Hearing",
+      "concepts": [
+        "middle-ear",
+        "cochlea",
+        "auditory-pathway"
+      ],
+      "target": 30,
+      "art": "ear"
+    },
+    "touch-pain": {
+      "title": "Touch and Pain",
+      "concepts": [
+        "touch",
+        "pain-pathways"
+      ],
+      "target": 30,
+      "art": "touch"
+    },
+    "movement": {
+      "title": "Movement",
+      "concepts": [
+        "muscle-control",
+        "reflexes",
+        "movement-circuits"
+      ],
+      "target": 30,
+      "art": "muscle"
+    },
+    "memory": {
+      "title": "Learning and Memory",
+      "concepts": [
+        "memory-systems",
+        "learning",
+        "plasticity"
+      ],
+      "target": 30,
+      "art": "memory"
+    },
+    "sleep": {
+      "title": "Sleep and Rhythms",
+      "concepts": [
+        "sleep-stages",
+        "body-clock",
+        "arousal"
+      ],
+      "target": 30,
+      "art": "sleep"
+    }
   },
-  "formats": {"short":90,"choice":65,"image":45,"boolean":20,"match":15,"order":15},
-  "patterns": ["direct","terminology","numerical","abbreviation","reverse","clue","etymology","comparison","exception","cause-effect","visual","sequence"],
+  "formats": {
+    "short": 90,
+    "choice": 65,
+    "image": 45,
+    "boolean": 20,
+    "match": 15,
+    "order": 15
+  },
+  "patterns": [
+    "direct",
+    "terminology",
+    "numerical",
+    "abbreviation",
+    "reverse",
+    "clue",
+    "etymology",
+    "comparison",
+    "exception",
+    "cause-effect",
+    "visual",
+    "sequence"
+  ],
   "sources": {
-    "BF":{"title":"Brain Facts (2018)","pages":140},
-    "NS":{"title":"Neuroscience: Science of the Brain (2003)","pages":60}
+    "BF": {
+      "title": "Brain Facts (2018)",
+      "pages": 140
+    },
+    "NS": {
+      "title": "Neuroscience: Science of the Brain (2003)",
+      "pages": 60
+    }
   },
   "images": {
     "brain-lateral": "images/brain-lateral.svg",

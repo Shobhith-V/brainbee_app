@@ -1,0 +1,506 @@
+[
+  {
+    "id": "P001",
+    "concept": "touch",
+    "pattern": "direct",
+    "difficulty": 1,
+    "source": "NS",
+    "page": 13,
+    "prompt": "Which body surface contains receptors for light touch, pressure and temperature?",
+    "format": "short",
+    "answer": [
+      "skin"
+    ],
+    "explanation": "The skin houses several kinds of sensory nerve endings.",
+    "status": "draft"
+  },
+  {
+    "id": "P002",
+    "concept": "touch",
+    "pattern": "comparison",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 26,
+    "prompt": "Where can most people distinguish two closely spaced points more easily?",
+    "format": "choice",
+    "answer": "Fingertip",
+    "explanation": "The fingertip has many closely spaced sensory receptors.",
+    "status": "draft",
+    "options": [
+      "Fingertip",
+      "Upper back",
+      "Upper arm"
+    ]
+  },
+  {
+    "id": "P003",
+    "concept": "touch",
+    "pattern": "terminology",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 14,
+    "prompt": "What name is given to the distorted little human figure representing a cortical body map?",
+    "format": "short",
+    "answer": [
+      "homunculus",
+      "sensory homunculus",
+      "somatosensory homunculus",
+      "cortical homunculus"
+    ],
+    "explanation": "Its proportions reflect the cortex devoted to each body region.",
+    "status": "draft"
+  },
+  {
+    "id": "P004",
+    "concept": "touch",
+    "pattern": "cause-effect",
+    "difficulty": 3,
+    "source": "NS",
+    "page": 14,
+    "prompt": "Why are the hands enlarged on a sensory body map?",
+    "format": "choice",
+    "answer": "They occupy a large sensory cortical area",
+    "explanation": "Detailed touch processing requires extensive cortical representation.",
+    "status": "draft",
+    "options": [
+      "They occupy a large sensory cortical area",
+      "Their bones are unusually heavy",
+      "They have the longest sensory nerves"
+    ]
+  },
+  {
+    "id": "P005",
+    "concept": "touch",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 13,
+    "prompt": "All skin receptors respond equally to every kind of stimulus. True or false?",
+    "format": "boolean",
+    "answer": false,
+    "explanation": "Different receptors specialize in signals such as touch or temperature.",
+    "status": "draft"
+  },
+  {
+    "id": "P006",
+    "concept": "pain-pathways",
+    "pattern": "terminology",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 26,
+    "prompt": "Which sensory receptors detect potentially damaging stimuli?",
+    "format": "short",
+    "answer": [
+      "nociceptors",
+      "nociceptor",
+      "pain receptors"
+    ],
+    "explanation": "Nociceptors can respond to damaging heat, pressure or chemicals.",
+    "status": "draft"
+  },
+  {
+    "id": "P007",
+    "concept": "pain-pathways",
+    "pattern": "clue",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 26,
+    "prompt": "Which compound in chili peppers activates heat-sensitive receptors and causes a burning sensation?",
+    "format": "short",
+    "answer": [
+      "capsaicin"
+    ],
+    "explanation": "Capsaicin activates receptors that also respond to noxious heat.",
+    "status": "draft"
+  },
+  {
+    "id": "P008",
+    "concept": "pain-pathways",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 27,
+    "prompt": "Which fibers typically carry the earlier, sharp component of pain?",
+    "format": "choice",
+    "answer": "A-delta fibers",
+    "explanation": "Thin myelin helps A-delta fibers conduct faster than unmyelinated C fibers.",
+    "status": "draft",
+    "options": [
+      "A-delta fibers",
+      "C fibers",
+      "Motor axons"
+    ]
+  },
+  {
+    "id": "P009",
+    "concept": "pain-pathways",
+    "pattern": "cause-effect",
+    "difficulty": 3,
+    "source": "NS",
+    "page": 14,
+    "prompt": "Why can a sharp pinprick be followed by a later dull ache?",
+    "format": "choice",
+    "answer": "Signals travel along fibers of different speeds",
+    "explanation": "Separate populations of sensory fibers deliver signals at different times.",
+    "status": "draft",
+    "options": [
+      "Signals travel along fibers of different speeds",
+      "The skin has no sensory nerves",
+      "All signals wait for muscle contraction"
+    ]
+  },
+  {
+    "id": "P010",
+    "concept": "pain-pathways",
+    "pattern": "comparison",
+    "difficulty": 4,
+    "source": "BF",
+    "page": 27,
+    "prompt": "Match each fiber type with its typical pain signal.",
+    "format": "match",
+    "answer": {
+      "A-delta fibers": "Early sharp pain",
+      "C fibers": "Later burning pain"
+    },
+    "explanation": "Myelination contributes to the speed difference.",
+    "status": "draft"
+  },
+  {
+    "id": "P011",
+    "concept": "pain-pathways",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 15,
+    "prompt": "What family of natural opioid peptides has a name derived from endogenous morphine?",
+    "format": "short",
+    "answer": [
+      "endorphins",
+      "endorphin"
+    ],
+    "explanation": "Endorphins bind opioid receptors and can reduce pain signaling.",
+    "status": "draft"
+  },
+  {
+    "id": "P012",
+    "concept": "pain-pathways",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 27,
+    "prompt": "Signals from the brain can change pain transmission in the spinal cord. True or false?",
+    "format": "boolean",
+    "answer": true,
+    "explanation": "Descending pathways can adjust incoming sensory activity.",
+    "status": "draft"
+  },
+  {
+    "id": "P013",
+    "concept": "touch",
+    "pattern": "terminology",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 13,
+    "prompt": "What is the name for the patch of skin where stimulation changes the firing of a particular sensory neuron?",
+    "format": "short",
+    "answer": [
+      "receptive field",
+      "receptive area"
+    ],
+    "explanation": "Each sensory neuron responds to stimulation within a particular region.",
+    "status": "draft"
+  },
+  {
+    "id": "P014",
+    "concept": "touch",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "NS",
+    "page": 13,
+    "prompt": "Which receptors have larger receptive fields, Pacinian or Meissner corpuscles?",
+    "format": "short",
+    "answer": [
+      "Pacinian corpuscles",
+      "Pacinian",
+      "Pacinian corpuscle"
+    ],
+    "explanation": "Pacinian receptors respond over a broader skin area.",
+    "status": "draft"
+  },
+  {
+    "id": "P015",
+    "concept": "touch",
+    "pattern": "clue",
+    "difficulty": 3,
+    "source": "NS",
+    "page": 13,
+    "prompt": "Which disc-shaped touch receptors respond well to a sustained indentation?",
+    "format": "short",
+    "answer": [
+      "Merkel discs",
+      "Merkel disks",
+      "Merkel disc",
+      "Merkel disk",
+      "Merkel cells",
+      "Merkel"
+    ],
+    "explanation": "Merkel endings continue to signal steady pressure.",
+    "status": "draft"
+  },
+  {
+    "id": "P016",
+    "concept": "touch",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "NS",
+    "page": 13,
+    "prompt": "Match these skin receptors to a stimulus they respond to well.",
+    "format": "match",
+    "answer": {
+      "Pacinian corpuscles": "Rapid vibration",
+      "Merkel discs": "Sustained pressure",
+      "Ruffini endings": "Slow skin stretch"
+    },
+    "explanation": "Touch combines signals from multiple receptor types.",
+    "status": "draft"
+  },
+  {
+    "id": "P017",
+    "concept": "touch",
+    "pattern": "cause-effect",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 26,
+    "prompt": "Why can a tiny movement of a hair on the arm be felt before anything presses into the skin?",
+    "format": "choice",
+    "answer": "Nerve endings surround the hair follicle",
+    "explanation": "Bending a hair deforms sensory endings around its base.",
+    "status": "draft",
+    "options": [
+      "Nerve endings surround the hair follicle",
+      "The hair shaft contains a spinal neuron",
+      "Signals leave the hair through blood vessels"
+    ]
+  },
+  {
+    "id": "P018",
+    "concept": "touch",
+    "pattern": "cause-effect",
+    "difficulty": 3,
+    "source": "NS",
+    "page": 13,
+    "prompt": "Which change would help a person distinguish two closely spaced touches in the same area?",
+    "format": "choice",
+    "answer": "Smaller receptive fields with dense innervation",
+    "explanation": "Fine sampling makes it more likely that two points activate distinct populations.",
+    "status": "draft",
+    "options": [
+      "Removing sensory input from one point",
+      "Fewer receptors with wider fields",
+      "Smaller receptive fields with dense innervation"
+    ]
+  },
+  {
+    "id": "P019",
+    "concept": "touch",
+    "pattern": "cause-effect",
+    "difficulty": 3,
+    "source": "NS",
+    "page": 14,
+    "prompt": "What change has been observed in the sensory map of the finger used intensively for reading Braille?",
+    "format": "choice",
+    "answer": "Its cortical representation expands",
+    "explanation": "Repeated use can reshape cortical maps.",
+    "status": "draft",
+    "options": [
+      "Its peripheral nerves disappear",
+      "Its cortical representation expands",
+      "Its representation moves to the brainstem"
+    ]
+  },
+  {
+    "id": "P020",
+    "concept": "touch",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 26,
+    "prompt": "Which cortical area contains a map of touch sensations across the body?",
+    "format": "short",
+    "answer": [
+      "somatosensory cortex",
+      "primary somatosensory cortex",
+      "somatosensory area",
+      "S1"
+    ],
+    "explanation": "Nearby body regions often have neighboring cortical representations.",
+    "status": "draft"
+  },
+  {
+    "id": "P021",
+    "concept": "touch",
+    "pattern": "direct",
+    "difficulty": 4,
+    "source": "NS",
+    "page": 14,
+    "prompt": "The cortical map of the skin is fixed permanently at birth. True or false?",
+    "format": "boolean",
+    "answer": false,
+    "explanation": "Experience can alter the representation of a practiced body region.",
+    "status": "draft"
+  },
+  {
+    "id": "P022",
+    "concept": "pain-pathways",
+    "pattern": "terminology",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 15,
+    "prompt": "What is an exaggerated pain response to a stimulus that normally causes pain called?",
+    "format": "short",
+    "answer": [
+      "hyperalgesia"
+    ],
+    "explanation": "A painful stimulus feels more intense than usual.",
+    "status": "draft"
+  },
+  {
+    "id": "P023",
+    "concept": "pain-pathways",
+    "pattern": "cause-effect",
+    "difficulty": 3,
+    "source": "NS",
+    "page": 15,
+    "prompt": "If the threshold for pain falls after an injury, what happens to the stimulus intensity needed to evoke pain?",
+    "format": "choice",
+    "answer": "It falls",
+    "explanation": "A lower threshold means less stimulation is needed.",
+    "status": "draft",
+    "options": [
+      "It falls",
+      "It must stay unchanged",
+      "It rises"
+    ]
+  },
+  {
+    "id": "P024",
+    "concept": "pain-pathways",
+    "pattern": "direct",
+    "difficulty": 4,
+    "source": "NS",
+    "page": 15,
+    "prompt": "In the PET experiment on pain described in Neuroscience, which cortical region tracked unpleasantness?",
+    "format": "short",
+    "answer": [
+      "anterior cingulate cortex",
+      "anterior cingulate",
+      "ACC"
+    ],
+    "explanation": "The affective component was linked to anterior cingulate activity.",
+    "status": "draft"
+  },
+  {
+    "id": "P025",
+    "concept": "pain-pathways",
+    "pattern": "comparison",
+    "difficulty": 4,
+    "source": "NS",
+    "page": 15,
+    "prompt": "Changing the unpleasantness of a painful stimulus without changing its perceived intensity supports which conclusion?",
+    "format": "choice",
+    "answer": "Pain has distinguishable emotional and sensory components",
+    "explanation": "The two aspects of the experience can vary independently.",
+    "status": "draft",
+    "options": [
+      "Pain has distinguishable emotional and sensory components",
+      "Pain is processed only in the skin",
+      "Pain intensity and unpleasantness are identical"
+    ]
+  },
+  {
+    "id": "P026",
+    "concept": "pain-pathways",
+    "pattern": "sequence",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 27,
+    "prompt": "Order these stations along an ascending pain pathway from the hand.",
+    "format": "order",
+    "answer": [
+      "Spinal cord",
+      "Brainstem",
+      "Thalamus",
+      "Cortical areas"
+    ],
+    "explanation": "Ascending pathways distribute signals to several cortical regions.",
+    "status": "draft"
+  },
+  {
+    "id": "P027",
+    "concept": "pain-pathways",
+    "pattern": "cause-effect",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 27,
+    "prompt": "Why can the source of a slow, aching pain be difficult to pinpoint?",
+    "format": "choice",
+    "answer": "Some slow fibers collect signals over broad areas",
+    "explanation": "Broader sampling limits spatial precision.",
+    "status": "draft",
+    "options": [
+      "Some slow fibers collect signals over broad areas",
+      "Pain never reaches cortex",
+      "Slow fibers carry no location information at all"
+    ]
+  },
+  {
+    "id": "P028",
+    "concept": "pain-pathways",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 14,
+    "prompt": "Which of the two main pain fiber classes lacks a myelin sheath?",
+    "format": "short",
+    "answer": [
+      "C fibers",
+      "C fibres",
+      "C fiber",
+      "C fibre",
+      "C"
+    ],
+    "explanation": "The other major class, A-delta, has thin myelin.",
+    "status": "draft"
+  },
+  {
+    "id": "P029",
+    "concept": "pain-pathways",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 27,
+    "prompt": "Only one cortical center is responsible for the entire experience of pain. True or false?",
+    "format": "boolean",
+    "answer": false,
+    "explanation": "Multiple regions contribute to the sensory and emotional aspects.",
+    "status": "draft"
+  },
+  {
+    "id": "P030",
+    "concept": "pain-pathways",
+    "pattern": "exception",
+    "difficulty": 3,
+    "source": "NS",
+    "page": 14,
+    "prompt": "Which stimulus is least likely to activate a nociceptor in normal, uninjured skin?",
+    "format": "choice",
+    "answer": "Gentle brushing",
+    "explanation": "Low-force brushing mainly recruits touch receptors.",
+    "status": "draft",
+    "options": [
+      "Potentially damaging heat",
+      "Gentle brushing",
+      "Strong pinching"
+    ]
+  }
+]

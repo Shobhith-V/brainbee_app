@@ -1,0 +1,503 @@
+[
+  {
+    "id": "R001",
+    "concept": "sleep-stages",
+    "pattern": "abbreviation",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 62,
+    "prompt": "What does REM stand for in sleep research?",
+    "format": "short",
+    "answer": [
+      "rapid eye movement",
+      "rapid eye movements"
+    ],
+    "explanation": "This stage is named for quick movements of the eyes.",
+    "status": "draft"
+  },
+  {
+    "id": "R002",
+    "concept": "sleep-stages",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 62,
+    "prompt": "Which recording tracks electrical activity from electrodes on the scalp during sleep?",
+    "format": "short",
+    "answer": [
+      "EEG",
+      "electroencephalogram",
+      "electroencephalography"
+    ],
+    "explanation": "EEG patterns help researchers distinguish sleep stages.",
+    "status": "draft"
+  },
+  {
+    "id": "R003",
+    "concept": "sleep-stages",
+    "pattern": "terminology",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 62,
+    "prompt": "What is the marked loss of skeletal muscle tone during REM sleep called?",
+    "format": "short",
+    "answer": [
+      "atonia",
+      "muscle atonia",
+      "REM atonia"
+    ],
+    "explanation": "Most skeletal muscles are strongly inhibited during REM.",
+    "status": "draft"
+  },
+  {
+    "id": "R004",
+    "concept": "sleep-stages",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 62,
+    "prompt": "Which EEG pattern is characteristic of deep non-REM sleep?",
+    "format": "choice",
+    "answer": "Slow high-amplitude waves",
+    "explanation": "Synchronized cortical activity produces large slow waves.",
+    "status": "draft",
+    "options": [
+      "Slow high-amplitude waves",
+      "Continuous rapid low-amplitude activity",
+      "A completely flat tracing"
+    ]
+  },
+  {
+    "id": "R005",
+    "concept": "sleep-stages",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 41,
+    "prompt": "The brain becomes electrically silent during normal sleep. True or false?",
+    "format": "boolean",
+    "answer": false,
+    "explanation": "Electrical activity changes across stages and continues throughout sleep.",
+    "status": "draft"
+  },
+  {
+    "id": "R006",
+    "concept": "sleep-stages",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 62,
+    "prompt": "Match the sleep feature to its characteristic stage.",
+    "format": "match",
+    "answer": {
+      "Rapid eye movements": "REM sleep",
+      "Large slow waves": "Deep non-REM sleep"
+    },
+    "explanation": "The eyes, muscles and cortex show different patterns across stages.",
+    "status": "draft"
+  },
+  {
+    "id": "R007",
+    "concept": "body-clock",
+    "pattern": "numerical",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 63,
+    "prompt": "Approximately how many hours are in one circadian cycle?",
+    "format": "short",
+    "answer": [
+      "24",
+      "24 hours",
+      "twenty-four",
+      "twenty four"
+    ],
+    "explanation": "Circadian rhythms run on a roughly daily schedule.",
+    "status": "draft"
+  },
+  {
+    "id": "R008",
+    "concept": "body-clock",
+    "pattern": "abbreviation",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 63,
+    "prompt": "What does SCN stand for in the brain’s timing system?",
+    "format": "short",
+    "answer": [
+      "suprachiasmatic nucleus"
+    ],
+    "explanation": "This hypothalamic nucleus coordinates daily rhythms.",
+    "status": "draft"
+  },
+  {
+    "id": "R009",
+    "concept": "body-clock",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 41,
+    "prompt": "Which brain region contains the SCN?",
+    "format": "short",
+    "answer": [
+      "hypothalamus"
+    ],
+    "explanation": "This region links timing signals with physiological regulation.",
+    "status": "draft"
+  },
+  {
+    "id": "R010",
+    "concept": "body-clock",
+    "pattern": "cause-effect",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 63,
+    "prompt": "Which environmental cue normally synchronizes the human body clock most strongly?",
+    "format": "choice",
+    "answer": "Light and darkness",
+    "explanation": "Light information reaches the clock from the retina.",
+    "status": "draft",
+    "options": [
+      "Light and darkness",
+      "Sound volume",
+      "Air pressure"
+    ]
+  },
+  {
+    "id": "R011",
+    "concept": "body-clock",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 64,
+    "prompt": "Which molecule accumulates during prolonged wakefulness and contributes to sleep pressure?",
+    "format": "short",
+    "answer": [
+      "adenosine"
+    ],
+    "explanation": "Adenosine signaling promotes the drive to sleep.",
+    "status": "draft"
+  },
+  {
+    "id": "R012",
+    "concept": "body-clock",
+    "pattern": "cause-effect",
+    "difficulty": 4,
+    "source": "BF",
+    "page": 64,
+    "prompt": "How does caffeine temporarily reduce the effects of sleep pressure?",
+    "format": "choice",
+    "answer": "It blocks adenosine receptors",
+    "explanation": "Blocking these receptors reduces the effect of existing adenosine.",
+    "status": "draft",
+    "options": [
+      "It blocks adenosine receptors",
+      "It eliminates the need for sleep",
+      "It switches off the retina"
+    ]
+  },
+  {
+    "id": "R013",
+    "concept": "sleep-stages",
+    "pattern": "abbreviation",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 62,
+    "prompt": "What does SWS stand for in a sleep recording?",
+    "format": "short",
+    "answer": [
+      "slow-wave sleep",
+      "slow wave sleep"
+    ],
+    "explanation": "This sleep state is named for prominent slow EEG waves.",
+    "status": "draft"
+  },
+  {
+    "id": "R014",
+    "concept": "sleep-stages",
+    "pattern": "numerical",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 62,
+    "prompt": "Which duration is closest to a typical adult sleep cycle described in Brain Facts?",
+    "format": "choice",
+    "answer": "90 minutes",
+    "explanation": "The approximate cycle repeats several times during a night and varies in duration.",
+    "status": "draft",
+    "options": [
+      "8 hours",
+      "10 minutes",
+      "90 minutes"
+    ]
+  },
+  {
+    "id": "R015",
+    "concept": "sleep-stages",
+    "pattern": "comparison",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 62,
+    "prompt": "Which stage often combines a waking-like EEG with very little skeletal muscle tone?",
+    "format": "choice",
+    "answer": "REM sleep",
+    "explanation": "REM combines an active brain with marked inhibition of many muscles.",
+    "status": "draft",
+    "options": [
+      "Alert wakefulness",
+      "REM sleep",
+      "Deep slow-wave sleep"
+    ]
+  },
+  {
+    "id": "R016",
+    "concept": "sleep-stages",
+    "pattern": "cause-effect",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 62,
+    "prompt": "After an unusually long time awake, what commonly happens to slow-wave activity early in recovery sleep?",
+    "format": "choice",
+    "answer": "It increases",
+    "explanation": "The pressure for sleep builds with time awake.",
+    "status": "draft",
+    "options": [
+      "It disappears",
+      "It changes into voluntary movement",
+      "It increases"
+    ]
+  },
+  {
+    "id": "R017",
+    "concept": "sleep-stages",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 62,
+    "prompt": "In a normal night, slow waves generally become more frequent the longer a person sleeps. True or false?",
+    "format": "boolean",
+    "answer": false,
+    "explanation": "Slow-wave activity tends to decline as sleep pressure dissipates.",
+    "status": "draft"
+  },
+  {
+    "id": "R018",
+    "concept": "sleep-stages",
+    "pattern": "cause-effect",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 62,
+    "prompt": "How can the EEG show large slow waves when many cortical neurons alternate between active and quiet periods?",
+    "format": "choice",
+    "answer": "Many cells change activity together",
+    "explanation": "Synchronized changes add together in the recorded signal.",
+    "status": "draft",
+    "options": [
+      "The electrodes measure only eye movement",
+      "Every neuron fires at an unrelated time",
+      "Many cells change activity together"
+    ]
+  },
+  {
+    "id": "R019",
+    "concept": "sleep-stages",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 62,
+    "prompt": "A person awakened during REM is often able to describe a vivid dream. True or false?",
+    "format": "boolean",
+    "answer": true,
+    "explanation": "Vivid dream reports are common after REM awakenings, although dreaming also occurs outside REM.",
+    "status": "draft"
+  },
+  {
+    "id": "R020",
+    "concept": "body-clock",
+    "pattern": "clue",
+    "difficulty": 1,
+    "source": "NS",
+    "page": 41,
+    "prompt": "Which term for a biological rhythm comes from Latin roots meaning approximately a day?",
+    "format": "short",
+    "answer": [
+      "circadian",
+      "circadian rhythm"
+    ],
+    "explanation": "The roots circa and dies refer to a period close to one day.",
+    "status": "draft"
+  },
+  {
+    "id": "R021",
+    "concept": "body-clock",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 63,
+    "prompt": "Which sensory tissue sends information about environmental light directly to the SCN?",
+    "format": "short",
+    "answer": [
+      "retina",
+      "the retina",
+      "retinal ganglion cells"
+    ],
+    "explanation": "Specialized retinal ganglion cells help align the clock with external light.",
+    "status": "draft"
+  },
+  {
+    "id": "R022",
+    "concept": "body-clock",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 63,
+    "prompt": "Match each sleep regulator to its main cue.",
+    "format": "match",
+    "answer": {
+      "Circadian timing": "Light-dark cycle",
+      "Homeostatic sleep pressure": "Time spent awake"
+    },
+    "explanation": "The body clock and the accumulated need for sleep interact.",
+    "status": "draft"
+  },
+  {
+    "id": "R023",
+    "concept": "body-clock",
+    "pattern": "cause-effect",
+    "difficulty": 4,
+    "source": "NS",
+    "page": 42,
+    "prompt": "In the fruit fly clock model, PER and TIM proteins accumulate and suppress their own production. What kind of control is this?",
+    "format": "choice",
+    "answer": "Negative feedback",
+    "explanation": "Accumulating products reduce the process that made them.",
+    "status": "draft",
+    "options": [
+      "Negative feedback",
+      "Unregulated synthesis",
+      "Positive feedback"
+    ]
+  },
+  {
+    "id": "R024",
+    "concept": "body-clock",
+    "pattern": "cause-effect",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 64,
+    "prompt": "What normally happens to adenosine levels as sleep continues?",
+    "format": "choice",
+    "answer": "They decline",
+    "explanation": "Sleep reduces the accumulated chemical drive to sleep.",
+    "status": "draft",
+    "options": [
+      "They decline",
+      "They rise indefinitely",
+      "They are converted into caffeine"
+    ]
+  },
+  {
+    "id": "R025",
+    "concept": "arousal",
+    "pattern": "abbreviation",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 63,
+    "prompt": "The VLPO nucleus promotes sleep. What does VLPO stand for?",
+    "format": "short",
+    "answer": [
+      "ventrolateral preoptic",
+      "ventrolateral preoptic nucleus",
+      "ventrolateral preoptic area"
+    ],
+    "explanation": "These hypothalamic neurons inhibit arousal systems.",
+    "status": "draft"
+  },
+  {
+    "id": "R026",
+    "concept": "arousal",
+    "pattern": "comparison",
+    "difficulty": 4,
+    "source": "BF",
+    "page": 63,
+    "prompt": "Which pair of inhibitory signals is released by sleep-promoting VLPO neurons?",
+    "format": "choice",
+    "answer": "GABA and galanin",
+    "explanation": "GABA and galanin help suppress wake-promoting circuits.",
+    "status": "draft",
+    "options": [
+      "Glutamate and orexin",
+      "Dopamine and acetylcholine",
+      "GABA and galanin"
+    ]
+  },
+  {
+    "id": "R027",
+    "concept": "arousal",
+    "pattern": "clue",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 63,
+    "prompt": "Which hypothalamic neuropeptide system helps stabilize wakefulness and prevent sudden transitions into sleep?",
+    "format": "short",
+    "answer": [
+      "orexin",
+      "orexins",
+      "hypocretin",
+      "hypocretins",
+      "orexin system"
+    ],
+    "explanation": "Orexin-producing neurons excite other arousal systems.",
+    "status": "draft"
+  },
+  {
+    "id": "R028",
+    "concept": "arousal",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 65,
+    "prompt": "Loss of hypothalamic orexin neurons is most characteristic of which sleep disorder with cataplexy?",
+    "format": "short",
+    "answer": [
+      "narcolepsy",
+      "narcolepsy type 1",
+      "type 1 narcolepsy",
+      "narcolepsy with cataplexy"
+    ],
+    "explanation": "Orexin loss is strongly associated with the form of narcolepsy that includes cataplexy.",
+    "status": "draft"
+  },
+  {
+    "id": "R029",
+    "concept": "arousal",
+    "pattern": "terminology",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 65,
+    "prompt": "What is the term for a sudden loss of muscle tone during wakefulness that can be triggered by laughter?",
+    "format": "short",
+    "answer": [
+      "cataplexy"
+    ],
+    "explanation": "An emotional trigger can briefly bring REM-like muscle inhibition into wakefulness.",
+    "status": "draft"
+  },
+  {
+    "id": "R030",
+    "concept": "arousal",
+    "pattern": "clue",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 64,
+    "prompt": "What sleep disorder involves repeated partial or complete collapse of the upper airway during sleep?",
+    "format": "short",
+    "answer": [
+      "obstructive sleep apnea",
+      "obstructive sleep apnoea",
+      "OSA",
+      "sleep apnea",
+      "sleep apnoea"
+    ],
+    "explanation": "Airway obstruction can repeatedly disrupt breathing and fragment sleep.",
+    "status": "draft"
+  }
+]

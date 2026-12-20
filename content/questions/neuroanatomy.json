@@ -155,5 +155,334 @@
     },
     "explanation": "These lobes contain primary visual, auditory and motor cortices respectively.",
     "status": "draft"
+  },
+  {
+    "id": "A011",
+    "concept": "lobes",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 13,
+    "prompt": "Which lobe contains the primary somatosensory cortex?",
+    "format": "short",
+    "answer": [
+      "parietal",
+      "parietal lobe"
+    ],
+    "explanation": "The strip just behind the central sulcus processes body sensations.",
+    "status": "draft"
+  },
+  {
+    "id": "A012",
+    "concept": "lobes",
+    "pattern": "comparison",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 13,
+    "prompt": "Which lobe contains the primary auditory cortex?",
+    "format": "choice",
+    "answer": "Temporal",
+    "explanation": "Auditory cortex lies in the upper temporal lobe.",
+    "status": "draft",
+    "options": [
+      "Temporal",
+      "Frontal",
+      "Occipital",
+      "Parietal"
+    ]
+  },
+  {
+    "id": "A013",
+    "concept": "lobes",
+    "pattern": "cause-effect",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 13,
+    "prompt": "A small injury damages the primary motor cortex. Which lobe contains the injury?",
+    "format": "short",
+    "answer": [
+      "frontal",
+      "frontal lobe"
+    ],
+    "explanation": "The motor strip lies just in front of the central sulcus.",
+    "status": "draft"
+  },
+  {
+    "id": "A014",
+    "concept": "deep-structures",
+    "pattern": "clue",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 13,
+    "prompt": "Which major relay sends most kinds of sensory information to the cortex?",
+    "format": "short",
+    "answer": [
+      "thalamus"
+    ],
+    "explanation": "Most sensory pathways pass through this relay before reaching cortex.",
+    "status": "draft"
+  },
+  {
+    "id": "A015",
+    "concept": "deep-structures",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 15,
+    "prompt": "Which structure below the thalamus helps regulate hunger and body temperature?",
+    "format": "short",
+    "answer": [
+      "hypothalamus"
+    ],
+    "explanation": "The hypothalamus coordinates responses that maintain internal balance.",
+    "status": "draft"
+  },
+  {
+    "id": "A016",
+    "concept": "deep-structures",
+    "pattern": "exception",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 15,
+    "prompt": "Which structure is outside the brainstem?",
+    "format": "choice",
+    "answer": "Hippocampus",
+    "explanation": "The hippocampus lies in the medial temporal lobe.",
+    "status": "draft",
+    "options": [
+      "Hippocampus",
+      "Pons",
+      "Medulla",
+      "Midbrain"
+    ]
+  },
+  {
+    "id": "A017",
+    "concept": "hemispheres",
+    "pattern": "direct",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 12,
+    "prompt": "Which major part of the brain consists of two large cerebral hemispheres?",
+    "format": "short",
+    "answer": [
+      "cerebrum"
+    ],
+    "explanation": "The cerebral hemispheres form the bulk of the human brain.",
+    "status": "draft"
+  },
+  {
+    "id": "A018",
+    "concept": "hemispheres",
+    "pattern": "terminology",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 12,
+    "prompt": "What is the outer layer of gray matter covering the cerebrum called?",
+    "format": "short",
+    "answer": [
+      "cerebral cortex",
+      "cortex"
+    ],
+    "explanation": "The cortex forms a thin sheet over each hemisphere.",
+    "status": "draft"
+  },
+  {
+    "id": "A019",
+    "concept": "hemispheres",
+    "pattern": "cause-effect",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 12,
+    "prompt": "How does folding benefit the cerebral cortex inside a fixed skull volume?",
+    "format": "choice",
+    "answer": "It fits more cortical surface inside",
+    "explanation": "Folding packs a larger sheet of neural tissue into limited space.",
+    "status": "draft",
+    "options": [
+      "It prevents communication between lobes",
+      "It fits more cortical surface inside",
+      "It increases the skull’s diameter"
+    ]
+  },
+  {
+    "id": "A020",
+    "concept": "hemispheres",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 5,
+    "prompt": "In most people, which cerebral hemisphere is dominant for speech production?",
+    "format": "short",
+    "answer": [
+      "left",
+      "left hemisphere",
+      "left cerebral hemisphere"
+    ],
+    "explanation": "Speech is usually left-lateralized, though individuals vary.",
+    "status": "draft"
+  },
+  {
+    "id": "A021",
+    "concept": "hemispheres",
+    "pattern": "cause-effect",
+    "difficulty": 3,
+    "source": "NS",
+    "page": 5,
+    "prompt": "A researcher stimulates the hand area of the right motor cortex. Which hand is most likely to move?",
+    "format": "choice",
+    "answer": "Left hand",
+    "explanation": "Most cortical control of fine hand movements crosses to the opposite side.",
+    "status": "draft",
+    "options": [
+      "Left hand",
+      "Both hands equally",
+      "Right hand"
+    ]
+  },
+  {
+    "id": "A022",
+    "concept": "hemispheres",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "NS",
+    "page": 5,
+    "prompt": "Which cerebral hemisphere receives most discriminative touch signals from the left foot?",
+    "format": "short",
+    "answer": [
+      "right",
+      "right hemisphere",
+      "right cerebral hemisphere"
+    ],
+    "explanation": "The main pathway crosses before reaching the sensory cortex.",
+    "status": "draft"
+  },
+  {
+    "id": "A023",
+    "concept": "brainstem",
+    "pattern": "terminology",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 13,
+    "prompt": "What collective name covers the midbrain, pons and medulla?",
+    "format": "short",
+    "answer": [
+      "brainstem",
+      "brain stem"
+    ],
+    "explanation": "These three contiguous regions link higher brain areas with the spinal cord.",
+    "status": "draft"
+  },
+  {
+    "id": "A024",
+    "concept": "brainstem",
+    "pattern": "sequence",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 13,
+    "prompt": "Arrange the brainstem regions from closest to the thalamus to closest to the spinal cord.",
+    "format": "order",
+    "answer": [
+      "Midbrain",
+      "Pons",
+      "Medulla"
+    ],
+    "explanation": "The pons lies between the other two regions.",
+    "status": "draft"
+  },
+  {
+    "id": "A025",
+    "concept": "brainstem",
+    "pattern": "clue",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 13,
+    "prompt": "Which lowest part of the brainstem helps control swallowing and heart rate?",
+    "format": "short",
+    "answer": [
+      "medulla",
+      "medulla oblongata"
+    ],
+    "explanation": "The medulla contains networks for vital automatic functions.",
+    "status": "draft"
+  },
+  {
+    "id": "A026",
+    "concept": "brainstem",
+    "pattern": "clue",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 13,
+    "prompt": "I lie in front of the cerebellum and help regulate both posture and breathing. Which brainstem region am I?",
+    "format": "short",
+    "answer": [
+      "pons"
+    ],
+    "explanation": "The pons participates in respiratory and motor circuits.",
+    "status": "draft"
+  },
+  {
+    "id": "A027",
+    "concept": "brainstem",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 13,
+    "prompt": "Which two broad anatomical divisions both include parts of the brainstem?",
+    "format": "choice",
+    "answer": "Midbrain and hindbrain",
+    "explanation": "The pons and medulla belong to the hindbrain, while the midbrain forms the upper brainstem.",
+    "status": "draft",
+    "options": [
+      "Forebrain and hindbrain",
+      "Midbrain and hindbrain",
+      "Forebrain and midbrain"
+    ]
+  },
+  {
+    "id": "A028",
+    "concept": "nervous-system",
+    "pattern": "direct",
+    "difficulty": 1,
+    "source": "NS",
+    "page": 4,
+    "prompt": "Which CNS structure carries signals between the brain and most of the body and supports local reflexes?",
+    "format": "short",
+    "answer": [
+      "spinal cord"
+    ],
+    "explanation": "It combines long communication pathways with local circuits.",
+    "status": "draft"
+  },
+  {
+    "id": "A029",
+    "concept": "nervous-system",
+    "pattern": "abbreviation",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 128,
+    "prompt": "What does PNS stand for in a diagram of the nervous system?",
+    "format": "short",
+    "answer": [
+      "peripheral nervous system"
+    ],
+    "explanation": "Peripheral nerves connect the central nervous system with the body.",
+    "status": "draft"
+  },
+  {
+    "id": "A030",
+    "concept": "nervous-system",
+    "pattern": "abbreviation",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 17,
+    "prompt": "What does CSF stand for in brain anatomy?",
+    "format": "short",
+    "answer": [
+      "cerebrospinal fluid",
+      "cerebro-spinal fluid"
+    ],
+    "explanation": "This fluid cushions the brain and spinal cord.",
+    "status": "draft"
   }
 ]

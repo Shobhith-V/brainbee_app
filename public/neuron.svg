@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img">
+<defs>
+<linearGradient id="blue" x2="0%" y2="100%"><stop stop-color="#e0f5ff"/><stop offset="1" stop-color="#83b4d7"/></linearGradient>
+<linearGradient id="gold" x2="0%" y2="100%"><stop stop-color="#ffe792"/><stop offset="1" stop-color="#ff974b"/></linearGradient>
+</defs>
+<rect width="640" height="400" fill="#f6fafc" rx="24"/>
+<title>Neuron with highlighted branching projections around the cell body on the left.</title>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g id="dendrites" data-highlight="true" stroke="#d46818" stroke-width="6">
+<path stroke-width="15" d="M189 197L126 135M180 205L89 203M182 225L120 278M202 178L202 99M215 182L276 123M207 232L226 300"/>
+<path stroke="#ffbc56" stroke-width="8" d="M189 197L126 135M180 205L89 203M182 225L120 278M202 178L202 99M215 182L276 123M207 232L226 300"/>
+<path d="M126 135L90 123L59 89M90 123L46 130M126 135L124 78L95 53M124 78L142 43M89 203L62 177L33 175M89 203L57 229L29 222M112 204L95 242M120 278L80 275L44 307M120 278L112 323L72 347M112 323L130 355M202 99L175 66L177 32M202 99L229 58L220 29M229 58L267 43M276 123L280 79L312 56M276 123L322 113L342 88M322 113L342 135M226 300L193 325L189 368M226 300L259 335L254 369M259 335L307 343M222 280L265 265L286 286"/>
+</g>
+<path stroke="#315475" stroke-width="10" d="M224 204Q271 189 321 204T420 204T526 204"/>
+<g stroke="#305778" fill="url(#blue)" stroke-width="4">
+<path d="M258 199C226 194 239 153 195 157C139 159 141 247 196 249C237 252 227 215 258 209Z"/>
+<circle cx="195" cy="203" r="21" fill="#557fa7"/><circle cx="189" cy="197" r="6" fill="#d6efff" stroke="none"/>
+<rect x="269" y="181" width="72" height="34" rx="17" transform="rotate(9 305 198)"/>
+<rect x="355" y="195" width="72" height="34" rx="17" transform="rotate(-5 391 212)"/>
+<rect x="440" y="180" width="72" height="34" rx="17" transform="rotate(4 476 197)"/>
+<path fill="none" stroke-width="6" d="M522 204Q552 193 553 152T584 101M553 152L598 154M522 204L604 218M530 205Q562 232 553 274L584 312M556 257L602 269"/>
+<circle cx="584" cy="101" r="9"/><circle cx="598" cy="154" r="9"/><circle cx="604" cy="218" r="9"/><circle cx="584" cy="312" r="9"/><circle cx="602" cy="269" r="9"/>
+</g></g></svg>
