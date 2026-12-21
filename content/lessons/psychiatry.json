@@ -1,0 +1,245 @@
+[
+  {
+    "id": "alarm-loop",
+    "title": "The lock that was already locked",
+    "goal": "Separate an unwanted thought from the ritual that follows it.",
+    "intro": "In a story, a shopkeeper locks up. Halfway home the same unwanted thought returns over and over. “What if I left it open?” Going back to pull the handle brings a moment of relief. Then the doubt returns.",
+    "example": "Draw a loop on paper. Write doubt at the top and checking at the bottom. On the way back up, write brief relief. That little pause helps explain why checking can be hard to resist.",
+    "focus": {
+      "term": "Obsessive-compulsive disorder (OCD)",
+      "detail": "A routine alone tells us very little. Clinicians consider how much time symptoms take, the distress they cause and how they interfere with life. These fictional examples teach vocabulary. Leave diagnosis to trained professionals."
+    },
+    "refs": [
+      "BF79"
+    ],
+    "practice": [
+      "Y001",
+      "Y002",
+      "Y003",
+      "Y004",
+      "Y005",
+      "Y006",
+      "Y007",
+      "Y008",
+      "Y009",
+      "Y010"
+    ],
+    "explore": [
+      {
+        "term": "Obsession",
+        "detail": "An intrusive, recurring thought, image or urge. In the story it’s the doubt, even when the shopkeeper remembers locking up."
+      },
+      {
+        "term": "Compulsion",
+        "detail": "A repeated behavior or mental act someone feels driven to perform. Silently counting to relieve distress can be a ritual too."
+      },
+      {
+        "term": "The habit circuit",
+        "detail": "The cortex and basal ganglia work together in habits. Researchers study how communication in this circuit differs in OCD."
+      }
+    ],
+    "cues": [
+      {
+        "hook": "O keeps going round",
+        "link": "Trace the O while thinking about the returning doubt.",
+        "prompt": "What do we call a recurring intrusive thought in OCD?",
+        "answer": "An obsession."
+      },
+      {
+        "hook": "C for checking",
+        "link": "Picture a hand checking the lock again to quiet the doubt.",
+        "prompt": "Which term describes the ritual in the shop story?",
+        "answer": "A compulsion."
+      },
+      {
+        "hook": "A short sigh",
+        "link": "Imagine the shopkeeper breathing out and then worrying again.",
+        "prompt": "Why might someone repeat a distressing ritual?",
+        "answer": "It may briefly reduce anxiety."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Which part of the story is the obsession?",
+        "answer": "The recurring doubt",
+        "other": [
+          "Pulling the handle",
+          "The moment of relief"
+        ],
+        "why": "The doubt keeps intruding. Checking is the response to that doubt."
+      },
+      {
+        "prompt": "Which detail would help explain why the ritual repeats?",
+        "answer": "Distress briefly drops after checking",
+        "other": [
+          "The shopkeeper knows the door is locked",
+          "The lock works reliably"
+        ],
+        "why": "Even short relief can encourage repetition."
+      }
+    ]
+  },
+  {
+    "id": "mood",
+    "title": "Why a calendar beats a snapshot",
+    "goal": "Use time, mood and energy to tell episodes apart.",
+    "intro": "A comic shows a musician awake at 3 a.m. Is she exhausted and unable to sleep? Or has she felt unusually energetic for days on very little sleep? One frame leaves out the most interesting clues.",
+    "example": "Now add a month of frames. In one stretch she barely touches her guitar and gets little joy from playing. In another she starts a dozen ambitious projects. A clinician would ask about duration, changes from her usual self and effects on daily life.",
+    "focus": {
+      "term": "Mood episodes",
+      "detail": "A major depressive episode involves a cluster of symptoms for at least two weeks. A manic episode involves a striking change in mood and increased energy or activity. It can seriously disrupt a person’s life."
+    },
+    "refs": [
+      "BF80",
+      "BF81",
+      "BF82"
+    ],
+    "practice": [
+      "Y011",
+      "Y012",
+      "Y013",
+      "Y014",
+      "Y015",
+      "Y016",
+      "Y017",
+      "Y018",
+      "Y019",
+      "Y020"
+    ],
+    "explore": [
+      {
+        "term": "Depression",
+        "detail": "Look beyond sadness. Loss of interest or pleasure, sleep changes and difficulty concentrating can all matter. Losing the enjoyment of music is an example of anhedonia."
+      },
+      {
+        "term": "Mania",
+        "detail": "Mood may be elevated or unusually irritable. Thoughts may race. Needing less sleep while feeling rested is different from wanting sleep and being unable to get it."
+      },
+      {
+        "term": "Bipolar I disorder",
+        "detail": "A history of at least one manic episode is central. Depression is common too. Ordinary mood changes during a day do not establish this diagnosis."
+      }
+    ],
+    "cues": [
+      {
+        "hook": "Two rows on a calendar",
+        "link": "Shade two weeks as a reminder of the minimum duration, then ask what else changed.",
+        "prompt": "What is the minimum duration of a major depressive episode?",
+        "answer": "Two weeks. Duration alone is insufficient."
+      },
+      {
+        "hook": "Silent speakers",
+        "link": "The music is playing but the pleasure has faded.",
+        "prompt": "What does anhedonia mean?",
+        "answer": "Reduced ability to experience pleasure."
+      },
+      {
+        "hook": "One big M",
+        "link": "Write one M beside bipolar I.",
+        "prompt": "Which kind of episode is required for bipolar I?",
+        "answer": "A manic episode."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Which detail most clearly suggests decreased need for sleep?",
+        "answer": "Feeling rested after much less sleep",
+        "other": [
+          "Lying awake exhausted",
+          "Getting up early for a flight"
+        ],
+        "why": "The clue is how rested the person feels despite less sleep."
+      },
+      {
+        "prompt": "What would a timeline show that one photo cannot?",
+        "answer": "How long a change lasts",
+        "other": [
+          "How tired she looked in a single frame",
+          "What her mood seemed to be at 3 a.m."
+        ],
+        "why": "Duration helps distinguish a sustained episode from a passing feeling."
+      }
+    ]
+  },
+  {
+    "id": "psychosis",
+    "title": "When positive doesn’t mean good",
+    "goal": "Translate the words positive and negative in descriptions of schizophrenia.",
+    "intro": "A science editor has circled “positive symptoms” and written “good news?” in the margin. How would you fix the caption? Think about what has been added to a person’s experience or what has diminished.",
+    "example": "Hearing a voice with no external speaker adds a sensory experience. Losing the drive to begin a favorite project takes something away. Both can be difficult for the person experiencing them.",
+    "focus": {
+      "term": "Schizophrenia",
+      "detail": "This disorder can affect perception, thinking, motivation and daily functioning. Symptoms vary. The terms below describe experiences and never define a person."
+    },
+    "refs": [
+      "BF82",
+      "NS53"
+    ],
+    "practice": [
+      "Y021",
+      "Y022",
+      "Y023",
+      "Y024",
+      "Y025",
+      "Y026",
+      "Y027",
+      "Y028",
+      "Y029",
+      "Y030"
+    ],
+    "explore": [
+      {
+        "term": "Hallucination",
+        "detail": "A perception without a corresponding external stimulus. It can involve hearing, vision or other senses."
+      },
+      {
+        "term": "Delusion",
+        "detail": "A firmly held false belief that persists despite strong contrary evidence. Cultural context matters. A mistaken guess that changes with evidence is different."
+      },
+      {
+        "term": "Negative symptoms",
+        "detail": "Motivation, emotional expression or enjoyment may diminish. Reduced expression gives little information about what a person feels inside."
+      }
+    ],
+    "cues": [
+      {
+        "hook": "Plus a perception",
+        "link": "Picture a plus sign next to a sound wave.",
+        "prompt": "How is a hallucination classified in schizophrenia?",
+        "answer": "As a positive symptom."
+      },
+      {
+        "hook": "Belief or sense?",
+        "link": "Ask whether the example describes a belief or a sensory experience.",
+        "prompt": "Which term describes a fixed false belief resistant to contrary evidence?",
+        "answer": "Delusion."
+      },
+      {
+        "hook": "Minus some drive",
+        "link": "Imagine a volume slider turned down on motivation.",
+        "prompt": "Which symptom group includes reduced motivation?",
+        "answer": "Negative symptoms."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "A textbook describes a voice heard without an external sound. What is being described?",
+        "answer": "A hallucination",
+        "other": [
+          "A delusion",
+          "Reduced motivation"
+        ],
+        "why": "The clue describes a sensory experience."
+      },
+      {
+        "prompt": "Why is reduced motivation called negative?",
+        "answer": "A usual function has diminished",
+        "other": [
+          "The person is pessimistic",
+          "The person has done something wrong"
+        ],
+        "why": "Negative indicates a reduction in a function."
+      }
+    ]
+  }
+]

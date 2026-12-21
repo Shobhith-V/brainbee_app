@@ -1,0 +1,251 @@
+[
+  {
+    "id": "alarm",
+    "title": "Why did that sound make you jump?",
+    "goal": "Follow a sound from a neutral cue to a learned warning.",
+    "intro": "The school speakers crackle. Usually an announcement follows. Last week the crackle came just before a painfully loud alarm. Today you tense up at the crackle alone.",
+    "example": "What changed? The speakers sound the same. Your brain has learned a prediction. The crackle now carries information about what might happen next.",
+    "focus": {
+      "term": "Two kinds of memory",
+      "detail": "You can describe where you were that day and still jump before you have time to tell the story. Remembering a place and learning a warning rely on overlapping networks with different jobs."
+    },
+    "refs": [
+      "BF36",
+      "BF38",
+      "BF39",
+      "NS37"
+    ],
+    "practice": [
+      "E001",
+      "E002",
+      "E003",
+      "E004",
+      "E005",
+      "E006",
+      "E007",
+      "E008",
+      "E009",
+      "E010"
+    ],
+    "explore": [
+      {
+        "term": "The cue",
+        "detail": "An unexpected loud noise can trigger a reaction without training. When a neutral sound predicts it, that earlier sound can acquire the power to trigger a response. This is classical conditioning."
+      },
+      {
+        "term": "The context",
+        "detail": "The hippocampus helps bind an event to a place and time. It helps explain why a sound in the assembly hall might feel different from a similar sound in a film."
+      },
+      {
+        "term": "The response",
+        "detail": "The amygdala helps link cues with emotional significance. Networks involving the hypothalamus and brainstem help turn that information into bodily responses. No one region produces every emotion."
+      }
+    ],
+    "cues": [
+      {
+        "hook": "Before the bell",
+        "link": "Draw a tiny zigzag before a big bell. Cover the bell. The zigzag now tells you what is coming.",
+        "prompt": "Which sound is the learned cue in the story?",
+        "answer": "The crackle. Its meaning came from what followed."
+      },
+      {
+        "hook": "Where versus beware",
+        "link": "Picture a map beside a warning sign. Label one hippocampus and the other amygdala.",
+        "prompt": "Which structure helps link the memory to the hall?",
+        "answer": "The hippocampus helps with context. The amygdala helps learn emotional significance."
+      },
+      {
+        "hook": "A warning has a head start",
+        "link": "Tap twice, first for the predictor and then for the event. Leave out the second tap.",
+        "prompt": "Why can a reaction start before the loud sound?",
+        "answer": "Learning lets the earlier cue prepare the body for what may follow."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "A light flashes before every loud buzzer. Later the light alone makes a player tense. What has the player learned?",
+        "answer": "The flash predicts the buzzer",
+        "other": [
+          "The buzzer predicts the flash",
+          "The flash follows the buzzer"
+        ],
+        "why": "The earlier event has acquired predictive meaning."
+      },
+      {
+        "prompt": "Which detail most directly involves remembering context?",
+        "answer": "Which classroom it happened in",
+        "other": [
+          "How rapidly the heart beats",
+          "How startled the student felt"
+        ],
+        "why": "Place and time are important parts of a contextual memory."
+      }
+    ]
+  },
+  {
+    "id": "fast-stress",
+    "title": "A heartbeat before the starting gun",
+    "goal": "Explain why your heart can speed up before your legs move.",
+    "intro": "The runner in lane four is still crouched at the line. Her pulse is already up. Her legs have barely moved, so what is her body spending energy on?",
+    "example": "A response can prepare for a demand before the demand arrives. Sympathetic nerve signals and circulating adrenaline help make fuel and oxygen available for action.",
+    "focus": {
+      "term": "One gland, two jobs",
+      "detail": "The adrenal glands sit above the kidneys. The inner medulla releases adrenaline. The outer cortex releases cortisol. Confusing these two locations changes the whole story."
+    },
+    "refs": [
+      "BF71",
+      "BF72",
+      "NS37",
+      "NS38"
+    ],
+    "practice": [
+      "E011",
+      "E012",
+      "E013",
+      "E014",
+      "E015",
+      "E016",
+      "E017",
+      "E018",
+      "E019",
+      "E020"
+    ],
+    "explore": [
+      {
+        "term": "Fast route",
+        "detail": "Sympathetic nerve signals can change organ activity directly and stimulate the adrenal medulla to release epinephrine, another name for adrenaline."
+      },
+      {
+        "term": "Delivery",
+        "detail": "A faster heartbeat helps deliver blood to working muscles. Breathing and fuel availability can change too. Preparing for a race and responding to danger share some machinery."
+      },
+      {
+        "term": "Recovery",
+        "detail": "Parasympathetic signals can slow the heart again. A faster heartbeat alone cannot tell you whether someone is thrilled or terrified."
+      }
+    ],
+    "cues": [
+      {
+        "hook": "Medulla in the middle",
+        "link": "Sketch a ring with a center. Write M in the middle and C around the coating.",
+        "prompt": "Which part releases adrenaline?",
+        "answer": "The medulla in the middle. The cortex is outside."
+      },
+      {
+        "hook": "Two labels on one bottle",
+        "link": "Write adrenaline on one side and epinephrine on the other.",
+        "prompt": "How many distinct hormones did you write?",
+        "answer": "One. They are two names for the same molecule."
+      },
+      {
+        "hook": "Race and rest",
+        "link": "Think of a sprinter taking off, then sitting quietly after the race.",
+        "prompt": "Which branch helps slow the heart during recovery?",
+        "answer": "The parasympathetic branch."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Why can the pulse rise before the starting gun?",
+        "answer": "Anticipating a demand can activate sympathetic pathways",
+        "other": [
+          "Anticipation increases the braking effect of the vagus nerve",
+          "Preparing to run slows signals from sympathetic nerves"
+        ],
+        "why": "An expected challenge can prepare organs for action."
+      },
+      {
+        "prompt": "A British textbook says adrenaline. Which pair of labels could go on the same molecule?",
+        "answer": "Epinephrine and adrenaline",
+        "other": [
+          "Cortisol and adrenaline",
+          "ACTH and cortisol"
+        ],
+        "why": "Epinephrine and adrenaline are synonyms."
+      }
+    ]
+  },
+  {
+    "id": "feedback",
+    "title": "Who tells the stress response to stop?",
+    "goal": "Trace a hormone relay and work out what feedback does.",
+    "intro": "Picture three friends passing a message down a row. The last friend sends a reply back to the first two saying, “I got it.” What if the reply never arrives?",
+    "example": "The hypothalamus, pituitary and adrenal cortex form the HPA axis. Cortisol is both an output and part of the reply. It helps reduce further signaling upstream.",
+    "focus": {
+      "term": "Different clocks",
+      "detail": "Adrenaline can act quickly. The hormonal cascade leading to cortisol generally takes longer. Cortisol helps make energy available. Prolonged activation can carry costs."
+    },
+    "refs": [
+      "BF70",
+      "BF71",
+      "BF72",
+      "NS38"
+    ],
+    "practice": [
+      "E021",
+      "E022",
+      "E023",
+      "E024",
+      "E025",
+      "E026",
+      "E027",
+      "E028",
+      "E029",
+      "E030"
+    ],
+    "explore": [
+      {
+        "term": "Hypothalamus",
+        "detail": "Releases corticotropin-releasing hormone, CRH, into vessels that carry it to the anterior pituitary."
+      },
+      {
+        "term": "Pituitary",
+        "detail": "The anterior pituitary releases adrenocorticotropic hormone, ACTH, into blood. Its destination is the adrenal cortex."
+      },
+      {
+        "term": "Adrenal cortex",
+        "detail": "Produces cortisol, a steroid hormone. Negative feedback to the hypothalamus and pituitary helps lower the drive for more cortisol."
+      }
+    ],
+    "cues": [
+      {
+        "hook": "Hand Pass Acknowledge",
+        "link": "Tap H, P, A on your desk, then sweep your hand back to the start.",
+        "prompt": "Which organs do those letters stand for?",
+        "answer": "Hypothalamus, pituitary, adrenal gland."
+      },
+      {
+        "hook": "C A C on the return ticket",
+        "link": "Write CRH, ACTH and cortisol below the three organs in order.",
+        "prompt": "Which messenger travels from pituitary to adrenal cortex?",
+        "answer": "ACTH."
+      },
+      {
+        "hook": "A thermostat listens back",
+        "link": "When a room warms up, the heater gets less drive. Imagine cortisol as that warming signal.",
+        "prompt": "What does negative feedback do to further release of CRH and ACTH?",
+        "answer": "It tends to reduce it."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "A diagram puts cortisol on the arrow leaving the pituitary. What belongs there?",
+        "answer": "ACTH",
+        "other": [
+          "Adrenaline",
+          "CRH"
+        ],
+        "why": "ACTH travels to the adrenal cortex, where cortisol is made."
+      },
+      {
+        "prompt": "If a return signal usually reduces drive, what might happen if it is weakened?",
+        "answer": "The drive could last longer",
+        "other": [
+          "The response must stop sooner",
+          "The drive would fall immediately to zero"
+        ],
+        "why": "Less braking can allow upstream signals to continue."
+      }
+    ]
+  }
+]

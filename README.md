@@ -1,6 +1,6 @@
 # NeuroBee · brainbee_app
 
-An independent Brain Bee practice app with 360 draft questions across 12 neuroscience topics and 19 lessons across four learning paths. No sign-in is required. Progress stays in the current browser.
+An independent Brain Bee practice app with 480 draft questions across 16 neuroscience topics and 31 guided lessons across eight learning paths. The separate [Brain Facts study companion](docs/brain-facts.md) adds 118 page lessons designed for 8–12 minutes of active study each and 177 glossary cards. No sign-in is required. Progress stays in the current browser.
 
 ## Run locally
 

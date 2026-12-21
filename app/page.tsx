@@ -106,7 +106,7 @@ export default function App(){
         <h2>Daily Challenge</h2><p>10 questions <em>•</em> Mixed topics <em>•</em> <Clock3 size={16}/> 5 min</p>
         <button className="primary" onClick={()=>start('Daily challenge')}>{completed?'Practice again':'Start challenge'}<ArrowRight/></button></div>
       </section>}
-      {isHome&&<button className="learnBanner" onClick={()=>go('Learn')}><GraduationCap/><span>Learn neuroscience</span><small>{s.learning?.completed.length||0} of {lessons.length} lessons complete</small><ChevronRight/></button>}
+      {isHome&&<button className="learnBanner" onClick={()=>go('Learn')}><GraduationCap/><span>Learn neuroscience</span><small>{s.learning?.completed.length||0}/{lessons.length} guided · {s.book?.done.length||0}/118 book lessons</small><ChevronRight/></button>}
       {(isHome||page==='Topics')&&<>
         {isHome&&<div className="heading"><h2>Explore topics</h2><button onClick={()=>go('Topics')}>View all {topics.length} <ArrowRight/></button></div>}
         {!isHome&&<p className="mb-5 text-slate-600">{topics.length} topics · {bank.length} questions</p>}
@@ -128,7 +128,7 @@ export default function App(){
       {page==='Mock exam'&&<section className="panel"><Trophy/><h2>Brain Bee mock exam</h2><p>10 minutes · 10 short-answer and true/false questions · Mixed topics</p><p>Practice without hints. Check your answers and textbook references after submitting. This is an independent practice exam.</p><button className="primary" onClick={()=>start(page,exam,10)}>Begin exam <ArrowRight/></button></section>}
       {page==='Progress'&&<section className="panel"><h2>Level {levelIndex+1} · {titles[levelIndex]}</h2>
         <p>{s.xp} XP earned · {s.hits} correct in {s.attempts} attempts · {streak} day streak</p>
-        <button className="back" onClick={()=>go('Learn')}>Learning · {s.learning?.completed.length||0}/{lessons.length} lessons complete <ArrowRight size={16}/></button>
+        <button className="back" onClick={()=>go('Learn')}>Learning · {s.learning?.completed.length||0}/{lessons.length} guided · {s.book?.done.length||0}/118 book lessons <ArrowRight size={16}/></button>
         <h3>Topic mastery</h3><p>Percentage of each topic’s questions answered correctly on your latest attempt.</p>
         <ResponsiveContainer width="100%" height={topics.length*48+45}>
           <BarChart layout="vertical" data={topics.map(t=>({name:t.name,value:mastery(t.items)}))} margin={{right:36}}>

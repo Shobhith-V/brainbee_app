@@ -1,0 +1,493 @@
+[
+  {
+    "id": "Y001",
+    "concept": "alarm-loop",
+    "pattern": "abbreviation",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 79,
+    "prompt": "Expand OCD.",
+    "format": "short",
+    "answer": [
+      "obsessive-compulsive disorder",
+      "obsessive compulsive disorder"
+    ],
+    "explanation": "The name pairs obsessions and compulsions.",
+    "status": "draft"
+  },
+  {
+    "id": "Y002",
+    "concept": "alarm-loop",
+    "pattern": "terminology",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 79,
+    "prompt": "In OCD, what is the term for an intrusive recurring thought?",
+    "format": "short",
+    "answer": [
+      "obsession",
+      "an obsession"
+    ],
+    "explanation": "The thought can return even when unwanted.",
+    "status": "draft"
+  },
+  {
+    "id": "Y003",
+    "concept": "alarm-loop",
+    "pattern": "clue",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 79,
+    "prompt": "Repeatedly checking a tap to quiet an intrusive fear is an example of what kind of ritual in OCD?",
+    "format": "short",
+    "answer": [
+      "compulsion",
+      "a compulsion"
+    ],
+    "explanation": "Checking is the response to the fear.",
+    "status": "draft"
+  },
+  {
+    "id": "Y004",
+    "concept": "alarm-loop",
+    "pattern": "comparison",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 79,
+    "prompt": "Which best explains why a ritual may persist in OCD?",
+    "format": "choice",
+    "answer": "Short-lived relief",
+    "explanation": "Relief can temporarily ease distress.",
+    "status": "draft",
+    "options": [
+      "Short-lived relief",
+      "Permanent removal of doubt",
+      "A lasting loss of the urge to check"
+    ]
+  },
+  {
+    "id": "Y005",
+    "concept": "alarm-loop",
+    "pattern": "direct",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 79,
+    "prompt": "Enjoying a tidy desk alone establishes OCD. True or false?",
+    "format": "boolean",
+    "answer": false,
+    "explanation": "A preference alone cannot establish a diagnosis.",
+    "status": "draft"
+  },
+  {
+    "id": "Y006",
+    "concept": "alarm-loop",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 79,
+    "prompt": "Which group of deep brain nuclei involved in habits is studied in OCD?",
+    "format": "short",
+    "answer": [
+      "basal ganglia",
+      "basal nuclei"
+    ],
+    "explanation": "These nuclei interact with the cortex.",
+    "status": "draft"
+  },
+  {
+    "id": "Y007",
+    "concept": "alarm-loop",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 79,
+    "prompt": "Which connection is studied in relation to repetitive rituals in OCD?",
+    "format": "choice",
+    "answer": "Cortex and basal ganglia",
+    "explanation": "Cortical and basal ganglia circuits contribute to habitual behavior.",
+    "status": "draft",
+    "options": [
+      "Cortex and basal ganglia",
+      "Hippocampus and fornix in event memory",
+      "Retina and thalamus in vision"
+    ]
+  },
+  {
+    "id": "Y008",
+    "concept": "alarm-loop",
+    "pattern": "comparison",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 79,
+    "prompt": "Match the parts of a fictional checking cycle.",
+    "format": "match",
+    "answer": {
+      "Intrusive doubt": "Obsession",
+      "Repeated lock test": "Compulsion",
+      "Temporary easing of worry": "Relief"
+    },
+    "explanation": "Separate the thought, the response and its immediate effect.",
+    "status": "draft"
+  },
+  {
+    "id": "Y009",
+    "concept": "alarm-loop",
+    "pattern": "cause-effect",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 79,
+    "prompt": "A ritual briefly reduces anxiety. Does that mean it must bring pleasure?",
+    "format": "choice",
+    "answer": "No",
+    "explanation": "Relief and pleasure are different experiences.",
+    "status": "draft",
+    "options": [
+      "No",
+      "Yes"
+    ]
+  },
+  {
+    "id": "Y010",
+    "concept": "alarm-loop",
+    "pattern": "sequence",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 79,
+    "prompt": "Starting with an intrusive fear, order this example of a checking cycle.",
+    "format": "order",
+    "answer": [
+      "Fear the door is open",
+      "Test the lock repeatedly",
+      "Feel brief relief",
+      "Doubt returns"
+    ],
+    "explanation": "Relief may fade and the cycle may repeat.",
+    "status": "draft"
+  },
+  {
+    "id": "Y011",
+    "concept": "mood",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 80,
+    "prompt": "What is the minimum duration of a major depressive episode?",
+    "format": "short",
+    "answer": [
+      "two weeks",
+      "2 weeks",
+      "14 days",
+      "fourteen days"
+    ],
+    "explanation": "Several symptoms must persist over that period.",
+    "status": "draft"
+  },
+  {
+    "id": "Y012",
+    "concept": "mood",
+    "pattern": "direct",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 80,
+    "prompt": "One afternoon of sadness is enough to establish a major depressive episode. True or false?",
+    "format": "boolean",
+    "answer": false,
+    "explanation": "Clinicians consider a cluster of symptoms over at least two weeks.",
+    "status": "draft"
+  },
+  {
+    "id": "Y013",
+    "concept": "mood",
+    "pattern": "clue",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 80,
+    "prompt": "Which is a core symptom of a major depressive episode even if the person does not describe sadness?",
+    "format": "choice",
+    "answer": "Loss of interest in favorite activities",
+    "explanation": "Loss of interest or pleasure can be a central symptom.",
+    "status": "draft",
+    "options": [
+      "Loss of interest in favorite activities",
+      "A sustained increase in goal-directed energy with little need for sleep",
+      "A brief rush of fear that peaks in minutes"
+    ]
+  },
+  {
+    "id": "Y014",
+    "concept": "mood",
+    "pattern": "terminology",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 81,
+    "prompt": "What term describes a severe episode of elevated or irritable mood with unusually increased energy and activity in bipolar I?",
+    "format": "short",
+    "answer": [
+      "mania",
+      "manic episode",
+      "a manic episode"
+    ],
+    "explanation": "Mania can seriously disrupt daily life.",
+    "status": "draft"
+  },
+  {
+    "id": "Y015",
+    "concept": "mood",
+    "pattern": "comparison",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 81,
+    "prompt": "Which is an example of decreased need for sleep during mania?",
+    "format": "choice",
+    "answer": "Feeling rested on very little sleep",
+    "explanation": "Reduced need differs from lack of opportunity to sleep.",
+    "status": "draft",
+    "options": [
+      "Feeling rested on very little sleep",
+      "Sleeping through a noisy alarm",
+      "Being exhausted after an all-nighter"
+    ]
+  },
+  {
+    "id": "Y016",
+    "concept": "mood",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 81,
+    "prompt": "A manic episode can involve irritability. True or false?",
+    "format": "boolean",
+    "answer": true,
+    "explanation": "Mood can be irritable as well as elevated.",
+    "status": "draft"
+  },
+  {
+    "id": "Y017",
+    "concept": "mood",
+    "pattern": "reverse",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 81,
+    "prompt": "Which disorder is defined in part by at least one manic episode?",
+    "format": "choice",
+    "answer": "Bipolar I disorder",
+    "explanation": "Mania is central to bipolar I.",
+    "status": "draft",
+    "options": [
+      "Obsessive-compulsive disorder",
+      "Bipolar I disorder",
+      "Panic disorder"
+    ]
+  },
+  {
+    "id": "Y018",
+    "concept": "mood",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 81,
+    "prompt": "Which pair fits a description of mania?",
+    "format": "choice",
+    "answer": "Racing thoughts and unusually high energy",
+    "explanation": "Thinking and activity may both speed up.",
+    "status": "draft",
+    "options": [
+      "Loss of pleasure and low energy",
+      "Repeated intrusive doubts and rituals",
+      "Racing thoughts and unusually high energy"
+    ]
+  },
+  {
+    "id": "Y019",
+    "concept": "mood",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 81,
+    "prompt": "Every ordinary change from being cheerful to feeling annoyed is a bipolar episode. True or false?",
+    "format": "boolean",
+    "answer": false,
+    "explanation": "Episodes involve sustained changes from a person’s usual functioning.",
+    "status": "draft"
+  },
+  {
+    "id": "Y020",
+    "concept": "mood",
+    "pattern": "clue",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 81,
+    "prompt": "Which question helps distinguish a mood episode from a fleeting feeling?",
+    "format": "choice",
+    "answer": "How long did the change last?",
+    "explanation": "A timeline helps establish duration.",
+    "status": "draft",
+    "options": [
+      "How long did the change last?",
+      "Was the feeling intense at first?",
+      "Did a friend notice the feeling that day?"
+    ]
+  },
+  {
+    "id": "Y021",
+    "concept": "psychosis",
+    "pattern": "terminology",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 82,
+    "prompt": "Name the term for a sensory perception without a corresponding external stimulus.",
+    "format": "short",
+    "answer": [
+      "hallucination",
+      "a hallucination"
+    ],
+    "explanation": "The experience may involve any sense.",
+    "status": "draft"
+  },
+  {
+    "id": "Y022",
+    "concept": "psychosis",
+    "pattern": "terminology",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 82,
+    "prompt": "What term describes a fixed false belief maintained despite strong evidence to the contrary, outside shared cultural beliefs?",
+    "format": "short",
+    "answer": [
+      "delusion",
+      "a delusion"
+    ],
+    "explanation": "This describes a belief.",
+    "status": "draft"
+  },
+  {
+    "id": "Y023",
+    "concept": "psychosis",
+    "pattern": "comparison",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 82,
+    "prompt": "In descriptions of schizophrenia, which is a positive symptom?",
+    "format": "choice",
+    "answer": "Hallucination",
+    "explanation": "A hallucination adds a perceptual experience.",
+    "status": "draft",
+    "options": [
+      "Diminished pleasure",
+      "Reduced motivation",
+      "Hallucination"
+    ]
+  },
+  {
+    "id": "Y024",
+    "concept": "psychosis",
+    "pattern": "comparison",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 82,
+    "prompt": "Which is classified as a negative symptom of schizophrenia?",
+    "format": "choice",
+    "answer": "Decreased motivation",
+    "explanation": "A usual capacity is reduced.",
+    "status": "draft",
+    "options": [
+      "A hallucination",
+      "A delusion",
+      "Decreased motivation"
+    ]
+  },
+  {
+    "id": "Y025",
+    "concept": "psychosis",
+    "pattern": "direct",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 82,
+    "prompt": "Positive symptoms are named for being pleasant. True or false?",
+    "format": "boolean",
+    "answer": false,
+    "explanation": "Positive refers to added experiences.",
+    "status": "draft"
+  },
+  {
+    "id": "Y026",
+    "concept": "psychosis",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 82,
+    "prompt": "In schizophrenia, reduced ability to feel pleasure can be classified as a negative symptom. True or false?",
+    "format": "boolean",
+    "answer": true,
+    "explanation": "A capacity for enjoyment has diminished.",
+    "status": "draft"
+  },
+  {
+    "id": "Y027",
+    "concept": "psychosis",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 82,
+    "prompt": "Match each example to its description.",
+    "format": "match",
+    "answer": {
+      "Voice without an external sound": "Hallucination",
+      "Fixed false belief despite contrary evidence": "Delusion",
+      "Diminished drive": "Negative symptom"
+    },
+    "explanation": "Perception, belief and motivation are different functions.",
+    "status": "draft"
+  },
+  {
+    "id": "Y028",
+    "concept": "psychosis",
+    "pattern": "clue",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 82,
+    "prompt": "Which kind of experience is central to an auditory hallucination?",
+    "format": "choice",
+    "answer": "Hearing",
+    "explanation": "Auditory refers to sound.",
+    "status": "draft",
+    "options": [
+      "Hearing",
+      "Smell",
+      "Balance"
+    ]
+  },
+  {
+    "id": "Y029",
+    "concept": "psychosis",
+    "pattern": "exception",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 82,
+    "prompt": "Which item differs from the other two in symptom category in schizophrenia?",
+    "format": "choice",
+    "answer": "Reduced enjoyment",
+    "explanation": "Reduced enjoyment is a negative symptom. The others are positive symptoms.",
+    "status": "draft",
+    "options": [
+      "Reduced enjoyment",
+      "Delusion",
+      "Hearing a voice without a speaker"
+    ]
+  },
+  {
+    "id": "Y030",
+    "concept": "psychosis",
+    "pattern": "reverse",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 82,
+    "prompt": "Which disorder is commonly discussed using the distinction between positive and negative symptoms, including delusions and reduced motivation?",
+    "format": "short",
+    "answer": [
+      "schizophrenia"
+    ],
+    "explanation": "This distinction helps organize symptoms. It cannot establish a diagnosis by itself.",
+    "status": "draft"
+  }
+]

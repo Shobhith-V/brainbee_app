@@ -1,0 +1,312 @@
+{
+  "organization": {
+    "prompt": "Your hand jerks away from a hot pan. Who can send the first order to move?",
+    "options": [
+      "The spinal cord",
+      "Only the brain"
+    ],
+    "answer": 0,
+    "reason": "A short circuit through the spinal cord can trigger withdrawal while signals are still traveling to the brain.",
+    "teach": "Trace the trip from fingertip to muscle. Where does the signal branch off toward the brain?"
+  },
+  "hemispheres": {
+    "prompt": "A pianist plays a high note with her right pinky. Which side of her motor cortex does most of the directing?",
+    "options": [
+      "Right",
+      "Left"
+    ],
+    "answer": 1,
+    "reason": "Most fibers in this pathway cross sides in the lower brainstem. Now picture her playing a duet with herself, both hands at once.",
+    "teach": "What connects the two hemispheres as they coordinate the duet?"
+  },
+  "lobes": {
+    "prompt": "Close your eyes and imagine tracing the raised edge of a coin. Which lobe helps you feel the ridges?",
+    "options": [
+      "Parietal",
+      "Frontal"
+    ],
+    "answer": 0,
+    "reason": "Your frontal lobe helps direct the finger. Touch signals arrive in the parietal lobe, just across a groove from the motor strip.",
+    "teach": "Explain how moving a finger and feeling the coin involve neighboring strips of cortex."
+  },
+  "cerebellum": {
+    "prompt": "A player can lift a dart easily but keeps throwing past the board. What would you investigate first?",
+    "options": [
+      "Muscle strength",
+      "Timing and aim"
+    ],
+    "answer": 1,
+    "reason": "The player has plenty of force. The puzzle is how to tune it. The cerebellum helps adjust movement using errors.",
+    "teach": "How might missing a throw help with the next one?"
+  },
+  "brainstem": {
+    "prompt": "You fall asleep on a bus. Who keeps the rhythm of breathing going?",
+    "options": [
+      "Brainstem circuits",
+      "Your conscious motor plan"
+    ],
+    "answer": 0,
+    "reason": "Circuits in the medulla generate a breathing rhythm. The pons helps shape it. Try finding both on the diagram.",
+    "teach": "Name the three brainstem levels from the spinal cord upward."
+  },
+  "limbic": {
+    "prompt": "A patient gets better at drawing a star in a mirror but never remembers practicing. Could both things be true?",
+    "options": [
+      "No, practice requires remembering the lesson",
+      "Yes, skills and events can come apart"
+    ],
+    "answer": 1,
+    "reason": "Learning a skill and recalling yesterday’s practice rely on partly different circuits. Cases like this helped reveal what the hippocampus does.",
+    "teach": "Give a second example of a skill and an event you could remember separately."
+  },
+  "relay": {
+    "prompt": "Warm bread smells amazing. Does the first signal to smell cortex have to stop in the thalamus?",
+    "options": [
+      "Yes, like vision",
+      "No, smell has a different route"
+    ],
+    "answer": 1,
+    "reason": "Smell reaches primary olfactory cortex before a thalamic relay. Later stages can involve the thalamus.",
+    "teach": "How would you explain the difference between relaying a signal and regulating hunger?"
+  },
+  "protection": {
+    "prompt": "A model brain floats in a jar. Which real protection does the water represent?",
+    "options": [
+      "Cerebrospinal fluid",
+      "The meninges"
+    ],
+    "answer": 0,
+    "reason": "The liquid helps support the brain’s weight. The meninges are layers of tissue surrounding the brain and spinal cord.",
+    "teach": "What would you add to the jar to represent the meninges?"
+  },
+  "essentials": {
+    "prompt": "Two EEG traces are unlabeled. Which would you expect during deep, slow-wave sleep?",
+    "options": [
+      "Fast beta waves",
+      "Slow delta waves"
+    ],
+    "answer": 1,
+    "reason": "Delta waves take longer to complete a cycle. Imagine counting peaks across the same second on both traces.",
+    "teach": "Explain how you could tell the traces apart without their labels."
+  },
+  "challenge": {
+    "prompt": "A ball flashes past your eyes. You reach out and catch it. Can a single brain lobe take all the credit?",
+    "options": [
+      "Yes, the movement is one action",
+      "No, several regions cooperate"
+    ],
+    "answer": 1,
+    "reason": "Vision, reaching and correcting your aim happen so quickly that they feel like one event. Slow the catch down in your mind.",
+    "teach": "Tell the story of the catch using at least three brain regions."
+  },
+  "taste-buds": {
+    "prompt": "Would a drop of sugar water taste sweet on the side of the tongue?",
+    "options": [
+      "Yes",
+      "Only the tip detects sweetness"
+    ],
+    "answer": 0,
+    "reason": "The old tongue map is misleading. Taste buds in many regions can respond to sweet substances.",
+    "teach": "Explain what a taste bud contains to someone who thinks it’s a bump on the tongue."
+  },
+  "olfaction": {
+    "prompt": "A perfume contains several odor molecules. Does the brain need a single receptor just for that perfume?",
+    "options": [
+      "Yes, one per perfume",
+      "No, it can read a pattern"
+    ],
+    "answer": 1,
+    "reason": "Think of a piano chord. Different combinations of the same keys can make different sounds. Odor receptors work in combinations too.",
+    "teach": "What are the keys and the chord in this comparison?"
+  },
+  "flavor": {
+    "prompt": "Imagine eating a strawberry jelly bean with a stuffy nose. Which clue is likely to survive best?",
+    "options": [
+      "The strawberry aroma",
+      "The sweetness"
+    ],
+    "answer": 1,
+    "reason": "Sugar still reaches taste cells. Fewer airborne molecules reach smell receptors from the back of the mouth.",
+    "teach": "Why can two equally sweet candies taste so different?"
+  },
+  "neural-tube": {
+    "prompt": "Build an early nervous system out of paper. What should the edges of your flat sheet do?",
+    "options": [
+      "Fold up and meet",
+      "Stay flat and grow thicker"
+    ],
+    "answer": 0,
+    "reason": "A sheet of embryonic tissue bends into a groove and closes to form a tube. Roll a page loosely and look through the opening.",
+    "teach": "What develops from the walls of the tube, and what remains of the hollow space?"
+  },
+  "neural-migration": {
+    "prompt": "Two cortical neurons are born in sequence. In much of the developing cortex, which one ends up closer to the outer surface?",
+    "options": [
+      "The earlier one",
+      "The later one"
+    ],
+    "answer": 1,
+    "reason": "Many later arrivals travel past older neurons. Picture climbing past occupied floors to reach the newest floor.",
+    "teach": "What helps a migrating neuron find its way outward?"
+  },
+  "circuit-refinement": {
+    "prompt": "A developing circuit loses some connections. Could it become more precise?",
+    "options": [
+      "Yes",
+      "No, more is always better"
+    ],
+    "answer": 0,
+    "reason": "Pruning can remove redundant connections while useful ones strengthen. Think of erasing extra sketch lines to sharpen a drawing.",
+    "teach": "How is losing a synapse different from losing a neuron?"
+  },
+  "brain-structure": {
+    "prompt": "You want to compare the shapes of two hippocampi. Which record would you ask for?",
+    "options": [
+      "A structural MRI",
+      "A scalp EEG"
+    ],
+    "answer": 0,
+    "reason": "An MRI gives you anatomical slices. An EEG is a changing electrical trace. Try sketching what each result might look like.",
+    "teach": "What would you measure on the slices?"
+  },
+  "functional-imaging": {
+    "prompt": "A colorful fMRI map lights up as someone reads. What did the scanner actually pick up in a typical BOLD experiment?",
+    "options": [
+      "Individual spikes",
+      "A change related to blood oxygenation"
+    ],
+    "answer": 1,
+    "reason": "Active tissue changes its demand for energy. Blood flow and oxygenation change too, with a delay.",
+    "teach": "Why would the brightest patch be a poor stopwatch for a single spike?"
+  },
+  "research-methods": {
+    "prompt": "A lab wants to know whether two responses are 40 milliseconds apart. Which tool has the better clock?",
+    "options": [
+      "EEG",
+      "Standard fMRI"
+    ],
+    "answer": 0,
+    "reason": "EEG tracks electrical changes on a millisecond scale. The blood response used in fMRI is slower.",
+    "teach": "What might the lab give up by choosing the faster tool?"
+  },
+  "alarm": {
+    "prompt": "The school speaker crackles just before a loud alarm. A week later, the crackle alone makes you tense. What changed?",
+    "options": [
+      "The crackle had to get louder",
+      "The crackle acquired meaning"
+    ],
+    "answer": 1,
+    "reason": "An ordinary sound can become a warning through experience. Your body can start preparing before the next sound arrives.",
+    "teach": "Invent a different sound that might become a learned warning."
+  },
+  "fast-stress": {
+    "prompt": "You’re still on the starting line, yet your heart is already pounding. Must your muscles have started running?",
+    "options": [
+      "No, anticipation can be enough",
+      "Yes, it only follows exercise"
+    ],
+    "answer": 0,
+    "reason": "Your nervous system can prepare for action ahead of time. Look for the fast route to the heart.",
+    "teach": "How could your heart race before the starting signal?"
+  },
+  "feedback": {
+    "prompt": "Cortisol rises. In a working feedback loop, what happens to the brain’s order to make more?",
+    "options": [
+      "It gets stronger",
+      "It gets quieter"
+    ],
+    "answer": 1,
+    "reason": "Like a thermostat sensing warmth, the system can reduce its own drive. Follow the messages back to their source.",
+    "teach": "Trace the stress signal down to the adrenal cortex and explain how it slows itself down."
+  },
+  "prediction": {
+    "prompt": "Two friends each get one snack. Only one is disappointed. Can the same reward be a pleasant surprise and a letdown?",
+    "options": [
+      "Yes, if expectations differ",
+      "No, the reward is identical"
+    ],
+    "answer": 0,
+    "reason": "The missing clue is what each friend expected. Try keeping the payout fixed while you change the prediction.",
+    "teach": "Make one snack produce a positive, zero and negative prediction error."
+  },
+  "reinforcement": {
+    "prompt": "A buzzing stops when you tap a button. Next time you tap faster. Did removing something reinforce the tap?",
+    "options": [
+      "No, you need a prize",
+      "Yes, relief can teach"
+    ],
+    "answer": 1,
+    "reason": "The tap became more likely. Removing an unpleasant sound can reinforce behavior. The word negative here means something was removed.",
+    "teach": "Give an example where relief makes an action more likely."
+  },
+  "adaptation": {
+    "prompt": "A research report says the same dose now has a smaller effect. What observation has it described?",
+    "options": [
+      "Tolerance",
+      "Withdrawal"
+    ],
+    "answer": 0,
+    "reason": "The comparison is between effects of the same dose over time. Withdrawal describes symptoms after reducing or stopping a substance.",
+    "teach": "Why does tolerance alone tell us too little to identify addiction?"
+  },
+  "stroke": {
+    "prompt": "A tiny branch of a water pipe is blocked. Which garden beds lose their supply first?",
+    "options": [
+      "Those before the blockage",
+      "Those downstream"
+    ],
+    "answer": 1,
+    "reason": "Blood vessels branch too. A blocked artery puts tissue that depends on its downstream supply at risk.",
+    "teach": "How does a blocked vessel differ from one that ruptures?"
+  },
+  "parkinson": {
+    "prompt": "In a film, a character with Parkinson’s takes a long time to start walking. A viewer says the muscles must be weak. Is that the only explanation?",
+    "options": [
+      "No, starting movement can be hard",
+      "Yes, speed always measures strength"
+    ],
+    "answer": 0,
+    "reason": "Movement circuits help initiate and scale actions. Slowness and weakness describe different observations.",
+    "teach": "Connect the substantia nigra to a change in movement using the word dopamine."
+  },
+  "alzheimers": {
+    "prompt": "Two labels fell off a drawing of Alzheimer’s disease. Which belongs outside the neurons?",
+    "options": [
+      "Tau tangles",
+      "Amyloid plaques"
+    ],
+    "answer": 1,
+    "reason": "Plaques accumulate between cells. Tangles form inside neurons. Draw a cell outline before adding either label.",
+    "teach": "Where would you draw tau and amyloid on a second, blank diagram?"
+  },
+  "alarm-loop": {
+    "prompt": "A shopkeeper thinks “What if the door is open?” and repeatedly goes back to check. Which part could a passerby see?",
+    "options": [
+      "The checking",
+      "The intrusive thought"
+    ],
+    "answer": 0,
+    "reason": "You can see the trip back to the door. You would have to ask about the thought, the distress and the reason for checking.",
+    "teach": "Explain the difference between the doubt and the ritual without labeling the person."
+  },
+  "mood": {
+    "prompt": "A musician is awake at 3 a.m. Which extra clue would help you understand her sleep better?",
+    "options": [
+      "What instrument she plays",
+      "Whether she feels tired and how long this has lasted"
+    ],
+    "answer": 1,
+    "reason": "A single late night could mean a deadline, a noisy street or a hundred other things. Look for a change over time.",
+    "teach": "Tell two different stories that could lead to the same late-night photo."
+  },
+  "psychosis": {
+    "prompt": "An editor sees “positive symptom” and adds a smiley face. Should it stay?",
+    "options": [
+      "No, positive means something is added",
+      "Yes, it means an improvement"
+    ],
+    "answer": 0,
+    "reason": "Here plus and minus describe changes in experience. Neither tells you how a person feels about the change.",
+    "teach": "Explain the plus and minus signs to the editor using one example of each."
+  }
+}

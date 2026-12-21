@@ -1,0 +1,251 @@
+[
+  {
+    "id": "stroke",
+    "title": "What happens downstream?",
+    "goal": "Predict how a blocked or broken blood vessel can affect a brain circuit.",
+    "intro": "A town has two water emergencies. In one street, a pipe is blocked. In another, a pipe bursts. Both streets can lose their water supply, but only one has water pouring into the surroundings.",
+    "example": "A similar distinction matters in the brain. Ischemic stroke usually involves a blockage. Hemorrhagic stroke involves bleeding from a vessel. The damaged area helps explain which functions change.",
+    "focus": {
+      "term": "If this happens outside class",
+      "detail": "Sudden face drooping, arm weakness or speech difficulty can signal a stroke. Call emergency services immediately, even if the signs go away. A quiz cannot tell which type of stroke someone is having."
+    },
+    "refs": [
+      "BF97",
+      "NS50"
+    ],
+    "practice": [
+      "K001",
+      "K002",
+      "K003",
+      "K004",
+      "K005",
+      "K006",
+      "K007",
+      "K008",
+      "K009",
+      "K010"
+    ],
+    "explore": [
+      {
+        "term": "Supply",
+        "detail": "Blood brings oxygen and glucose. A sudden interruption limits energy for maintaining ion gradients. Excess glutamate can contribute to cell injury."
+      },
+      {
+        "term": "Location",
+        "detail": "Most fine movements of the right hand depend heavily on left motor cortex. An injury there can affect the opposite hand, while a different site may affect vision."
+      },
+      {
+        "term": "Timing",
+        "detail": "A transient ischemic attack (TIA) can cause temporary stroke-like symptoms. Symptoms ending does not mean the event can safely be ignored."
+      }
+    ],
+    "cues": [
+      {
+        "hook": "Blocked or broken",
+        "link": "Draw a tube. Put a plug inside one copy and a tear in the other.",
+        "prompt": "Which drawing represents hemorrhage?",
+        "answer": "The tear. Blood escapes from the vessel."
+      },
+      {
+        "hook": "Two passengers",
+        "link": "Picture oxygen and glucose arriving together in a delivery truck.",
+        "prompt": "Which two supplies does brain tissue need to keep making energy?",
+        "answer": "Oxygen and glucose."
+      },
+      {
+        "hook": "Cross the map",
+        "link": "Point from the left motor strip across to the right hand.",
+        "prompt": "Which hand might be affected by injury to the left hand area?",
+        "answer": "The right hand. Location helps explain the effect."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Which drawing specifically illustrates a hemorrhage?",
+        "answer": "Blood outside a ruptured vessel",
+        "other": [
+          "An intact artery with a plug",
+          "An open vessel carrying blood"
+        ],
+        "why": "Hemorrhage means bleeding."
+      },
+      {
+        "prompt": "Why does location matter as well as blood flow?",
+        "answer": "Different circuits support different functions",
+        "other": [
+          "Only the volume of tissue affected predicts the lost ability",
+          "Every region contributes equally to each task"
+        ],
+        "why": "Interrupting different pathways can change different abilities."
+      }
+    ]
+  },
+  {
+    "id": "parkinson",
+    "title": "When the first step takes longer",
+    "goal": "Connect a clue about movement to a chemical messenger and a circuit.",
+    "intro": "Try to imagine two very different observations. One person takes longer to get moving. Another reaches quickly but consistently overshoots the target. A stopwatch records time. A target records accuracy.",
+    "example": "Slowness of movement is called bradykinesia. It is a key feature of Parkinson’s disease. A problem with aiming may instead point a researcher toward coordination circuits. Neither observation alone supplies a diagnosis.",
+    "focus": {
+      "term": "Beyond a tremor",
+      "detail": "People differ. Some have a resting tremor, others have more stiffness or slowness. Changes in sleep or smell can occur too. A short description cannot capture an individual’s experience."
+    },
+    "refs": [
+      "BF32",
+      "BF102",
+      "BF103",
+      "BF104"
+    ],
+    "practice": [
+      "K011",
+      "K012",
+      "K013",
+      "K014",
+      "K015",
+      "K016",
+      "K017",
+      "K018",
+      "K019",
+      "K020"
+    ],
+    "explore": [
+      {
+        "term": "Source",
+        "detail": "Dopamine-producing cells in part of the substantia nigra, in the midbrain, progressively degenerate in Parkinson’s disease."
+      },
+      {
+        "term": "Destination",
+        "detail": "Many of these cells project to the striatum, part of the basal ganglia. Reduced dopamine changes how movement circuits select and scale actions."
+      },
+      {
+        "term": "Under the microscope",
+        "detail": "Lewy bodies are inclusions found inside neurons in many cases. They contain aggregates of a protein called alpha-synuclein."
+      }
+    ],
+    "cues": [
+      {
+        "hook": "Brady puts on the brakes",
+        "link": "Brady means slow. Kinesis means movement.",
+        "prompt": "What does bradykinesia describe?",
+        "answer": "Slowness of movement."
+      },
+      {
+        "hook": "Start and stop on the S line",
+        "link": "Write Substantia nigra on the left and Striatum on the right. Label the arrow between them.",
+        "prompt": "Which messenger travels along this pathway?",
+        "answer": "Dopamine signals from the substantia nigra to the striatum."
+      },
+      {
+        "hook": "Inside the cell",
+        "link": "Draw a circle inside a neuron and label it Lewy.",
+        "prompt": "Which protein is prominent in a Lewy body?",
+        "answer": "Alpha-synuclein."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "A clue asks for the source of a dopamine pathway rather than its target. Which fits?",
+        "answer": "Substantia nigra",
+        "other": [
+          "Striatum",
+          "Motor end plate"
+        ],
+        "why": "The cell bodies of this projection lie in the midbrain."
+      },
+      {
+        "prompt": "Which measurement best tests slowness rather than accuracy?",
+        "answer": "Time to perform repeated finger taps",
+        "other": [
+          "Distance from the center of a target",
+          "Color discrimination"
+        ],
+        "why": "Tapping time captures speed. Aim error measures something else."
+      }
+    ]
+  },
+  {
+    "id": "alzheimers",
+    "title": "Where did the memory go?",
+    "goal": "Distinguish an everyday lapse, a pattern of difficulty and a tissue finding.",
+    "intro": "A student forgets where they left a notebook, then retraces their steps and finds it. A textbook describes a person who has increasing difficulty forming new memories over months. What important information does the second story add?",
+    "example": "The pattern over time matters. Alzheimer’s disease can disrupt the formation of new memories and eventually many daily activities. Forgetting a single item is not enough to identify a disease.",
+    "focus": {
+      "term": "Two scales",
+      "detail": "At the scale of behavior, ask what changed in everyday life. At the scale of cells, ask where a protein accumulated. A microscopic finding and a person’s abilities are different kinds of evidence."
+    },
+    "refs": [
+      "BF35",
+      "BF99",
+      "BF100",
+      "BF101",
+      "BF103",
+      "NS52"
+    ],
+    "practice": [
+      "K021",
+      "K022",
+      "K023",
+      "K024",
+      "K025",
+      "K026",
+      "K027",
+      "K028",
+      "K029",
+      "K030"
+    ],
+    "explore": [
+      {
+        "term": "Networks",
+        "detail": "The hippocampus and nearby temporal regions help form new episodic memories. Damage there can make recent events particularly hard to recall."
+      },
+      {
+        "term": "Plaques",
+        "detail": "Beta-amyloid fragments can clump together outside neurons. A plaque on its own does not tell you what someone can remember."
+      },
+      {
+        "term": "Tangles",
+        "detail": "Tau normally helps stabilize microtubules, part of a cell’s internal transport system. Abnormal tau can collect in tangles inside neurons."
+      }
+    ],
+    "cues": [
+      {
+        "hook": "Plaques on the pavement",
+        "link": "Draw two houses for neurons. Put a patch of paving between them.",
+        "prompt": "Where are amyloid plaques relative to neurons?",
+        "answer": "Outside cells, between neurons."
+      },
+      {
+        "hook": "Tangled tracks",
+        "link": "Imagine the tracks inside a toy train set getting tangled.",
+        "prompt": "Which protein normally helps stabilize microtubules?",
+        "answer": "Tau. Tau tangles form inside neurons."
+      },
+      {
+        "hook": "Yesterday’s diary",
+        "link": "Picture a diary with a blank page for yesterday even though old pages remain.",
+        "prompt": "Which area helps form memories for recent events?",
+        "answer": "The hippocampus and connected regions."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "Which finding belongs inside the neuron?",
+        "answer": "A tau tangle",
+        "other": [
+          "An extracellular plaque",
+          "A clot in a nearby artery"
+        ],
+        "why": "Tau tangles build up within neurons."
+      },
+      {
+        "prompt": "Why can’t a single memory lapse identify Alzheimer’s disease?",
+        "answer": "It gives no pattern of change or impact over time",
+        "other": [
+          "The illness affects only memories from childhood",
+          "The illness leaves recent memories intact"
+        ],
+        "why": "Clinicians evaluate history, function and other evidence together."
+      }
+    ]
+  }
+]

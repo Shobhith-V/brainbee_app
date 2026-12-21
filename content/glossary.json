@@ -1,0 +1,887 @@
+[
+  {
+    "page": 122,
+    "term": "Acetylcholine",
+    "definition": "A transmitter used at skeletal muscle junctions and in circuits for attention and memory."
+  },
+  {
+    "page": 122,
+    "term": "Action Potential",
+    "definition": "A brief self-propagating change in membrane voltage triggered at threshold."
+  },
+  {
+    "page": 122,
+    "term": "Addiction",
+    "definition": "A disorder involving compulsive substance use or behavior despite harmful consequences."
+  },
+  {
+    "page": 122,
+    "term": "Adenosine",
+    "definition": "A signaling molecule that contributes to sleep pressure and whose receptors caffeine blocks."
+  },
+  {
+    "page": 122,
+    "term": "Adrenal Gland",
+    "definition": "One of two glands above the kidneys with a steroid-producing cortex and catecholamine-producing medulla."
+  },
+  {
+    "page": 122,
+    "term": "Alzheimer’s Disease (AD)",
+    "definition": "A progressive disease often beginning with impaired recent memory and associated with amyloid and tau pathology."
+  },
+  {
+    "page": 122,
+    "term": "Amnesia",
+    "definition": "Impaired ability to form new memories or recall earlier ones."
+  },
+  {
+    "page": 122,
+    "term": "Amygdala",
+    "definition": "A group of temporal lobe nuclei important for emotional learning and detecting significance."
+  },
+  {
+    "page": 122,
+    "term": "Amyotrophic Lateral Sclerosis (ALS)",
+    "definition": "A degenerative disease of upper and lower motor neurons that progressively weakens voluntary muscles."
+  },
+  {
+    "page": 122,
+    "term": "Analgesic",
+    "definition": "A substance that reduces pain."
+  },
+  {
+    "page": 122,
+    "term": "Anxiety",
+    "definition": "Anticipation of threat accompanied by worry or physical readiness."
+  },
+  {
+    "page": 122,
+    "term": "Aphasia",
+    "definition": "An acquired impairment of language production or comprehension."
+  },
+  {
+    "page": 122,
+    "term": "Apoptosis",
+    "definition": "A regulated process of cellular self-destruction during development and other conditions."
+  },
+  {
+    "page": 122,
+    "term": "Arousal",
+    "definition": "A state of physiological or mental activation and readiness to respond."
+  },
+  {
+    "page": 122,
+    "term": "Astrocyte",
+    "definition": "A glial cell that regulates extracellular chemicals and supports neural and vascular function."
+  },
+  {
+    "page": 122,
+    "term": "Attention",
+    "definition": "Selection of some information for prioritized processing."
+  },
+  {
+    "page": 122,
+    "term": "Attention Deficit Hyperactivity Disorder (ADHD)",
+    "definition": "A developmental condition involving persistent impairing inattention and/or hyperactivity and impulsivity."
+  },
+  {
+    "page": 122,
+    "term": "Auditory Nerve",
+    "definition": "The cochlear division of cranial nerve VIII carrying sound information toward the brainstem."
+  },
+  {
+    "page": 122,
+    "term": "Autism Spectrum Disorder (ASD)",
+    "definition": "A developmental condition involving social communication differences and restricted or repetitive behaviors or interests."
+  },
+  {
+    "page": 122,
+    "term": "Autonomic Nervous System",
+    "definition": "The system regulating functions such as heart rate, digestion and gland activity."
+  },
+  {
+    "page": 122,
+    "term": "Axon",
+    "definition": "A projection that carries a neuron’s output toward target cells."
+  },
+  {
+    "page": 122,
+    "term": "Axon Terminal",
+    "definition": "The ending of a neuronal output branch where transmitter can be released."
+  },
+  {
+    "page": 122,
+    "term": "Basal Ganglia",
+    "definition": "Interconnected deep nuclei involved in action selection, habits and reward."
+  },
+  {
+    "page": 122,
+    "term": "Benzodiazepines",
+    "definition": "Drugs that enhance the effect of GABA at certain GABA-A receptors."
+  },
+  {
+    "page": 122,
+    "term": "Blood-Brain Barrier",
+    "definition": "Selective interface formed largely by tightly joined endothelial cells of brain capillaries."
+  },
+  {
+    "page": 122,
+    "term": "Brain Waves",
+    "definition": "Rhythmic population activity observable in recordings such as EEG."
+  },
+  {
+    "page": 122,
+    "term": "Brain-Derived Neurotrophic Factor (BDNF)",
+    "definition": "A growth-related protein supporting neuronal survival and changes in synaptic strength."
+  },
+  {
+    "page": 123,
+    "term": "Brainstem",
+    "definition": "Midbrain, pons and medulla together, connecting higher regions with the spinal cord."
+  },
+  {
+    "page": 123,
+    "term": "Broca’s Area",
+    "definition": "A region of the usually left inferior frontal cortex associated with speech and language production."
+  },
+  {
+    "page": 123,
+    "term": "Cell Body",
+    "definition": "The part of a neuron containing its nucleus and much of its metabolic machinery."
+  },
+  {
+    "page": 123,
+    "term": "Central Nervous System",
+    "definition": "The brain and spinal cord together."
+  },
+  {
+    "page": 123,
+    "term": "Cerebellum",
+    "definition": "A hindbrain structure that calibrates movement, balance and motor learning."
+  },
+  {
+    "page": 123,
+    "term": "Cerebral Cortex",
+    "definition": "Folded outer gray matter of the cerebral hemispheres."
+  },
+  {
+    "page": 123,
+    "term": "Cerebrum",
+    "definition": "The paired hemispheres including cortex, underlying white matter and deep nuclei."
+  },
+  {
+    "page": 123,
+    "term": "Circadian Rhythms",
+    "definition": "Biological cycles lasting approximately one day."
+  },
+  {
+    "page": 123,
+    "term": "Cochlea",
+    "definition": "The coiled inner-ear organ that converts vibrations into auditory signals."
+  },
+  {
+    "page": 123,
+    "term": "Cognitive Behavioral Therapy",
+    "definition": "Psychotherapy that works on patterns of thinking and behavior."
+  },
+  {
+    "page": 123,
+    "term": "Computational Neuroscience",
+    "definition": "Use of mathematical and computer models to study nervous system function."
+  },
+  {
+    "page": 123,
+    "term": "Cones",
+    "definition": "Retinal photoreceptors supporting color vision and fine detail in bright light."
+  },
+  {
+    "page": 123,
+    "term": "Corpus Callosum",
+    "definition": "A broad bundle of axons linking the cerebral hemispheres."
+  },
+  {
+    "page": 123,
+    "term": "Cortisol",
+    "definition": "A glucocorticoid from the adrenal cortex involved in metabolism and stress feedback."
+  },
+  {
+    "page": 123,
+    "term": "Cranial Nerves",
+    "definition": "Twelve pairs of nerves connected directly to the brain, including the brainstem."
+  },
+  {
+    "page": 123,
+    "term": "Critical Period",
+    "definition": "A developmental window when specific input is essential for typical development of a function."
+  },
+  {
+    "page": 123,
+    "term": "Declarative Memory",
+    "definition": "Consciously reportable knowledge of facts and events."
+  },
+  {
+    "page": 123,
+    "term": "Default Mode Network",
+    "definition": "Interacting regions often engaged during internally directed thought and remembering."
+  },
+  {
+    "page": 123,
+    "term": "Dementia",
+    "definition": "Decline in cognitive function sufficient to interfere with independent daily life."
+  },
+  {
+    "page": 123,
+    "term": "Dendrite",
+    "definition": "A branching neuronal process that receives many synaptic inputs."
+  },
+  {
+    "page": 123,
+    "term": "Depolarization",
+    "definition": "A shift of membrane voltage toward a less negative value."
+  },
+  {
+    "page": 123,
+    "term": "Depression",
+    "definition": "A mood disorder involving sustained low mood or diminished interest with other symptoms."
+  },
+  {
+    "page": 123,
+    "term": "Dopamine",
+    "definition": "A catecholamine transmitter involved in movement, motivation and reward learning."
+  },
+  {
+    "page": 123,
+    "term": "Down Syndrome",
+    "definition": "A genetic condition caused by extra chromosome 21 material."
+  },
+  {
+    "page": 123,
+    "term": "Dyslexia",
+    "definition": "A learning disorder affecting accurate or fluent word reading and spelling."
+  },
+  {
+    "page": 123,
+    "term": "Electroencephalography (EEG)",
+    "definition": "Recording brain electrical activity using electrodes, often on the scalp."
+  },
+  {
+    "page": 123,
+    "term": "Endorphins",
+    "definition": "Endogenous opioid peptides that help modulate pain."
+  },
+  {
+    "page": 123,
+    "term": "Epilepsy",
+    "definition": "A condition with an enduring predisposition to epileptic seizures."
+  },
+  {
+    "page": 124,
+    "term": "Epinephrine",
+    "definition": "Another name for adrenaline, a hormone released by the adrenal medulla during rapid stress responses."
+  },
+  {
+    "page": 124,
+    "term": "Episodic Memory",
+    "definition": "Memory for particular events with a time and place."
+  },
+  {
+    "page": 124,
+    "term": "Estrogen",
+    "definition": "A group of steroid hormones involved in reproduction, development and brain function."
+  },
+  {
+    "page": 124,
+    "term": "Excitation",
+    "definition": "An influence increasing the likelihood of neuronal firing."
+  },
+  {
+    "page": 124,
+    "term": "Excitatory",
+    "definition": "Describes a signal that makes a target cell more likely to fire."
+  },
+  {
+    "page": 124,
+    "term": "Executive Function",
+    "definition": "Control processes including working memory, inhibition and switching rules."
+  },
+  {
+    "page": 124,
+    "term": "Forebrain",
+    "definition": "The developmental division including cerebral hemispheres, thalamus and hypothalamus."
+  },
+  {
+    "page": 124,
+    "term": "Fovea",
+    "definition": "The central retinal region with high cone density and sharp visual detail."
+  },
+  {
+    "page": 124,
+    "term": "Fragile X Syndrome",
+    "definition": "An inherited developmental condition commonly caused by a repeat expansion that silences FMR1."
+  },
+  {
+    "page": 124,
+    "term": "Frontal Lobe",
+    "definition": "The anterior cortical region important for planning, movement and aspects of language."
+  },
+  {
+    "page": 124,
+    "term": "Functional Magnetic Resonance Imaging (fMRI)",
+    "definition": "An imaging method commonly estimating regional activity through blood oxygenation changes."
+  },
+  {
+    "page": 124,
+    "term": "Gamma-Aminobutyric Acid (GABA)",
+    "definition": "A major inhibitory transmitter in the mature brain."
+  },
+  {
+    "page": 124,
+    "term": "Glia",
+    "definition": "Nervous system cells supporting insulation, chemical balance, immune defense and other functions."
+  },
+  {
+    "page": 124,
+    "term": "Glucocorticoid Hormones",
+    "definition": "Steroid hormones including cortisol that influence metabolism and stress responses."
+  },
+  {
+    "page": 124,
+    "term": "Glutamate",
+    "definition": "The main excitatory transmitter in the mammalian CNS."
+  },
+  {
+    "page": 124,
+    "term": "Gray Matter",
+    "definition": "Tissue rich in cell bodies, dendrites and synapses."
+  },
+  {
+    "page": 124,
+    "term": "Growth Cone",
+    "definition": "A sensing, steering structure at the tip of a growing neuronal process."
+  },
+  {
+    "page": 124,
+    "term": "Hair Cells",
+    "definition": "Inner-ear receptor cells with movable bundles that transduce mechanical stimuli."
+  },
+  {
+    "page": 124,
+    "term": "Hindbrain",
+    "definition": "The developmental division giving rise to medulla, pons and cerebellum."
+  },
+  {
+    "page": 124,
+    "term": "Hippocampus",
+    "definition": "Medial temporal structure important for forming event memories and representing space."
+  },
+  {
+    "page": 124,
+    "term": "Histamine",
+    "definition": "A signaling molecule used by wake-promoting hypothalamic neurons and in immune responses."
+  },
+  {
+    "page": 124,
+    "term": "Homeostasis",
+    "definition": "Feedback regulation of internal conditions within useful limits."
+  },
+  {
+    "page": 124,
+    "term": "Hormones",
+    "definition": "Chemical messengers released into circulation to influence cells with suitable receptors."
+  },
+  {
+    "page": 124,
+    "term": "Huntington’s Disease",
+    "definition": "Inherited degeneration linked to expanded CAG repeats in HTT and often involving chorea."
+  },
+  {
+    "page": 124,
+    "term": "Hyperpolarization",
+    "definition": "A shift of membrane potential toward a more negative value."
+  },
+  {
+    "page": 124,
+    "term": "Hypothalamus",
+    "definition": "A region below the thalamus coordinating endocrine, autonomic and motivated behavior."
+  },
+  {
+    "page": 124,
+    "term": "Inhibition",
+    "definition": "An influence reducing the likelihood of neuronal firing."
+  },
+  {
+    "page": 124,
+    "term": "Inhibitory",
+    "definition": "Describes a signal that makes a target cell less likely to fire."
+  },
+  {
+    "page": 124,
+    "term": "Insomnia",
+    "definition": "Persistent difficulty initiating or maintaining sleep despite adequate opportunity, with daytime consequences."
+  },
+  {
+    "page": 125,
+    "term": "Interneuron",
+    "definition": "A neuron linking other neurons, often within a local circuit."
+  },
+  {
+    "page": 125,
+    "term": "Involuntary Movement",
+    "definition": "An action occurring without conscious initiation, such as a stretch reflex."
+  },
+  {
+    "page": 125,
+    "term": "Ion Channel",
+    "definition": "A membrane protein forming a selective passage for charged particles."
+  },
+  {
+    "page": 125,
+    "term": "Limbic System",
+    "definition": "A historical grouping of interconnected regions involved in emotion, memory and motivation."
+  },
+  {
+    "page": 125,
+    "term": "Long-Term Memory",
+    "definition": "Memory persisting beyond brief active maintenance, sometimes for a lifetime."
+  },
+  {
+    "page": 125,
+    "term": "Long-Term Potentiation (LTP)",
+    "definition": "A lasting increase in synaptic strength following particular activity patterns."
+  },
+  {
+    "page": 125,
+    "term": "Magnetic Resonance Imaging (MRI)",
+    "definition": "Imaging based on magnetic fields and radiofrequency signals, often used to resolve soft tissue structure."
+  },
+  {
+    "page": 125,
+    "term": "Magnetoencephalography (MEG)",
+    "definition": "Recording tiny magnetic fields arising from electrical activity in the brain."
+  },
+  {
+    "page": 125,
+    "term": "Medulla",
+    "definition": "The lowest brainstem region, important in breathing and cardiovascular regulation."
+  },
+  {
+    "page": 125,
+    "term": "Melatonin",
+    "definition": "A pineal hormone signaling biological night."
+  },
+  {
+    "page": 125,
+    "term": "Membrane Potential",
+    "definition": "Voltage difference between the inside and outside of a cell."
+  },
+  {
+    "page": 125,
+    "term": "Mentalization",
+    "definition": "Inferring thoughts, feelings and intentions in oneself or others."
+  },
+  {
+    "page": 125,
+    "term": "Microglia",
+    "definition": "Resident immune cells of the CNS that survey tissue and remove debris."
+  },
+  {
+    "page": 125,
+    "term": "Midbrain",
+    "definition": "Upper brainstem region containing orienting circuits and dopamine-producing nuclei."
+  },
+  {
+    "page": 125,
+    "term": "Migration",
+    "definition": "Movement of developing cells from their birthplace toward a destination."
+  },
+  {
+    "page": 125,
+    "term": "Mitochondria",
+    "definition": "Cellular organelles producing much of the ATP needed for neural activity."
+  },
+  {
+    "page": 125,
+    "term": "Mood",
+    "definition": "An emotional state lasting longer than a brief reaction."
+  },
+  {
+    "page": 125,
+    "term": "Motor Cortex",
+    "definition": "Cortical areas involved in preparing or directing movement."
+  },
+  {
+    "page": 125,
+    "term": "Motor Neuron",
+    "definition": "A nerve cell carrying commands toward muscles, directly or through lower motor neurons."
+  },
+  {
+    "page": 125,
+    "term": "Motor Unit",
+    "definition": "One lower motor neuron and all the skeletal muscle fibers it innervates."
+  },
+  {
+    "page": 125,
+    "term": "Myelin",
+    "definition": "Lipid-rich wrapping around axons that speeds impulse conduction."
+  },
+  {
+    "page": 125,
+    "term": "Narcolepsy",
+    "definition": "A disorder of sleep-wake regulation involving excessive daytime sleepiness and sometimes cataplexy."
+  },
+  {
+    "page": 125,
+    "term": "Nerve Growth Factor (NGF)",
+    "definition": "A protein supporting the growth and survival of certain neurons."
+  },
+  {
+    "page": 125,
+    "term": "Neurodegeneration",
+    "definition": "Progressive deterioration of neuronal structure or function."
+  },
+  {
+    "page": 125,
+    "term": "Neurogenesis",
+    "definition": "Formation of new neurons from precursor cells."
+  },
+  {
+    "page": 125,
+    "term": "Neuromodulator",
+    "definition": "A chemical signal that alters how cells or circuits respond to other inputs."
+  },
+  {
+    "page": 125,
+    "term": "Neuron",
+    "definition": "An electrically excitable cell specialized for processing and transmitting information."
+  },
+  {
+    "page": 125,
+    "term": "Neurotransmitters",
+    "definition": "Chemical messengers released by neurons to affect target cells."
+  },
+  {
+    "page": 125,
+    "term": "Neurotransmitter Receptors",
+    "definition": "Proteins that recognize chemical signals from neurons and trigger a cellular response."
+  },
+  {
+    "page": 125,
+    "term": "Nociceptors",
+    "definition": "Sensory receptors responding to potentially tissue-damaging stimuli."
+  },
+  {
+    "page": 125,
+    "term": "Nodes of Ranvier",
+    "definition": "Exposed gaps between myelin segments where spikes regenerate."
+  },
+  {
+    "page": 125,
+    "term": "Nondeclarative Memory",
+    "definition": "Learning expressed in performance, habits or conditioned responses without requiring conscious recall."
+  },
+  {
+    "page": 125,
+    "term": "Norepinephrine",
+    "definition": "Also called noradrenaline, a transmitter involved in alertness and sympathetic signaling."
+  },
+  {
+    "page": 125,
+    "term": "Nucleus Accumbens",
+    "definition": "A ventral striatal region involved in motivation and reward learning."
+  },
+  {
+    "page": 126,
+    "term": "Obsessive-compulsive Disorder",
+    "definition": "A condition involving distressing obsessions, compulsions or both that consume time or impair daily life."
+  },
+  {
+    "page": 126,
+    "term": "Occipital Lobes",
+    "definition": "Posterior cortical regions specializing in visual processing."
+  },
+  {
+    "page": 126,
+    "term": "Olfactory Bulbs",
+    "definition": "Forebrain structures receiving input from smell receptor neurons."
+  },
+  {
+    "page": 126,
+    "term": "Oligodendrocyte",
+    "definition": "A glial cell that can myelinate segments of several CNS axons."
+  },
+  {
+    "page": 126,
+    "term": "Opioids",
+    "definition": "Substances acting on opioid receptors, including naturally produced peptides and some analgesics."
+  },
+  {
+    "page": 126,
+    "term": "Optic Chiasm",
+    "definition": "The junction where fibers from the nasal halves of the retinas cross."
+  },
+  {
+    "page": 126,
+    "term": "Optic Nerve",
+    "definition": "The bundle of retinal ganglion cell axons carrying visual signals from an eye."
+  },
+  {
+    "page": 126,
+    "term": "Orexin",
+    "definition": "Hypothalamic peptide also called hypocretin that helps stabilize wakefulness."
+  },
+  {
+    "page": 126,
+    "term": "Oxytocin",
+    "definition": "A hypothalamic peptide involved in milk ejection, uterine contractions and social processes."
+  },
+  {
+    "page": 126,
+    "term": "Pain",
+    "definition": "An unpleasant sensory and emotional experience associated with or resembling that of tissue damage."
+  },
+  {
+    "page": 126,
+    "term": "Paralysis",
+    "definition": "Loss of voluntary movement in part of the body."
+  },
+  {
+    "page": 126,
+    "term": "Parasympathetic Branch",
+    "definition": "Autonomic division that often slows the heart and promotes digestion."
+  },
+  {
+    "page": 126,
+    "term": "Parietal Lobes",
+    "definition": "Cortical regions important for bodily sensation, attention and spatial relationships."
+  },
+  {
+    "page": 126,
+    "term": "Parkinson’s Disease (PD)",
+    "definition": "A progressive disorder involving loss of nigral dopamine neurons and slowing of movement."
+  },
+  {
+    "page": 126,
+    "term": "Peripheral Nervous System",
+    "definition": "Nerves and ganglia outside the brain and spinal cord."
+  },
+  {
+    "page": 126,
+    "term": "Photoreceptors",
+    "definition": "Cells such as rods and cones that convert light into electrical responses."
+  },
+  {
+    "page": 126,
+    "term": "Pineal Gland",
+    "definition": "Small endocrine structure secreting melatonin under circadian control."
+  },
+  {
+    "page": 126,
+    "term": "Pituitary Gland",
+    "definition": "Endocrine gland below the hypothalamus with distinct anterior and posterior lobes."
+  },
+  {
+    "page": 126,
+    "term": "Plasticity",
+    "definition": "Capacity of the nervous system to change its connections or function."
+  },
+  {
+    "page": 126,
+    "term": "Pons",
+    "definition": "Brainstem region between midbrain and medulla involved in sleep, breathing and cerebellar communication."
+  },
+  {
+    "page": 126,
+    "term": "Positron Emission Tomography (PET)",
+    "definition": "Imaging that maps the distribution of a positron-emitting tracer."
+  },
+  {
+    "page": 126,
+    "term": "Postsynaptic Neuron",
+    "definition": "The receiving nerve cell at a synapse."
+  },
+  {
+    "page": 126,
+    "term": "Prefrontal Cortex (PFC)",
+    "definition": "Anterior frontal areas supporting planning, working memory and flexible control."
+  },
+  {
+    "page": 126,
+    "term": "Presynaptic Neuron",
+    "definition": "The signaling cell at a synapse, typically releasing transmitter."
+  },
+  {
+    "page": 126,
+    "term": "Prostaglandins",
+    "definition": "Locally acting lipid signals that can increase sensitivity to painful stimuli."
+  },
+  {
+    "page": 126,
+    "term": "Rapid Eye Movement (REM) Sleep",
+    "definition": "Sleep state with rapid eye movements, active brain rhythms and greatly reduced skeletal muscle tone."
+  },
+  {
+    "page": 126,
+    "term": "Reflexes",
+    "definition": "Rapid automatic responses organized by neural circuits."
+  },
+  {
+    "page": 126,
+    "term": "Retina",
+    "definition": "Neural tissue lining the back of the eye that begins processing light."
+  },
+  {
+    "page": 126,
+    "term": "Reuptake",
+    "definition": "Transport of released transmitter back into cells from extracellular space."
+  },
+  {
+    "page": 127,
+    "term": "Rods",
+    "definition": "Highly light-sensitive retinal receptors supporting dim-light vision."
+  },
+  {
+    "page": 127,
+    "term": "Saltatory Conduction",
+    "definition": "Propagation in myelinated axons with spike regeneration at successive nodes."
+  },
+  {
+    "page": 127,
+    "term": "Schizophrenia",
+    "definition": "A psychiatric disorder that can affect perception, beliefs, motivation and thinking."
+  },
+  {
+    "page": 127,
+    "term": "Schwann Cell",
+    "definition": "A peripheral glial cell that can form one myelin segment on an axon."
+  },
+  {
+    "page": 127,
+    "term": "Selective Serotonin Reuptake Inhibitors (SSRIs)",
+    "definition": "Drugs that inhibit the transporter responsible for serotonin reuptake."
+  },
+  {
+    "page": 127,
+    "term": "Semantic Memory",
+    "definition": "Knowledge of facts and meanings independent of a particular remembered event."
+  },
+  {
+    "page": 127,
+    "term": "Serotonin",
+    "definition": "A monoamine involved in sleep, mood and other widespread functions."
+  },
+  {
+    "page": 127,
+    "term": "Short-Term Memory",
+    "definition": "Brief retention of a limited amount of information."
+  },
+  {
+    "page": 127,
+    "term": "Somatosensory Cortex",
+    "definition": "Cortical tissue processing touch, body position and other bodily sensations."
+  },
+  {
+    "page": 127,
+    "term": "Spinal Cord",
+    "definition": "Central pathway between brain and body containing local reflex and movement circuits."
+  },
+  {
+    "page": 127,
+    "term": "Stem Cells",
+    "definition": "Self-renewing cells capable of producing more specialized descendants."
+  },
+  {
+    "page": 127,
+    "term": "Stress",
+    "definition": "Coordinated physiological and behavioral responses to demands or threats."
+  },
+  {
+    "page": 127,
+    "term": "Striatum",
+    "definition": "Basal ganglia input region including caudate, putamen and ventral components."
+  },
+  {
+    "page": 127,
+    "term": "Stroke",
+    "definition": "Acute brain injury from interrupted blood supply or bleeding."
+  },
+  {
+    "page": 127,
+    "term": "Substantia Nigra",
+    "definition": "A midbrain nucleus whose pars compacta supplies dopamine to the striatum."
+  },
+  {
+    "page": 127,
+    "term": "Suprachiasmatic Nucleus (SCN)",
+    "definition": "Hypothalamic master circadian clock receiving light information from the retina."
+  },
+  {
+    "page": 127,
+    "term": "Sympathetic Branch",
+    "definition": "Autonomic division mobilizing resources during challenges, often increasing heart rate."
+  },
+  {
+    "page": 127,
+    "term": "Synapse",
+    "definition": "A specialized junction at which one cell communicates with another."
+  },
+  {
+    "page": 127,
+    "term": "Synaptic Plasticity",
+    "definition": "Activity-dependent change in the effectiveness of communication between cells."
+  },
+  {
+    "page": 127,
+    "term": "Synaptic Pruning",
+    "definition": "Selective removal of synaptic contacts during circuit refinement."
+  },
+  {
+    "page": 127,
+    "term": "Taste Buds",
+    "definition": "Clusters of sensory cells detecting dissolved taste substances."
+  },
+  {
+    "page": 127,
+    "term": "Temporal Lobes",
+    "definition": "Cortical regions important for hearing, recognition, language and memory."
+  },
+  {
+    "page": 127,
+    "term": "Testosterone",
+    "definition": "An androgen steroid hormone influencing development, reproduction and behavior."
+  },
+  {
+    "page": 127,
+    "term": "Thalamus",
+    "definition": "A diencephalic structure relaying and regulating information exchanged with cortex."
+  },
+  {
+    "page": 127,
+    "term": "Trophic Factors",
+    "definition": "Molecules promoting cell survival, growth or maintenance."
+  },
+  {
+    "page": 127,
+    "term": "Vagus Nerve",
+    "definition": "Cranial nerve X carrying visceral sensory information and parasympathetic output."
+  },
+  {
+    "page": 127,
+    "term": "Voluntary Movement",
+    "definition": "An intentionally initiated action directed toward a goal."
+  },
+  {
+    "page": 127,
+    "term": "Wernicke’s Area",
+    "definition": "A classical posterior temporal language region associated with comprehension."
+  },
+  {
+    "page": 127,
+    "term": "White Matter",
+    "definition": "Tissue rich in myelinated axons connecting nervous system regions."
+  },
+  {
+    "page": 127,
+    "term": "Working Memory",
+    "definition": "Brief maintenance and manipulation of information for an ongoing task."
+  }
+]

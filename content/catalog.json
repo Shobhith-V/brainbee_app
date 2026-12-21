@@ -124,6 +124,46 @@
         "functional-imaging",
         "research-methods"
       ]
+    },
+    "stress": {
+      "title": "Emotions and Stress",
+      "art": "heart",
+      "target": 30,
+      "concepts": [
+        "alarm",
+        "fast-stress",
+        "feedback"
+      ]
+    },
+    "addiction": {
+      "title": "Addiction and Reward",
+      "art": "reward",
+      "target": 30,
+      "concepts": [
+        "prediction",
+        "reinforcement",
+        "adaptation"
+      ]
+    },
+    "neurology": {
+      "title": "Neurological Disorders",
+      "art": "vessel",
+      "target": 30,
+      "concepts": [
+        "stroke",
+        "parkinson",
+        "alzheimers"
+      ]
+    },
+    "psychiatry": {
+      "title": "Psychiatric Disorders",
+      "art": "mind",
+      "target": 30,
+      "concepts": [
+        "alarm-loop",
+        "mood",
+        "psychosis"
+      ]
     }
   },
   "formats": {

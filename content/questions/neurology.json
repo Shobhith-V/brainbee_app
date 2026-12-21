@@ -1,0 +1,498 @@
+[
+  {
+    "id": "K001",
+    "concept": "stroke",
+    "pattern": "direct",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 97,
+    "prompt": "Which stroke category typically involves an artery blocked by a clot?",
+    "format": "short",
+    "answer": [
+      "ischemic stroke",
+      "ischaemic stroke",
+      "ischemic",
+      "ischaemic"
+    ],
+    "explanation": "A blockage limits blood supply downstream.",
+    "status": "draft"
+  },
+  {
+    "id": "K002",
+    "concept": "stroke",
+    "pattern": "terminology",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 97,
+    "prompt": "Which stroke category involves bleeding from a ruptured vessel?",
+    "format": "short",
+    "answer": [
+      "hemorrhagic stroke",
+      "haemorrhagic stroke",
+      "hemorrhagic",
+      "haemorrhagic"
+    ],
+    "explanation": "Blood escapes into or around brain tissue.",
+    "status": "draft"
+  },
+  {
+    "id": "K003",
+    "concept": "stroke",
+    "pattern": "abbreviation",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 50,
+    "prompt": "What does TIA stand for?",
+    "format": "short",
+    "answer": [
+      "transient ischemic attack",
+      "transient ischaemic attack"
+    ],
+    "explanation": "Temporary symptoms still require emergency attention.",
+    "status": "draft"
+  },
+  {
+    "id": "K004",
+    "concept": "stroke",
+    "pattern": "comparison",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 50,
+    "prompt": "Which pair normally reaches brain tissue through its blood supply and supports energy production?",
+    "format": "choice",
+    "answer": "Oxygen and glucose",
+    "explanation": "Blood supplies oxygen and metabolic fuel.",
+    "status": "draft",
+    "options": [
+      "Oxygen and glycogen",
+      "Oxygen and glucose",
+      "Carbon dioxide and glucose"
+    ]
+  },
+  {
+    "id": "K005",
+    "concept": "stroke",
+    "pattern": "cause-effect",
+    "difficulty": 3,
+    "source": "NS",
+    "page": 50,
+    "prompt": "Which hand is most likely to lose fine motor control after injury to the left cortical hand area?",
+    "format": "choice",
+    "answer": "Right",
+    "explanation": "Major voluntary pathways cross sides.",
+    "status": "draft",
+    "options": [
+      "Right",
+      "Left",
+      "Both equally"
+    ]
+  },
+  {
+    "id": "K006",
+    "concept": "stroke",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "NS",
+    "page": 50,
+    "prompt": "Which excitatory transmitter can accumulate to harmful levels during interrupted brain blood flow?",
+    "format": "short",
+    "answer": [
+      "glutamate",
+      "glutamic acid"
+    ],
+    "explanation": "Excess excitatory signaling can worsen injury.",
+    "status": "draft"
+  },
+  {
+    "id": "K007",
+    "concept": "stroke",
+    "pattern": "cause-effect",
+    "difficulty": 4,
+    "source": "NS",
+    "page": 50,
+    "prompt": "If glial uptake of glutamate falls, what happens to its removal from outside neurons?",
+    "format": "choice",
+    "answer": "Clearance slows",
+    "explanation": "Reduced uptake leaves more transmitter outside cells.",
+    "status": "draft",
+    "options": [
+      "Clearance slows",
+      "Clearance speeds up",
+      "Clearance stays the same"
+    ]
+  },
+  {
+    "id": "K008",
+    "concept": "stroke",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 97,
+    "prompt": "A blood vessel must rupture for a stroke to occur. True or false?",
+    "format": "boolean",
+    "answer": false,
+    "explanation": "A clot can block an intact vessel.",
+    "status": "draft"
+  },
+  {
+    "id": "K009",
+    "concept": "stroke",
+    "pattern": "sequence",
+    "difficulty": 3,
+    "source": "NS",
+    "page": 50,
+    "prompt": "Order these steps in injury from a blocked artery.",
+    "format": "order",
+    "answer": [
+      "Blood supply falls",
+      "Oxygen delivery decreases",
+      "Energy production is impaired"
+    ],
+    "explanation": "Cells depend on the supplies delivered by blood.",
+    "status": "draft"
+  },
+  {
+    "id": "K010",
+    "concept": "stroke",
+    "pattern": "cause-effect",
+    "difficulty": 3,
+    "source": "NS",
+    "page": 50,
+    "prompt": "Why can two strokes of similar size affect different abilities?",
+    "format": "choice",
+    "answer": "They interrupt different networks",
+    "explanation": "The location of damaged tissue matters.",
+    "status": "draft",
+    "options": [
+      "A stroke changes every circuit equally",
+      "They interrupt different networks",
+      "The amount of lost tissue alone determines the symptoms"
+    ]
+  },
+  {
+    "id": "K011",
+    "concept": "parkinson",
+    "pattern": "terminology",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 102,
+    "prompt": "What is the medical term for slowness of movement in Parkinson’s disease?",
+    "format": "short",
+    "answer": [
+      "bradykinesia"
+    ],
+    "explanation": "Brady refers to slowness.",
+    "status": "draft"
+  },
+  {
+    "id": "K012",
+    "concept": "parkinson",
+    "pattern": "terminology",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 102,
+    "prompt": "Which term describes muscular stiffness associated with Parkinson’s disease?",
+    "format": "short",
+    "answer": [
+      "rigidity",
+      "muscular rigidity",
+      "muscle rigidity"
+    ],
+    "explanation": "Rigidity is resistance to passive movement.",
+    "status": "draft"
+  },
+  {
+    "id": "K013",
+    "concept": "parkinson",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 102,
+    "prompt": "What kind of tremor is named for appearing when a limb is relaxed and supported?",
+    "format": "short",
+    "answer": [
+      "resting tremor",
+      "rest tremor"
+    ],
+    "explanation": "It occurs at rest rather than only during an intended action.",
+    "status": "draft"
+  },
+  {
+    "id": "K014",
+    "concept": "parkinson",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 32,
+    "prompt": "Which midbrain structure loses many dopamine-producing neurons in Parkinson’s disease?",
+    "format": "short",
+    "answer": [
+      "substantia nigra",
+      "substantia nigra pars compacta"
+    ],
+    "explanation": "This affects dopamine input to movement circuits.",
+    "status": "draft"
+  },
+  {
+    "id": "K015",
+    "concept": "parkinson",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 103,
+    "prompt": "Which neurotransmitter is reduced in the striatum when neurons in the substantia nigra pars compacta degenerate?",
+    "format": "short",
+    "answer": [
+      "dopamine"
+    ],
+    "explanation": "The striatum normally receives dopamine from the substantia nigra.",
+    "status": "draft"
+  },
+  {
+    "id": "K016",
+    "concept": "parkinson",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 103,
+    "prompt": "What is the name of the intracellular inclusions commonly associated with Parkinson’s disease?",
+    "format": "short",
+    "answer": [
+      "Lewy bodies",
+      "Lewy body"
+    ],
+    "explanation": "These inclusions contain aggregated proteins.",
+    "status": "draft"
+  },
+  {
+    "id": "K017",
+    "concept": "parkinson",
+    "pattern": "clue",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 103,
+    "prompt": "Which protein encoded by SNCA is prominent in Lewy bodies?",
+    "format": "short",
+    "answer": [
+      "alpha-synuclein",
+      "alpha synuclein",
+      "α-synuclein"
+    ],
+    "explanation": "Alpha-synuclein can aggregate within neurons.",
+    "status": "draft"
+  },
+  {
+    "id": "K018",
+    "concept": "parkinson",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 103,
+    "prompt": "Match the Parkinson-related clue with its category.",
+    "format": "match",
+    "answer": {
+      "Substantia nigra": "Midbrain structure",
+      "Dopamine": "Neurotransmitter",
+      "Alpha-synuclein": "Protein in inclusions"
+    },
+    "explanation": "Location, messenger and protein answer different questions.",
+    "status": "draft"
+  },
+  {
+    "id": "K019",
+    "concept": "parkinson",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 102,
+    "prompt": "A resting tremor by itself proves a person has Parkinson’s disease. True or false?",
+    "format": "boolean",
+    "answer": false,
+    "explanation": "A single observation cannot establish a diagnosis.",
+    "status": "draft"
+  },
+  {
+    "id": "K020",
+    "concept": "parkinson",
+    "pattern": "cause-effect",
+    "difficulty": 4,
+    "source": "BF",
+    "page": 32,
+    "prompt": "Which pathway is most directly affected by losing dopamine cells that project to the motor striatum?",
+    "format": "choice",
+    "answer": "Nigrostriatal pathway",
+    "explanation": "The name links the substantia nigra with the striatum.",
+    "status": "draft",
+    "options": [
+      "Nigrostriatal pathway",
+      "Mesolimbic pathway",
+      "Mesocortical pathway"
+    ]
+  },
+  {
+    "id": "K021",
+    "concept": "alzheimers",
+    "pattern": "direct",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 99,
+    "prompt": "Which ability is often affected early in typical Alzheimer’s disease?",
+    "format": "choice",
+    "answer": "Remembering recent events",
+    "explanation": "New episodic learning often becomes difficult.",
+    "status": "draft",
+    "options": [
+      "Remembering recent events",
+      "Recalling well-rehearsed childhood songs",
+      "Performing a familiar motor skill"
+    ]
+  },
+  {
+    "id": "K022",
+    "concept": "alzheimers",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 35,
+    "prompt": "Which medial temporal structure supports formation of new event memories?",
+    "format": "short",
+    "answer": [
+      "hippocampus"
+    ],
+    "explanation": "It works with connected regions to encode episodes.",
+    "status": "draft"
+  },
+  {
+    "id": "K023",
+    "concept": "alzheimers",
+    "pattern": "terminology",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 100,
+    "prompt": "Name the peptide that accumulates in the plaques associated with Alzheimer’s disease.",
+    "format": "short",
+    "answer": [
+      "beta-amyloid",
+      "amyloid-beta",
+      "amyloid beta",
+      "beta amyloid",
+      "Aβ"
+    ],
+    "explanation": "Fragments accumulate between cells.",
+    "status": "draft"
+  },
+  {
+    "id": "K024",
+    "concept": "alzheimers",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 100,
+    "prompt": "Are typical amyloid plaques mainly inside or outside neurons?",
+    "format": "choice",
+    "answer": "Outside",
+    "explanation": "They are extracellular deposits.",
+    "status": "draft",
+    "options": [
+      "Inside",
+      "Outside"
+    ]
+  },
+  {
+    "id": "K025",
+    "concept": "alzheimers",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 100,
+    "prompt": "Which protein accumulates in neurofibrillary tangles?",
+    "format": "short",
+    "answer": [
+      "tau",
+      "tau protein"
+    ],
+    "explanation": "Abnormal tau aggregates inside neurons.",
+    "status": "draft"
+  },
+  {
+    "id": "K026",
+    "concept": "alzheimers",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 100,
+    "prompt": "Which cellular tracks does normal tau help stabilize?",
+    "format": "short",
+    "answer": [
+      "microtubules",
+      "microtubule"
+    ],
+    "explanation": "Microtubules support transport within a neuron.",
+    "status": "draft"
+  },
+  {
+    "id": "K027",
+    "concept": "alzheimers",
+    "pattern": "cause-effect",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 101,
+    "prompt": "If microtubules become unstable, which function can be disrupted directly?",
+    "format": "choice",
+    "answer": "Movement of cargo along an axon",
+    "explanation": "Axonal transport relies on internal tracks.",
+    "status": "draft",
+    "options": [
+      "Diffusion across the synaptic cleft",
+      "Opening of a voltage sensor in response to depolarization",
+      "Movement of cargo along an axon"
+    ]
+  },
+  {
+    "id": "K028",
+    "concept": "alzheimers",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 100,
+    "prompt": "Match the finding with its usual location.",
+    "format": "match",
+    "answer": {
+      "Amyloid plaque": "Between cells",
+      "Neurofibrillary tangle": "Within a neuron"
+    },
+    "explanation": "The two findings have different locations.",
+    "status": "draft"
+  },
+  {
+    "id": "K029",
+    "concept": "alzheimers",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 100,
+    "prompt": "An amyloid plaque alone establishes how well a person can carry out daily activities. True or false?",
+    "format": "boolean",
+    "answer": false,
+    "explanation": "A tissue finding alone is insufficient to assess everyday function.",
+    "status": "draft"
+  },
+  {
+    "id": "K030",
+    "concept": "alzheimers",
+    "pattern": "comparison",
+    "difficulty": 4,
+    "source": "BF",
+    "page": 103,
+    "prompt": "Which pair is correctly associated with two different protein aggregates?",
+    "format": "choice",
+    "answer": "Tau and tangles, alpha-synuclein and Lewy bodies",
+    "explanation": "Tau and alpha-synuclein are distinct proteins.",
+    "status": "draft",
+    "options": [
+      "Tau and plaques, amyloid and tangles",
+      "Alpha-synuclein and plaques, amyloid and Lewy bodies",
+      "Tau and tangles, alpha-synuclein and Lewy bodies"
+    ]
+  }
+]

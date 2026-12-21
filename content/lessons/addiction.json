@@ -1,0 +1,251 @@
+[
+  {
+    "id": "prediction",
+    "title": "The vending machine owes you a snack",
+    "goal": "Compare a reward with the reward you expected.",
+    "intro": "You press the button and two snacks drop out. The next ten times, two drop out again. On the twelfth visit only one lands in the tray. You still got a snack. Why the disappointment?",
+    "example": "The outcome changed relative to your prediction. Many dopamine neurons signal a difference between expected and actual reward. That difference helps the brain learn what to expect next.",
+    "focus": {
+      "term": "Try the numbers",
+      "detail": "If you expect two and receive one, the difference is minus one. That is a negative prediction error even though you received something valuable."
+    },
+    "refs": [
+      "BF39",
+      "BF84",
+      "NS11"
+    ],
+    "practice": [
+      "W001",
+      "W002",
+      "W003",
+      "W004",
+      "W005",
+      "W006",
+      "W007",
+      "W008",
+      "W009",
+      "W010"
+    ],
+    "explore": [
+      {
+        "term": "The route",
+        "detail": "A group of dopamine-producing cells in the ventral tegmental area of the midbrain projects to the nucleus accumbens, part of the ventral striatum."
+      },
+      {
+        "term": "The signal",
+        "detail": "In a simple reward task, some cells briefly fire more for an unexpected reward and less when an expected reward fails to arrive. A fully predicted reward can produce little extra response at delivery."
+      },
+      {
+        "term": "The lesson",
+        "detail": "Signals can shift toward a cue that predicts the reward. Dopamine also has roles in movement and motivation. A single reading is not a measure of happiness."
+      }
+    ],
+    "cues": [
+      {
+        "hook": "Subtract the promise",
+        "link": "Write what happened first and subtract what was promised.",
+        "prompt": "Expect three points and get five. What is the error?",
+        "answer": "Plus two. The outcome beat the prediction."
+      },
+      {
+        "hook": "A dip at delivery",
+        "link": "Picture a dip in a line exactly when the missing snack should land.",
+        "prompt": "What can happen to firing when an expected reward is omitted?",
+        "answer": "A brief decrease in some dopamine neurons."
+      },
+      {
+        "hook": "VTA to the destination",
+        "link": "Sketch a midbrain dot and draw an arrow to the ventral striatum.",
+        "prompt": "Which reward-related nucleus is a target of this projection?",
+        "answer": "The nucleus accumbens."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "A prize arrives exactly as predicted. What is the prediction error?",
+        "answer": "Zero",
+        "other": [
+          "The full size of the prize",
+          "Always negative"
+        ],
+        "why": "Subtracting the expected amount leaves zero."
+      },
+      {
+        "prompt": "A reward improves while a person’s expectation improves even more. Can the error be negative?",
+        "answer": "Yes, if the reward falls short",
+        "other": [
+          "No, rewards always give positive errors",
+          "Only if the reward disappears entirely"
+        ],
+        "why": "The comparison matters more than the absolute amount."
+      }
+    ]
+  },
+  {
+    "id": "reinforcement",
+    "title": "Why did you check again?",
+    "goal": "Tell a cue, a consequence and a reinforced action apart.",
+    "intro": "A phone buzzes. You check it. Sometimes there’s a funny photo. Other times you’re just relieved to know you didn’t miss anything important.",
+    "example": "If either outcome makes checking more likely next time, the behavior was reinforced. A familiar phone habit illustrates learning. It does not establish a diagnosis of addiction.",
+    "focus": {
+      "term": "Follow the action",
+      "detail": "Ask what happened after the action and whether the action became more frequent. A pleasant event counts as reinforcement only if it strengthens the behavior."
+    },
+    "refs": [
+      "BF39",
+      "BF83",
+      "BF84",
+      "NS11"
+    ],
+    "practice": [
+      "W011",
+      "W012",
+      "W013",
+      "W014",
+      "W015",
+      "W016",
+      "W017",
+      "W018",
+      "W019",
+      "W020"
+    ],
+    "explore": [
+      {
+        "term": "Cue",
+        "detail": "A place, sound or other reminder can become linked with an outcome. In addiction, familiar cues can evoke craving even after a long interval."
+      },
+      {
+        "term": "Positive reinforcement",
+        "detail": "A behavior becomes more likely after something is added, such as an enjoyable experience."
+      },
+      {
+        "term": "Negative reinforcement",
+        "detail": "A behavior becomes more likely when it removes discomfort. Relief from withdrawal can reinforce repeated use. Punishment decreases a behavior instead."
+      }
+    ],
+    "cues": [
+      {
+        "hook": "Plus adds, minus removes",
+        "link": "Treat positive and negative like signs on a calculator. Neither word means good or bad here.",
+        "prompt": "What disappears in negative reinforcement?",
+        "answer": "Something unpleasant. The action becomes more likely."
+      },
+      {
+        "hook": "Check the replay",
+        "link": "Watch the next round before calling something reinforcing.",
+        "prompt": "What has to increase?",
+        "answer": "The likelihood of the action."
+      },
+      {
+        "hook": "Before and after",
+        "link": "Draw the buzz before the tap and relief after it.",
+        "prompt": "Which part is the cue?",
+        "answer": "The buzz. The relief is a consequence."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "A student starts packing early more often because it prevents a frantic morning. Which process fits?",
+        "answer": "Negative reinforcement",
+        "other": [
+          "Punishment",
+          "A reflex"
+        ],
+        "why": "Avoiding an unpleasant outcome makes the action more likely."
+      },
+      {
+        "prompt": "Someone receives a sticker but never repeats the action more often. What is missing?",
+        "answer": "Evidence that behavior increased",
+        "other": [
+          "An attractive color",
+          "A delay before the sticker"
+        ],
+        "why": "The effect on behavior defines reinforcement."
+      }
+    ]
+  },
+  {
+    "id": "adaptation",
+    "title": "Three words people mix up",
+    "goal": "Separate tolerance, physical dependence and addiction without labeling a person.",
+    "intro": "A science article says that the same amount of a substance now has less effect. A classmate says, “That proves addiction.” Does the observation support that conclusion?",
+    "example": "It describes tolerance. To ask about physical dependence, look for adaptation that can produce withdrawal. To ask about addiction, look for impaired control and continued use despite harm.",
+    "focus": {
+      "term": "Why the words matter",
+      "detail": "A person can develop physical dependence on a prescribed medicine without experiencing addiction. A person with an addiction deserves support and care. One isolated clue cannot tell the whole story."
+    },
+    "refs": [
+      "BF83",
+      "BF84",
+      "BF85",
+      "BF86",
+      "NS11"
+    ],
+    "practice": [
+      "W021",
+      "W022",
+      "W023",
+      "W024",
+      "W025",
+      "W026",
+      "W027",
+      "W028",
+      "W029",
+      "W030"
+    ],
+    "explore": [
+      {
+        "term": "Tolerance",
+        "detail": "With repeated exposure the same amount may produce a smaller response. Imagine measuring the height of a response curve at the same input."
+      },
+      {
+        "term": "Withdrawal",
+        "detail": "When exposure decreases, adaptations can produce symptoms. This is different from craving, a strong urge that can also be triggered by a reminder."
+      },
+      {
+        "term": "Different targets",
+        "detail": "Nicotine activates nicotinic acetylcholine receptors. Opioids act at opioid receptors, which also respond to natural peptides such as endorphins. Different targets can influence shared reward pathways."
+      }
+    ],
+    "cues": [
+      {
+        "hook": "Same input, smaller output",
+        "link": "Draw equal input arrows and a shorter second response.",
+        "prompt": "Which term fits the graph?",
+        "answer": "Tolerance."
+      },
+      {
+        "hook": "When it’s missing",
+        "link": "Cover the substance label and ask when the symptoms appear.",
+        "prompt": "What term describes symptoms after exposure falls in a physically dependent person?",
+        "answer": "Withdrawal."
+      },
+      {
+        "hook": "Name the lock",
+        "link": "Say nicotinic acetylcholine receptor in full. The middle word is the body’s own messenger.",
+        "prompt": "Which native messenger acts at those receptors?",
+        "answer": "Acetylcholine."
+      }
+    ],
+    "checks": [
+      {
+        "prompt": "A medicine produces a smaller effect after repeated use of the same dose. Which term describes that change?",
+        "answer": "Tolerance",
+        "other": [
+          "Addiction",
+          "Withdrawal"
+        ],
+        "why": "The graph shows a change in effect, not behavior or what happens when exposure stops."
+      },
+      {
+        "prompt": "What detail most directly concerns loss of control?",
+        "answer": "Continuing despite harm and repeated efforts to stop",
+        "other": [
+          "A receptor binding a molecule",
+          "A change in a measured response"
+        ],
+        "why": "Control and consequences are different questions from a receptor’s response."
+      }
+    ]
+  }
+]

@@ -1,0 +1,477 @@
+[
+  {
+    "id": "W001",
+    "concept": "prediction",
+    "pattern": "abbreviation",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 39,
+    "prompt": "What does VTA stand for in the reward pathway?",
+    "format": "short",
+    "answer": [
+      "ventral tegmental area"
+    ],
+    "explanation": "This region contains dopamine-producing neurons.",
+    "status": "draft"
+  },
+  {
+    "id": "W002",
+    "concept": "prediction",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 39,
+    "prompt": "In which broad brain division is the VTA located?",
+    "format": "short",
+    "answer": [
+      "midbrain",
+      "mesencephalon"
+    ],
+    "explanation": "The VTA lies in the midbrain.",
+    "status": "draft"
+  },
+  {
+    "id": "W003",
+    "concept": "prediction",
+    "pattern": "clue",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 39,
+    "prompt": "Which nucleus in the ventral striatum receives a major reward-related dopamine projection from the VTA?",
+    "format": "short",
+    "answer": [
+      "nucleus accumbens",
+      "accumbens",
+      "NAc"
+    ],
+    "explanation": "It participates in motivation and reinforcement.",
+    "status": "draft"
+  },
+  {
+    "id": "W004",
+    "concept": "prediction",
+    "pattern": "direct",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 39,
+    "prompt": "Which neurotransmitter is central to the VTA projection discussed in reward learning?",
+    "format": "short",
+    "answer": [
+      "dopamine"
+    ],
+    "explanation": "Many VTA neurons release dopamine.",
+    "status": "draft"
+  },
+  {
+    "id": "W005",
+    "concept": "prediction",
+    "pattern": "terminology",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 39,
+    "prompt": "What term describes the difference between actual and expected reward?",
+    "format": "short",
+    "answer": [
+      "reward prediction error",
+      "prediction error"
+    ],
+    "explanation": "The comparison can help update future predictions.",
+    "status": "draft"
+  },
+  {
+    "id": "W006",
+    "concept": "prediction",
+    "pattern": "cause-effect",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 39,
+    "prompt": "A player expects four points and gets six. What is the signed prediction error?",
+    "format": "short",
+    "answer": [
+      "+2",
+      "2",
+      "plus two",
+      "two"
+    ],
+    "explanation": "Six minus four is positive two.",
+    "status": "draft"
+  },
+  {
+    "id": "W007",
+    "concept": "prediction",
+    "pattern": "cause-effect",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 39,
+    "prompt": "What can happen at the expected delivery time when a predicted reward is missing?",
+    "format": "choice",
+    "answer": "A brief dip in dopamine neuron firing",
+    "explanation": "Some neurons signal worse-than-expected outcomes with reduced firing.",
+    "status": "draft",
+    "options": [
+      "A brief dip in dopamine neuron firing",
+      "A burst like the one for a surprise reward",
+      "A gradual rise to a new, higher baseline"
+    ]
+  },
+  {
+    "id": "W008",
+    "concept": "prediction",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 39,
+    "prompt": "Match each result to the sign of its prediction error.",
+    "format": "match",
+    "answer": {
+      "Better than expected": "Positive",
+      "Exactly expected": "Zero",
+      "Worse than expected": "Negative"
+    },
+    "explanation": "Compare the outcome with the prediction.",
+    "status": "draft"
+  },
+  {
+    "id": "W009",
+    "concept": "prediction",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 84,
+    "prompt": "Only addictive substances can engage reward circuits. True or false?",
+    "format": "boolean",
+    "answer": false,
+    "explanation": "Ordinary activities such as eating also recruit these circuits.",
+    "status": "draft"
+  },
+  {
+    "id": "W010",
+    "concept": "prediction",
+    "pattern": "cause-effect",
+    "difficulty": 4,
+    "source": "BF",
+    "page": 39,
+    "prompt": "A cue becomes a reliable predictor of a reward. Which change is consistent with learning?",
+    "format": "choice",
+    "answer": "More response to the predictive cue",
+    "explanation": "A learned predictor can carry information once supplied by delivery.",
+    "status": "draft",
+    "options": [
+      "More response to the predictive cue",
+      "A growing burst at delivery even when fully expected",
+      "Less response to the cue as it becomes more informative"
+    ]
+  },
+  {
+    "id": "W011",
+    "concept": "reinforcement",
+    "pattern": "terminology",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 83,
+    "prompt": "What is a learned reminder associated with a past outcome called?",
+    "format": "short",
+    "answer": [
+      "cue",
+      "trigger",
+      "conditioned cue"
+    ],
+    "explanation": "Places and sounds can become reminders.",
+    "status": "draft"
+  },
+  {
+    "id": "W012",
+    "concept": "reinforcement",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 83,
+    "prompt": "A familiar location can evoke craving even when the substance is absent. True or false?",
+    "format": "boolean",
+    "answer": true,
+    "explanation": "Cues can evoke learned responses.",
+    "status": "draft"
+  },
+  {
+    "id": "W013",
+    "concept": "reinforcement",
+    "pattern": "terminology",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 39,
+    "prompt": "Which learning process makes a behavior more likely because of its consequences?",
+    "format": "short",
+    "answer": [
+      "reinforcement"
+    ],
+    "explanation": "A reinforcing outcome increases repetition.",
+    "status": "draft"
+  },
+  {
+    "id": "W014",
+    "concept": "reinforcement",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 83,
+    "prompt": "A reward is added and a response increases. Which kind of reinforcement occurred?",
+    "format": "short",
+    "answer": [
+      "positive reinforcement"
+    ],
+    "explanation": "Positive means something was added.",
+    "status": "draft"
+  },
+  {
+    "id": "W015",
+    "concept": "reinforcement",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 83,
+    "prompt": "Relief from discomfort makes a behavior more frequent. Name the process.",
+    "format": "short",
+    "answer": [
+      "negative reinforcement"
+    ],
+    "explanation": "Removal of discomfort strengthens the behavior.",
+    "status": "draft"
+  },
+  {
+    "id": "W016",
+    "concept": "reinforcement",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 39,
+    "prompt": "An outcome that decreases the future frequency of an action is called what in learning theory?",
+    "format": "short",
+    "answer": [
+      "punishment"
+    ],
+    "explanation": "The behavioral effect distinguishes punishment from reinforcement.",
+    "status": "draft"
+  },
+  {
+    "id": "W017",
+    "concept": "reinforcement",
+    "pattern": "sequence",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 83,
+    "prompt": "Put these parts of a learned routine in order.",
+    "format": "order",
+    "answer": [
+      "Reminder appears",
+      "Person performs action",
+      "Relief follows",
+      "Action becomes more likely next time"
+    ],
+    "explanation": "The consequence can influence future behavior.",
+    "status": "draft"
+  },
+  {
+    "id": "W018",
+    "concept": "reinforcement",
+    "pattern": "cause-effect",
+    "difficulty": 4,
+    "source": "BF",
+    "page": 83,
+    "prompt": "What observation would best establish that relief reinforced a response?",
+    "format": "choice",
+    "answer": "The response becomes more frequent",
+    "explanation": "Reinforcement is defined by a change in future behavior.",
+    "status": "draft",
+    "options": [
+      "The response becomes more frequent",
+      "The person heard a sound",
+      "The response occurred once"
+    ]
+  },
+  {
+    "id": "W019",
+    "concept": "reinforcement",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 83,
+    "prompt": "Negative reinforcement and punishment both make a response less likely. True or false?",
+    "format": "boolean",
+    "answer": false,
+    "explanation": "Reinforcement increases a response even when it works by removing discomfort.",
+    "status": "draft"
+  },
+  {
+    "id": "W020",
+    "concept": "reinforcement",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 84,
+    "prompt": "Experiencing a rewarding effect alone establishes addiction. True or false?",
+    "format": "boolean",
+    "answer": false,
+    "explanation": "Addiction involves a broader pattern of difficulty controlling use despite harm.",
+    "status": "draft"
+  },
+  {
+    "id": "W021",
+    "concept": "adaptation",
+    "pattern": "terminology",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 83,
+    "prompt": "What term means a reduced response to the same amount after repeated exposure?",
+    "format": "short",
+    "answer": [
+      "tolerance"
+    ],
+    "explanation": "The effect has changed even though the amount has not.",
+    "status": "draft"
+  },
+  {
+    "id": "W022",
+    "concept": "adaptation",
+    "pattern": "terminology",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 11,
+    "prompt": "What term describes symptoms after exposure decreases in a physically dependent person?",
+    "format": "short",
+    "answer": [
+      "withdrawal",
+      "withdrawal symptoms"
+    ],
+    "explanation": "Adaptations can become apparent after a reduction.",
+    "status": "draft"
+  },
+  {
+    "id": "W023",
+    "concept": "adaptation",
+    "pattern": "comparison",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 83,
+    "prompt": "Which observation most directly reflects craving?",
+    "format": "choice",
+    "answer": "A strong urge evoked by a reminder",
+    "explanation": "Craving is an urge rather than a measure of tolerance.",
+    "status": "draft",
+    "options": [
+      "Needing a higher dose for the same effect",
+      "A strong urge evoked by a reminder",
+      "Symptoms after stopping a substance"
+    ]
+  },
+  {
+    "id": "W024",
+    "concept": "adaptation",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 83,
+    "prompt": "Physical dependence alone is enough to establish addiction. True or false?",
+    "format": "boolean",
+    "answer": false,
+    "explanation": "Adaptation can occur without the behavioral pattern of addiction.",
+    "status": "draft"
+  },
+  {
+    "id": "W025",
+    "concept": "adaptation",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 85,
+    "prompt": "What addictive substance in tobacco activates nicotinic receptors?",
+    "format": "short",
+    "answer": [
+      "nicotine"
+    ],
+    "explanation": "Nicotine acts on a subtype of acetylcholine receptor.",
+    "status": "draft"
+  },
+  {
+    "id": "W026",
+    "concept": "adaptation",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 85,
+    "prompt": "Which natural neurotransmitter activates nicotinic receptors?",
+    "format": "short",
+    "answer": [
+      "acetylcholine",
+      "ACh"
+    ],
+    "explanation": "Nicotinic receptors are part of the cholinergic system.",
+    "status": "draft"
+  },
+  {
+    "id": "W027",
+    "concept": "adaptation",
+    "pattern": "clue",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 85,
+    "prompt": "Which natural opioid peptides share their receptor family with opioid drugs?",
+    "format": "short",
+    "answer": [
+      "endorphins",
+      "endorphin"
+    ],
+    "explanation": "Endorphins are endogenous opioid messengers.",
+    "status": "draft"
+  },
+  {
+    "id": "W028",
+    "concept": "adaptation",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 86,
+    "prompt": "Which major inhibitory transmitter acts at chloride channels whose activity alcohol can modulate?",
+    "format": "choice",
+    "answer": "GABA",
+    "explanation": "Alcohol can enhance signaling through certain GABA receptors.",
+    "status": "draft",
+    "options": [
+      "GABA",
+      "Glutamate",
+      "Acetylcholine"
+    ]
+  },
+  {
+    "id": "W029",
+    "concept": "adaptation",
+    "pattern": "direct",
+    "difficulty": 4,
+    "source": "BF",
+    "page": 86,
+    "prompt": "NMDA receptors affected by alcohol respond to which excitatory transmitter?",
+    "format": "short",
+    "answer": [
+      "glutamate",
+      "glutamic acid"
+    ],
+    "explanation": "NMDA receptors are a type of glutamate receptor.",
+    "status": "draft"
+  },
+  {
+    "id": "W030",
+    "concept": "adaptation",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 83,
+    "prompt": "Match each observation to the most precise term.",
+    "format": "match",
+    "answer": {
+      "Smaller effect at equal exposure": "Tolerance",
+      "Symptoms after a reduction": "Withdrawal",
+      "Strong urge": "Craving"
+    },
+    "explanation": "These observations describe different processes.",
+    "status": "draft"
+  }
+]

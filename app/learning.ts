@@ -1,10 +1,14 @@
+import psychiatry from '../content/lessons/psychiatry.json'
+import neurology from '../content/lessons/neurology.json'
+import addiction from '../content/lessons/addiction.json'
+import stress from '../content/lessons/stress.json'
 import catalog from '../content/catalog.json'
 import neuroanatomy from '../content/lessons/neuroanatomy.json'
 import tastesmell from '../content/lessons/taste-smell.json'
 import development from '../content/lessons/development.json'
 import imaging from '../content/lessons/imaging.json'
 
-const paths = {neuroanatomy,'taste-smell':tastesmell,development,imaging}
+const paths = {neuroanatomy,'taste-smell':tastesmell,development,imaging,stress,addiction,neurology,psychiatry}
 export const courses=Object.entries(paths).map(([key,units])=>{
   const {title,art}=catalog.topics[key as keyof typeof paths]
   return {title,art,units:units.map(unit=>({...unit,course:title,art}))}

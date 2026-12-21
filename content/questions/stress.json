@@ -1,0 +1,493 @@
+[
+  {
+    "id": "E001",
+    "concept": "alarm",
+    "pattern": "terminology",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 38,
+    "prompt": "What kind of learning lets a once-neutral cue predict another event?",
+    "format": "short",
+    "answer": [
+      "classical conditioning",
+      "pavlovian conditioning"
+    ],
+    "explanation": "The learner connects two events.",
+    "status": "draft"
+  },
+  {
+    "id": "E002",
+    "concept": "alarm",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 38,
+    "prompt": "Which almond-shaped group of nuclei is especially involved in learning emotional significance?",
+    "format": "short",
+    "answer": [
+      "amygdala"
+    ],
+    "explanation": "It helps connect sensory cues with meaningful outcomes.",
+    "status": "draft"
+  },
+  {
+    "id": "E003",
+    "concept": "alarm",
+    "pattern": "comparison",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 36,
+    "prompt": "Which structure is especially helpful for recalling the setting of an emotional event?",
+    "format": "choice",
+    "answer": "Hippocampus",
+    "explanation": "The hippocampus helps bind an event to its context.",
+    "status": "draft",
+    "options": [
+      "Hippocampus",
+      "Amygdala",
+      "Hypothalamus"
+    ]
+  },
+  {
+    "id": "E004",
+    "concept": "alarm",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 38,
+    "prompt": "Match each part of conditioning to an example.",
+    "format": "match",
+    "answer": {
+      "Initially neutral cue": "Soft click",
+      "Naturally startling event": "Sudden bang",
+      "Learned reaction": "Flinch to click alone"
+    },
+    "explanation": "The click becomes predictive after pairing.",
+    "status": "draft"
+  },
+  {
+    "id": "E005",
+    "concept": "alarm",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 38,
+    "prompt": "A learned warning must physically resemble the danger it predicts. True or false?",
+    "format": "boolean",
+    "answer": false,
+    "explanation": "A completely different signal can predict a significant event.",
+    "status": "draft"
+  },
+  {
+    "id": "E006",
+    "concept": "alarm",
+    "pattern": "clue",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 38,
+    "prompt": "Which region also called the insular cortex participates in emotional processing?",
+    "format": "short",
+    "answer": [
+      "insula"
+    ],
+    "explanation": "Emotion draws on several connected regions including the insula.",
+    "status": "draft"
+  },
+  {
+    "id": "E007",
+    "concept": "alarm",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 38,
+    "prompt": "Which midbrain region abbreviated PAG participates in defensive responses?",
+    "format": "short",
+    "answer": [
+      "periaqueductal gray",
+      "periaqueductal grey"
+    ],
+    "explanation": "It receives input from areas involved in processing emotion.",
+    "status": "draft"
+  },
+  {
+    "id": "E008",
+    "concept": "alarm",
+    "pattern": "cause-effect",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 38,
+    "prompt": "Why might a dog’s collar jingling trigger fear after a bite?",
+    "format": "choice",
+    "answer": "The jingle predicts a previously threatening event",
+    "explanation": "A cue can acquire emotional significance through experience.",
+    "status": "draft",
+    "options": [
+      "The sound permanently changes hearing thresholds",
+      "The jingle predicts a previously threatening event",
+      "The collar stimulates pain receptors directly"
+    ]
+  },
+  {
+    "id": "E009",
+    "concept": "alarm",
+    "pattern": "comparison",
+    "difficulty": 4,
+    "source": "BF",
+    "page": 38,
+    "prompt": "Which observation best distinguishes learning a warning from reacting to a loud sound itself?",
+    "format": "choice",
+    "answer": "A quiet predictor evokes a response after pairing",
+    "explanation": "Only the first result demonstrates a response learned from the pairing.",
+    "status": "draft",
+    "options": [
+      "A louder noise produces a larger immediate reaction",
+      "A quiet predictor evokes a response after pairing",
+      "A sudden noise causes a first-time startle"
+    ]
+  },
+  {
+    "id": "E010",
+    "concept": "alarm",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 38,
+    "prompt": "Every emotional response can be assigned to a single isolated brain center. True or false?",
+    "format": "boolean",
+    "answer": false,
+    "explanation": "Several cortical and deeper structures work together.",
+    "status": "draft"
+  },
+  {
+    "id": "E011",
+    "concept": "fast-stress",
+    "pattern": "direct",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 71,
+    "prompt": "Which autonomic branch helps prepare the body for rapid action?",
+    "format": "short",
+    "answer": [
+      "sympathetic",
+      "sympathetic nervous system",
+      "sympathetic branch"
+    ],
+    "explanation": "It mobilizes resources in anticipation of demand.",
+    "status": "draft"
+  },
+  {
+    "id": "E012",
+    "concept": "fast-stress",
+    "pattern": "terminology",
+    "difficulty": 1,
+    "source": "BF",
+    "page": 71,
+    "prompt": "Give another name for epinephrine.",
+    "format": "short",
+    "answer": [
+      "adrenaline",
+      "adrenalin"
+    ],
+    "explanation": "The two terms refer to one messenger.",
+    "status": "draft"
+  },
+  {
+    "id": "E013",
+    "concept": "fast-stress",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 37,
+    "prompt": "Which paired glands sit above the kidneys and take part in the stress response?",
+    "format": "short",
+    "answer": [
+      "adrenal glands",
+      "adrenals",
+      "adrenal gland"
+    ],
+    "explanation": "Each has an outer cortex and inner medulla.",
+    "status": "draft"
+  },
+  {
+    "id": "E014",
+    "concept": "fast-stress",
+    "pattern": "clue",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 71,
+    "prompt": "Name the inner region of the adrenal gland that secretes epinephrine.",
+    "format": "short",
+    "answer": [
+      "adrenal medulla",
+      "medulla"
+    ],
+    "explanation": "Sympathetic input activates this region.",
+    "status": "draft"
+  },
+  {
+    "id": "E015",
+    "concept": "fast-stress",
+    "pattern": "cause-effect",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 37,
+    "prompt": "What immediate benefit can a faster heartbeat provide during a sprint?",
+    "format": "choice",
+    "answer": "Greater delivery of blood to active muscles",
+    "explanation": "Circulation helps match oxygen delivery to demand.",
+    "status": "draft",
+    "options": [
+      "Less blood reaching working muscles",
+      "Lower oxygen delivery to muscle fibers",
+      "Greater delivery of blood to active muscles"
+    ]
+  },
+  {
+    "id": "E016",
+    "concept": "fast-stress",
+    "pattern": "comparison",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 71,
+    "prompt": "Match each messenger with its adrenal source.",
+    "format": "match",
+    "answer": {
+      "Epinephrine": "Medulla",
+      "Cortisol": "Cortex"
+    },
+    "explanation": "The two regions have different functions.",
+    "status": "draft"
+  },
+  {
+    "id": "E017",
+    "concept": "fast-stress",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 37,
+    "prompt": "An increase in heart rate by itself proves someone is afraid. True or false?",
+    "format": "boolean",
+    "answer": false,
+    "explanation": "Exercise and excitement can produce similar changes.",
+    "status": "draft"
+  },
+  {
+    "id": "E018",
+    "concept": "fast-stress",
+    "pattern": "cause-effect",
+    "difficulty": 3,
+    "source": "NS",
+    "page": 37,
+    "prompt": "Which branch can directly slow the heart as a challenge ends?",
+    "format": "choice",
+    "answer": "Parasympathetic",
+    "explanation": "Parasympathetic signals help regulate recovery.",
+    "status": "draft",
+    "options": [
+      "Sympathetic",
+      "Parasympathetic",
+      "Somatic motor"
+    ]
+  },
+  {
+    "id": "E019",
+    "concept": "fast-stress",
+    "pattern": "sequence",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 71,
+    "prompt": "Order the adrenal part of the rapid stress response.",
+    "format": "order",
+    "answer": [
+      "Sympathetic input reaches gland",
+      "Adrenal medulla releases epinephrine",
+      "Circulating messenger reaches target organs"
+    ],
+    "explanation": "The nerve signal comes before hormone delivery.",
+    "status": "draft"
+  },
+  {
+    "id": "E020",
+    "concept": "fast-stress",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 72,
+    "prompt": "Which response best illustrates a short-term benefit of stress?",
+    "format": "choice",
+    "answer": "Mobilizing fuel for an immediate demand",
+    "explanation": "The timing and duration of a response matter.",
+    "status": "draft",
+    "options": [
+      "Sustained disruption of sleep",
+      "Mobilizing fuel for an immediate demand",
+      "Prolonged wear on body systems"
+    ]
+  },
+  {
+    "id": "E021",
+    "concept": "feedback",
+    "pattern": "abbreviation",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 70,
+    "prompt": "Expand HPA as the names of the three parts of the stress axis.",
+    "format": "short",
+    "answer": [
+      "hypothalamus pituitary adrenal",
+      "hypothalamus pituitary adrenal gland",
+      "hypothalamic pituitary adrenal",
+      "hypothalamic-pituitary-adrenal",
+      "hypothalamus, pituitary, adrenal gland"
+    ],
+    "explanation": "The axis links two brain-associated structures with the adrenal glands.",
+    "status": "draft"
+  },
+  {
+    "id": "E022",
+    "concept": "feedback",
+    "pattern": "abbreviation",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 70,
+    "prompt": "What does CRH stand for?",
+    "format": "short",
+    "answer": [
+      "corticotropin-releasing hormone",
+      "corticotropin releasing hormone",
+      "corticotrophin releasing hormone"
+    ],
+    "explanation": "This hypothalamic signal acts on the pituitary.",
+    "status": "draft"
+  },
+  {
+    "id": "E023",
+    "concept": "feedback",
+    "pattern": "abbreviation",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 70,
+    "prompt": "Expand ACTH.",
+    "format": "short",
+    "answer": [
+      "adrenocorticotropic hormone",
+      "adrenocorticotrophic hormone"
+    ],
+    "explanation": "ACTH stimulates the adrenal cortex.",
+    "status": "draft"
+  },
+  {
+    "id": "E024",
+    "concept": "feedback",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "BF",
+    "page": 70,
+    "prompt": "Which part of the pituitary releases ACTH?",
+    "format": "short",
+    "answer": [
+      "anterior pituitary",
+      "anterior pituitary gland",
+      "anterior lobe",
+      "adenohypophysis"
+    ],
+    "explanation": "It responds to CRH.",
+    "status": "draft"
+  },
+  {
+    "id": "E025",
+    "concept": "feedback",
+    "pattern": "direct",
+    "difficulty": 2,
+    "source": "NS",
+    "page": 38,
+    "prompt": "What steroid hormone is a major output of the human HPA stress response?",
+    "format": "short",
+    "answer": [
+      "cortisol"
+    ],
+    "explanation": "Cortisol helps regulate energy availability.",
+    "status": "draft"
+  },
+  {
+    "id": "E026",
+    "concept": "feedback",
+    "pattern": "sequence",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 70,
+    "prompt": "Put these HPA messengers in order of release.",
+    "format": "order",
+    "answer": [
+      "CRH",
+      "ACTH",
+      "Cortisol"
+    ],
+    "explanation": "Hypothalamic output precedes pituitary output and then adrenal output.",
+    "status": "draft"
+  },
+  {
+    "id": "E027",
+    "concept": "feedback",
+    "pattern": "comparison",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 70,
+    "prompt": "Match each signal to its source.",
+    "format": "match",
+    "answer": {
+      "CRH": "Hypothalamus",
+      "ACTH": "Anterior pituitary",
+      "Cortisol": "Adrenal cortex"
+    },
+    "explanation": "Each stage releases a different signal.",
+    "status": "draft"
+  },
+  {
+    "id": "E028",
+    "concept": "feedback",
+    "pattern": "terminology",
+    "difficulty": 3,
+    "source": "NS",
+    "page": 38,
+    "prompt": "What kind of feedback occurs when an output inhibits the process that produced it?",
+    "format": "short",
+    "answer": [
+      "negative feedback",
+      "negative feedback loop"
+    ],
+    "explanation": "The output reduces its own upstream drive.",
+    "status": "draft"
+  },
+  {
+    "id": "E029",
+    "concept": "feedback",
+    "pattern": "cause-effect",
+    "difficulty": 4,
+    "source": "BF",
+    "page": 70,
+    "prompt": "The pituitary stops responding to CRH. Which output drops directly, before the adrenal cortex responds?",
+    "format": "choice",
+    "answer": "ACTH output",
+    "explanation": "The immediate interrupted link is pituitary secretion.",
+    "status": "draft",
+    "options": [
+      "Cortisol output",
+      "CRH output",
+      "ACTH output"
+    ]
+  },
+  {
+    "id": "E030",
+    "concept": "feedback",
+    "pattern": "direct",
+    "difficulty": 3,
+    "source": "BF",
+    "page": 72,
+    "prompt": "A response helpful during a short challenge must be equally helpful when prolonged. True or false?",
+    "format": "boolean",
+    "answer": false,
+    "explanation": "Long-lasting activation can carry physiological costs.",
+    "status": "draft"
+  }
+]

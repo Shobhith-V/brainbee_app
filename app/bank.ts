@@ -1,3 +1,7 @@
+import psychiatry from '../content/questions/psychiatry.json'
+import neurology from '../content/questions/neurology.json'
+import addiction from '../content/questions/addiction.json'
+import stress from '../content/questions/stress.json'
 import tastesmell from '../content/questions/taste-smell.json'
 import development from '../content/questions/development.json'
 import imaging from '../content/questions/imaging.json'
@@ -32,6 +36,10 @@ const questions:Record<keyof typeof catalog.topics,Question[]> = {
   'taste-smell': tastesmell as Question[],
   'development': development as Question[],
   'imaging': imaging as Question[],
+  psychiatry: psychiatry as Question[],
+  neurology: neurology as Question[],
+  addiction: addiction as Question[],
+  stress: stress as Question[],
 
 }
 
@@ -79,7 +87,7 @@ export function correct(q:Question, values:string[]) {
   if(q.format==='match'||q.format==='order')return Object.values(a).every((x,i)=>x===values[i])
   return (Array.isArray(a)?a:[String(a)]).some(x=>normalize(x)===normalize(values[0]))
 }
-export type Stats={learning?:Learning; xp:number; dates:string[]; last:Record<string,boolean>; saved:string[]; attempts:number; hits:number; daily:string; best:number}
+export type Stats={book?:{sections?:Record<number,number>;done:number[];recent:number;review:string[];known:string[]};learning?:Learning; xp:number; dates:string[]; last:Record<string,boolean>; saved:string[]; attempts:number; hits:number; daily:string; best:number}
 const initial:Stats={xp:0,dates:[],last:{},saved:[],attempts:0,hits:0,daily:'',best:0}
 let db:IDBDatabase|undefined
 const key='neurobee-v1'

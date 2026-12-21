@@ -192,3 +192,53 @@ select{text-transform:capitalize}
 .cueResults details{border-top:1px solid var(--line);padding:12px 4px}
 .cueResults p{margin:10px 0;line-height:1.65}
 .cueResults .back{color:var(--purple)}
+
+.paths{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:16px 0 24px}
+.paths button{background:white;border:2px solid var(--line);padding:12px 6px;border-radius:16px;flex-direction:column;justify-content:center;font-size:14px;line-height:1.3;text-align:center}
+.paths img{width:85px;height:51px;object-fit:contain}
+.paths button[aria-pressed=true],.paths button:hover{background:#f3f1ff;border-color:var(--purple);color:#5034ac}
+.investigation{border-radius:18px;background:#e6f8f4;padding:clamp(15px,3vw,26px);margin:16px 0 22px}
+.investigation small{font-weight:700;color:#12675b}
+.study .investigation h3{margin:6px 0 16px}
+.investigation .stops{align-items:center;margin:14px 0}
+.investigation .stops b{min-width:90px;color:#12675b}
+.investigation .stops button{background:white;text-align:left;min-width:42px;justify-content:center}
+.investigation .stops button[aria-pressed=true]{background:#5535bf;color:white}
+.investigation button:disabled{opacity:.5}
+.investigation summary,.fact summary{cursor:pointer;font-weight:700}
+.memory textarea{display:block;background:white;color:#282747;border:1px solid #b9a465;border-radius:10px;padding:12px;width:100%;margin:14px 0;resize:vertical}
+@media(max-width:760px){.paths{grid-template-columns:repeat(2,minmax(0,1fr))}.investigation .stops b{width:100%}}
+
+.bookLink,.book .chapter,.bookRow{width:100%;text-align:left;justify-content:flex-start}
+.bookLink{background:#e6f8f4;border:1px solid #a6ddd3;color:#154d4c;padding:18px;border-radius:18px;margin-bottom:16px;font-size:14px;gap:14px}
+.bookLink strong{font-size:19px}
+.bookLink b,.book .chapter small,.bookRow svg{margin-left:auto}
+.book .back,.book>button{margin-bottom:16px}
+.book h2{margin:14px 0}
+.book p{margin:14px 0;line-height:1.7}
+.book summary{cursor:pointer;font-weight:750;color:#4931ac}
+.book progress,.book input{width:100%;display:block;margin-bottom:18px}
+.book input{background:white;border:1px solid #aaa7bc;border-radius:12px;padding:12px}
+.book .stops{margin:18px 0}
+.book .chapter,.bookTerm{padding:16px 0;border-top:1px solid var(--line)}
+.book .chapter span{background:#eeeaff;color:var(--purple);padding:6px;border-radius:9px;min-width:37px;text-align:center}
+.bookRow{padding:12px 8px;border-radius:8px}
+.bookRow:hover,.book .chapter:hover{background:#f5f3ff}
+.bookRow small{min-width:54px;color:#645d7d}
+.emptyBook:not(:only-child){display:none}
+.sourcePage{font-size:14px;margin:18px 0}
+.book .primary{white-space:normal;height:auto;min-height:46px;padding:12px 16px}
+.book .memory button{color:#5034ac}
+.book .chapter small,.bookRow small{margin-bottom:0;flex-shrink:0}.book a.back{display:inline-block}.book .sourcePage input{max-width:100%}
+
+.sessionSteps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin:20px 0}
+.sessionSteps button{display:block;border-radius:12px;border:1px solid var(--line);padding:9px 1px;font-size:clamp(12px,3vw,15px)}
+.sessionSteps button[aria-current]{background:#ede9ff;color:#4b30ae;border-color:var(--purple)}
+.sessionSteps button small,.linkReading small,.recallItem small{margin:0;font-weight:600;color:#59577a}
+.study.book .linkReading,.study.book .recallItem{padding:18px 0;border-top:1px solid var(--line)}
+.study.book article h3{margin:8px 0}
+.book .recallItem textarea{padding:10px 14px;border:1px solid #bbb7ce;border-radius:12px;width:100%;margin:5px 0;resize:vertical}
+.book .recallItem .stops{margin-top:10px}
+.book.study.panel>p,.book .linkReading p,.book .recallItem p,.book .memory p{color:#454663;line-height:1.75}
+.book.study.panel>.tip{font-size:14px;color:#59577a}
+.book.study.panel>.learnActions{margin-top:18px}
